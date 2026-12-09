@@ -1,6 +1,6 @@
 import { auth } from "@/auth";
 import { findPlan, findWindow, formatPrice, normalizeReferral, priceFor } from "@/lib/billing";
-import { stripeConfigured, stripePost } from "@/lib/stripe";
+import { StripeError, stripeConfigured, stripePost } from "@/lib/stripe";
 
 function origin(request: Request): string {
   const configured = process.env.NEXT_PUBLIC_SITE_URL;
@@ -62,7 +62,21 @@ export async function POST(request: Request) {
     });
     return Response.json({ url: checkout.url, amount: formatPrice(amount) }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) {
+    // Stripe's own text is written for whoever holds the key, not for the
+    // person trying to pay. Passing it through put "Invalid API Key provided:
+    // sk_live_..." in a student's browser and left no trace for us, so an
+    // expired key looked like the student's problem. Our own faults now read
+    // as ours, and only Stripe's genuine complaints about the request reach
+    // the customer.
+    if (error instanceof StripeError && error.credentialRejected) {
+      console.error("Stripe rejected our API key during checkout:", error.message);
+      return Response.json(
+        { error: "Payments are temporarily unavailable. Nothing has been charged — please try again shortly." },
+        { status: 503 },
+      );
+    }
     const message = error instanceof Error ? error.message : "Checkout could not be started.";
+    console.error("Checkout failed:", message);
     return Response.json({ error: message }, { status: 502 });
   }
 }

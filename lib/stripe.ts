@@ -34,6 +34,29 @@ export function encodeForm(value: unknown, prefix = "", out: string[] = []): str
   return out.join("&");
 }
 
+/**
+ * Carries Stripe's status and error type so a caller can tell a problem with
+ * the request from a problem with our own credentials. Without that
+ * distinction the checkout route passed Stripe's text straight to the browser,
+ * so an expired key showed a student "Invalid API Key provided: sk_live_..."
+ * and told the operator nothing.
+ */
+export class StripeError extends Error {
+  constructor(
+    message: string,
+    readonly status: number,
+    readonly type: string | null,
+  ) {
+    super(message);
+    this.name = "StripeError";
+  }
+
+  /** True when Stripe refused the key itself rather than the request. */
+  get credentialRejected(): boolean {
+    return this.status === 401 || (this.type === "invalid_request_error" && /API key/i.test(this.message));
+  }
+}
+
 export async function stripePost<T>(path: string, body: Record<string, unknown>, idempotencyKey?: string): Promise<T> {
   const response = await fetch(`${API}${path}`, {
     method: "POST",
@@ -47,7 +70,7 @@ export async function stripePost<T>(path: string, body: Record<string, unknown>,
   const payload = await response.json().catch(() => null);
   if (!response.ok) {
     const message = payload?.error?.message || `Stripe returned ${response.status}.`;
-    throw new Error(message);
+    throw new StripeError(message, response.status, payload?.error?.type ?? null);
   }
   return payload as T;
 }
