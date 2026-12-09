@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { SECTIONS, TOTAL_QUESTIONS, TESTING_MINUTES, BREAK_MINUTES, percentileFor, scaledFor } from "../lib/exams/blueprint";
 import { buildReport, guidanceFor, verdictFor } from "../lib/exams/score";
-import { canTake } from "../lib/exams/registry";
+import { canTake, EXAMS } from "../lib/exams/registry";
 import { PLANS } from "../lib/billing";
 import type { Attempt, ExamQuestion, FullLengthExam } from "../lib/exams/types";
 
@@ -240,4 +240,27 @@ test("the plans advertise the access they actually grant", () => {
   assert.ok(core.features.some(line => /Full-Lengths 1 and 2/.test(line)), "Core must say it opens two");
   assert.ok(complete.features.some(line => /five full-length/i.test(line)), "Complete must say it opens five");
   assert.ok(core.missing.some(line => /3, 4 and 5/.test(line)), "Core must say which forms it does not open");
+});
+
+/**
+ * The advertised count must not exceed the forms a customer can actually sit.
+ *
+ * The test above compares the plan's wording to its own capability number —
+ * one promise against another — so it passed while Complete advertised "all
+ * five full-length practice exams" and only four existed. A customer paying
+ * for the top tier got four of the five they were sold, and nothing failed.
+ *
+ * Clear this either by finishing the fifth form and opening it, or by changing
+ * what the plan claims until it is ready. Both are honest; shipping a claim we
+ * do not meet is not.
+ */
+test("no plan advertises more full-lengths than are open to sit", () => {
+  const open = EXAMS.filter(exam => exam.ready).length;
+  for (const plan of PLANS) {
+    assert.ok(
+      plan.capabilities.fullLengths <= open,
+      `${plan.id} grants ${plan.capabilities.fullLengths} full-lengths but only ${open} are ready: ` +
+        `either open the missing form or change what the plan promises`,
+    );
+  }
 });
