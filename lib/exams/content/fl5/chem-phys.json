@@ -1,0 +1,1490 @@
+{
+ "passages": [
+  {
+   "id": "cp5-p1",
+   "title": "Weighing a body under water",
+   "paragraphs": [
+    "A body lowered into water is pushed upward by a force equal to the weight of the water it displaces, so a scale from which the body hangs reads less under water than it does in air. The difference between the two readings is the buoyant force, and because a fully submerged body displaces its own volume, that difference gives the volume directly: the mass of water displaced, divided by the density of the water, is the volume of the body. The mass in air divided by that volume is the density of the body. Nothing is needed but the two readings and the density of the water, taken here as 1.000 g/cm³, and the acceleration due to gravity cancels between them.",
+    "Density is worth measuring because the two kinds of tissue in question differ in it. Stored fat has a density near 0.900 g/cm³ and the fat-free remainder near 1.100 g/cm³, so a body of known density can be apportioned between the two. The standard two-component conversion gives the fat fraction as 4.95 divided by the body density in g/cm³, minus 4.50. Table 1 gives the two weighings for three volunteers and the density that follows from them.",
+    "The weighing is done with the subject seated on a frame hung from a load cell, head submerged, having exhaled as completely as possible. Air left in the lungs and the gut displaces water without adding mass, which makes a body appear less dense than it is. The residual volume is therefore measured separately by gas dilution, about 1.2 L in an adult, and subtracted from the displaced volume before the density is worked out.",
+    "Two assumptions deserve a second look. The densities assigned to fat and to the fat-free remainder are treated as fixed, although the mineral fraction of fat-free tissue varies from person to person, and the conversion is least reliable where that fraction is unusual. And the water has to be taken at its own temperature: water at 35 °C is about 0.6 per cent less dense than water near 4 °C, and the displaced volume moves with it."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Two weighings for each volunteer, and the body density that follows.",
+    "markup": "<table><thead><tr><th>Subject</th><th>Mass in air (kg)</th><th>Apparent mass submerged (kg)</th><th>Body density (g/cm³)</th><th>Fat (% of mass)</th></tr></thead><tbody><tr><td>A</td><td>70.0</td><td>3.33</td><td>1.050</td><td>21.5</td></tr><tr><td>B</td><td>80.0</td><td>2.00</td><td>1.026</td><td>32.6</td></tr><tr><td>C</td><td>60.0</td><td>3.00</td><td>1.053</td><td>not shown</td></tr></tbody></table>"
+   },
+   "sources": [
+    {
+     "label": "Densities of fat and fat-free tissue, and the two-component density conversion, as given in standard body-composition texts"
+    }
+   ]
+  },
+  {
+   "id": "cp5-p2",
+   "title": "Why the ear canal favours speech",
+   "paragraphs": [
+    "The outer ear canal is a short tube, open to the air at one end and closed at the other by the eardrum. Sound entering it is reflected at the drum, and the incident and reflected waves add to a standing wave. Air in contact with the drum can scarcely move along the canal, so that end carries a displacement node, while the open end, where air is free to move, carries a displacement antinode. The shortest wave that satisfies both conditions has a quarter of its wavelength in the canal, so the lowest resonance of a canal of length L is the speed of sound divided by four times L.",
+    "Taking the speed of sound in warm, moist air as 343 m/s, an adult canal of 2.50 cm resonates first near 3430 Hz, a child's canal of 2.00 cm near 4290 Hz, and an infant's of 1.50 cm near 5720 Hz. The consonant sounds that carry most of the information in speech lie in the same region, and the canal therefore amplifies the band its owner most needs. A probe microphone at the drum finds a pressure amplitude there about 4.0 times the amplitude at the entrance when the canal is driven at its first resonance.",
+    "Only odd multiples of the fundamental meet the same pair of boundary conditions, so the next resonance of the same tube is three times the first, near 10 kHz in an adult, where audiometry does find a second and weaker peak. A tube open at both ends, or closed at both, would instead hold half a wavelength and resonate at twice the frequency of the quarter-wave tube, which is one reason a tightly fitted earmould alters the response of the ear it is meant to serve. The speed of sound rises with temperature, so a canal warmed by exercise resonates a little higher than a cold one.",
+    "Gains of this kind are quoted as level differences in decibels. A level difference is ten times the logarithm of the ratio of two intensities; because intensity goes as the square of pressure amplitude, the same difference is twenty times the logarithm of the ratio of the two pressures."
+   ],
+   "figure": {
+    "kind": "svg",
+    "caption": "Figure 1  The canal as a tube closed at the eardrum. The two curves are the envelope of air displacement in the lowest resonance: widest at the open end and closing to zero at the drum.",
+    "markup": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"A tube open at the left and closed at the right by the eardrum, with the displacement envelope of a quarter-wavelength standing wave: largest at the open end, zero at the closed end\"><rect x=\"60\" y=\"50\" width=\"220\" height=\"60\" fill=\"#f4f7fb\" stroke=\"#33455c\" stroke-width=\"1\"/><path d=\"M 280 44 V 116\" stroke=\"#33455c\" stroke-width=\"5\" fill=\"none\"/><path d=\"M 60 80 H 280\" stroke=\"#999\" stroke-dasharray=\"4 3\" stroke-width=\"1\" fill=\"none\"/><polyline fill=\"none\" stroke=\"#1a4f8a\" stroke-width=\"2\" points=\"60,54.0 70,54.1 80,54.3 90,54.6 100,55.1 110,55.6 120,56.3 130,57.2 140,58.1 150,59.2 160,60.4 170,61.6 180,63.0 190,64.4 200,65.9 210,67.5 220,69.2 230,70.9 240,72.7 250,74.5 260,76.3 270,78.1 280,80.0\"/><polyline fill=\"none\" stroke=\"#1a4f8a\" stroke-width=\"2\" points=\"60,106.0 70,105.9 80,105.7 90,105.4 100,104.9 110,104.4 120,103.7 130,102.8 140,101.9 150,100.8 160,99.6 170,98.4 180,97.0 190,95.6 200,94.1 210,92.5 220,90.8 230,89.1 240,87.3 250,85.5 260,83.7 270,81.9 280,80.0\"/><g stroke=\"#a33\" stroke-width=\"1\" fill=\"none\"><path d=\"M 60 126 H 280\"/><path d=\"M 60 122 V 130\"/><path d=\"M 280 122 V 130\"/></g><g font-size=\"9\" fill=\"#333\"><text x=\"150\" y=\"140\">2.50 cm</text><text x=\"16\" y=\"46\">open end</text><text x=\"16\" y=\"58\">(antinode)</text><text x=\"292\" y=\"46\">eardrum</text><text x=\"292\" y=\"58\">(node)</text></g></svg>"
+   }
+  },
+  {
+   "id": "cp5-p3",
+   "title": "Two metals in one joint",
+   "paragraphs": [
+    "An orthopaedic plate of a cobalt-chromium alloy is fixed with screws of stainless steel, and the junction between them sits in extracellular fluid: 0.15 M in chloride, at pH 7.4 and 37 °C. Two different metals in electrical contact in an electrolyte make a galvanic cell. The metal whose reduction potential is the more negative is the more easily oxidised, so it gives up electrons and dissolves, while the reduction that consumes those electrons runs on the other metal. The potential of the cell is the standard reduction potential of the half-reaction that runs forward, as a reduction, minus that of the half-reaction that runs in reverse, as an oxidation, and a positive value means the pairing is spontaneous under standard conditions. Table 1 lists the standard reduction potentials that matter here.",
+    "Modelled with the metal couples alone, the screw behaves as iron and the plate as cobalt. In aerated fluid the reduction of dissolved oxygen can take the electrons instead, which makes the driving force larger than the two metal couples by themselves suggest; the treatment here keeps to the two metals.",
+    "The free energy available is the cell potential multiplied by the charge moved. The change in standard free energy is minus the number of electrons transferred, times the Faraday constant of 96485 C per mole, times the cell potential. The charge also fixes how much metal is lost: each iron atom that dissolves as Fe²⁺ releases two electrons, and iron has a molar mass of 55.85 g/mol, so a current measured at the junction converts straight into a rate of corrosion. A test assembly in simulated fluid passed a steady 1.0 microampere, and a year is 3.16 × 10⁷ s.",
+    "A potential says what is favoured, not what is fast. Chromium and titanium alloys owe their place in the body to oxide films that leave the metal beneath them thermodynamically unstable but almost inert in practice, and currents at real implants are measured in microamperes rather than in the amperes the potential alone would allow. Designers add to that by insulating dissimilar metals from one another, by matching alloys across a joint, and by coating a part with a metal more easily oxidised than the one underneath, which then corrodes in its place."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Standard reduction potentials at 25 °C.",
+    "markup": "<table><thead><tr><th>Half-reaction</th><th>Standard reduction potential (V)</th></tr></thead><tbody><tr><td>Au³⁺ + 3 e- → Au</td><td>+1.50</td></tr><tr><td>Cu²⁺ + 2 e- → Cu</td><td>+0.34</td></tr><tr><td>Co²⁺ + 2 e- → Co</td><td>-0.28</td></tr><tr><td>Fe²⁺ + 2 e- → Fe</td><td>-0.44</td></tr><tr><td>Zn²⁺ + 2 e- → Zn</td><td>-0.76</td></tr></tbody></table>"
+   },
+   "sources": [
+    {
+     "label": "Standard reduction potentials of the metal couples, as tabulated in standard physical chemistry references"
+    }
+   ]
+  },
+  {
+   "id": "cp5-p4",
+   "title": "Recrystallising a drug",
+   "paragraphs": [
+    "A recrystallisation asks one thing of a solvent: that it dissolve the compound freely when hot and grudgingly when cold. The crude solid is taken up in the smallest volume of hot solvent that will hold it, any insoluble matter is filtered off while the solution is still hot, and the solution is then cooled slowly. Crystals that grow from a solution only slightly supersaturated grow into a lattice that excludes molecules of the wrong shape, so impurities are left behind in the cold mother liquor. What limits the yield is the solubility that remains at the final temperature: the solvent that still holds the compound at the end keeps whatever its cold solubility allows.",
+    "Table 1 gives the solubility of a crude drug in three solvents at 25 °C and at 70 °C, a temperature below the boiling point of all three. Taking up 5.00 g of the crude solid in water at 70 °C needs 50.0 mL of solvent, and that volume is then cooled to 25 °C and filtered.",
+    "The product is judged by its melting behaviour. A pure crystalline solid melts over a range of a degree or so, because every part of the lattice is alike; a soluble impurity both lowers the temperature at which melting begins and widens the range over which it finishes, since the first liquid to form is a solution of the impurity in the melted compound. The crude material here melted from 151 to 158 °C, and the recrystallised solid from 162 to 163 °C.",
+    "Three habits spoil the result. Using more hot solvent than is needed costs yield at the end, because the extra solvent carries extra dissolved compound away. Cooling quickly, or scratching the flask to force crystallisation, traps solvent and impurities inside fast-growing crystals. And no amount of care separates two compounds whose solubility curves run together; for those, a chromatographic method is the honest answer."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Solubility of the crude drug, and the boiling point of each solvent.",
+    "markup": "<table><thead><tr><th>Solvent</th><th>Solubility at 25 °C (g/100 mL)</th><th>Solubility at 70 °C (g/100 mL)</th><th>Boiling point (°C)</th></tr></thead><tbody><tr><td>Water</td><td>0.5</td><td>10.0</td><td>100</td></tr><tr><td>Ethanol</td><td>9.0</td><td>36.0</td><td>78</td></tr><tr><td>Toluene</td><td>0.2</td><td>0.5</td><td>111</td></tr></tbody></table>"
+   }
+  },
+  {
+   "id": "cp5-p5",
+   "title": "Three columns and a tagged enzyme",
+   "paragraphs": [
+    "A recombinant enzyme carrying a run of six histidine residues at one end is expressed in bacteria, and the cleared lysate is taken through three columns in turn. Activity is followed throughout. One unit of the enzyme converts one micromole of substrate a minute at 25 °C, assayed with substrate far above the concentration that half-saturates the enzyme, so that the measured rate reports how much enzyme is present rather than how much substrate is left.",
+    "Each column exploits something different. Anion exchange at pH 8.0 binds proteins whose isoelectric point lies below the buffer pH, and which therefore carry a net negative charge; the enzyme, with an isoelectric point of 5.2, binds and is released by a gradient of salt. The second column carries nickel ions held by a chelator, and the imidazole side chains of the histidine tag donate lone pairs to the metal; the protein is eluted with a buffer containing free imidazole, which competes for the same coordination sites. Gel filtration comes last, separating by size to remove aggregates and to exchange the buffer for the one the enzyme is to be stored in.",
+    "Table 1 records the run. Specific activity, the activity divided by the protein, is the figure of merit: it can only rise as contaminating protein is removed, and the purification factor is its ratio to the value for the lysate. Total activity, by contrast, falls at every step. Some enzyme stays on each column, some is denatured at a surface or by the salt, and some leaves in the fractions discarded at the shoulders of a peak, where the protein is purer than the pool but too dilute to keep.",
+    "One warning belongs with the first row. A crude lysate holds proteases and enzymes that consume the same substrate, so an activity measured on it can be wrong in either direction, and a purification factor calculated against that row inherits the error. A second assay on the lysate after a short incubation, or in the presence of a protease inhibitor, is the usual check."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  The purification, step by step. Yield is the activity remaining as a percentage of the lysate's.",
+    "markup": "<table><thead><tr><th>Step</th><th>Total protein (mg)</th><th>Total activity (units)</th><th>Specific activity (units/mg)</th><th>Purification (fold)</th><th>Yield (%)</th></tr></thead><tbody><tr><td>Crude lysate</td><td>1200</td><td>2400</td><td>2.0</td><td>1.0</td><td>100</td></tr><tr><td>Anion exchange</td><td>240</td><td>1920</td><td>8.0</td><td>4.0</td><td>80</td></tr><tr><td>Nickel affinity</td><td>12</td><td>1440</td><td>120</td><td>60</td><td>60</td></tr><tr><td>Gel filtration</td><td>9.0</td><td>1260</td><td>140</td><td>not shown</td><td>52.5</td></tr></tbody></table>"
+   }
+  },
+  {
+   "id": "cp5-p6",
+   "title": "A sugar that changes its rotation",
+   "paragraphs": [
+    "Glucose in water is almost entirely a ring. The hydroxyl group on the fifth carbon adds to the aldehyde carbon, giving a six-membered cyclic hemiacetal in which the former aldehyde carbon, the anomeric carbon, now carries both an oxygen of the ring and a hydroxyl group. That carbon is a new stereocentre, so the ring can close two ways, and the two products, called the alpha and beta anomers, can each be crystallised and kept.",
+    "They are told apart in a polarimeter. A solution of a chiral compound rotates the plane of polarisation of light passing through it, and the observed rotation is the specific rotation of the compound multiplied by its concentration in g/mL and by the path length in decimetres. The crystalline alpha anomer has a specific rotation of +112, the beta anomer +18.7, both quoted at 589 nm and 20 °C. Dissolve either and the reading does not stay put: it drifts, over an hour or two, to +52.7 for the same conditions, from above in the one case and from below in the other. Figure 1 shows the two approaches for solutions of 0.100 g/mL read in a tube of 1.00 dm.",
+    "The drift, called mutarotation, happens because the hemiacetal is in equilibrium with the open-chain form. The ring opens to the free aldehyde, rotation about the resulting single bond costs nothing, and the hydroxyl can close onto either face of the planar carbonyl carbon. Either crystal therefore ends at the same mixture, and the final rotation is the weighted mean of the two specific rotations, which is enough to fix the proportions. The approach follows first-order kinetics, with a half-time near twenty minutes at 20 °C, and both acid and base catalyse it by making the opening and closing of the ring faster.",
+    "Nothing of the kind happens to an acetal. Replace the anomeric hydroxyl with a methoxy group and the carbon no longer carries a hydroxyl to be lost, so in neutral water the ring cannot open and the rotation of a methyl glycoside holds steady for as long as anyone cares to watch it."
+   ],
+   "figure": {
+    "kind": "svg",
+    "caption": "Figure 1  Observed rotation against time for two freshly dissolved samples, the alpha anomer as the solid curve and the beta anomer as the dashed one, each at 0.100 g/mL in a 1.00 dm tube. Ticks mark every 2 degrees on the vertical axis and every 30 minutes on the horizontal.",
+    "markup": "<svg viewBox=\"0 0 360 215\" role=\"img\" aria-label=\"Observed rotation against time: a curve falling from about 11 degrees and a dashed curve rising from about 2 degrees, both levelling off near 5.3 degrees\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1\"><path d=\"M 50 180 H 345\"/><path d=\"M 50 180 V 25\"/><path d=\"M 46 180 H 50\"/><path d=\"M 46 155 H 50\"/><path d=\"M 46 130 H 50\"/><path d=\"M 46 105 H 50\"/><path d=\"M 46 80 H 50\"/><path d=\"M 46 55 H 50\"/><path d=\"M 46 30 H 50\"/><path d=\"M 50 180 V 184\"/><path d=\"M 122.5 180 V 184\"/><path d=\"M 195 180 V 184\"/><path d=\"M 267.5 180 V 184\"/><path d=\"M 340 180 V 184\"/></g><polyline fill=\"none\" stroke=\"#1a4f8a\" stroke-width=\"2\" points=\"50,40.0 62,51.9 74,61.9 86,70.3 98,77.3 110,83.2 122,88.2 135,92.4 147,95.8 159,98.8 171,101.2 183,103.3 195,105.0 207,106.5 219,107.7 231,108.8 243,109.6 255,110.3 268,110.9 280,111.5 292,111.9 304,112.2 316,112.5 328,112.8 340,113.0\"/><polyline fill=\"none\" stroke=\"#a33\" stroke-width=\"2\" stroke-dasharray=\"5 4\" points=\"50,156.6 62,149.8 74,144.1 86,139.3 98,135.2 110,131.8 122,129.0 135,126.6 147,124.6 159,122.9 171,121.5 183,120.3 195,119.3 207,118.5 219,117.8 231,117.2 243,116.7 255,116.3 268,115.9 280,115.7 292,115.4 304,115.2 316,115.0 328,114.9 340,114.8\"/><path d=\"M 50 114.1 H 345\" stroke=\"#999\" stroke-dasharray=\"3 3\" stroke-width=\"1\" fill=\"none\"/><g font-size=\"9\" fill=\"#333\"><text x=\"42\" y=\"183\" text-anchor=\"end\">0</text><text x=\"42\" y=\"158\" text-anchor=\"end\">2</text><text x=\"42\" y=\"133\" text-anchor=\"end\">4</text><text x=\"42\" y=\"108\" text-anchor=\"end\">6</text><text x=\"42\" y=\"83\" text-anchor=\"end\">8</text><text x=\"42\" y=\"58\" text-anchor=\"end\">10</text><text x=\"42\" y=\"33\" text-anchor=\"end\">12</text><text x=\"50\" y=\"196\" text-anchor=\"middle\">0</text><text x=\"122.5\" y=\"196\" text-anchor=\"middle\">30</text><text x=\"195\" y=\"196\" text-anchor=\"middle\">60</text><text x=\"267.5\" y=\"196\" text-anchor=\"middle\">90</text><text x=\"340\" y=\"196\" text-anchor=\"middle\">120</text><text x=\"150\" y=\"210\">time (minutes)</text><text x=\"10\" y=\"110\" transform=\"rotate(-90 14 110)\">rotation (degrees)</text><text x=\"286\" y=\"110\">+5.27 equilibrated</text></g></svg>"
+   },
+   "sources": [
+    {
+     "label": "Specific rotations of the crystalline anomers of D-glucose and of the equilibrated solution, as tabulated in standard organic chemistry references"
+    }
+   ]
+  },
+  {
+   "id": "cp5-p7",
+   "title": "Putting a nitro group on a ring",
+   "paragraphs": [
+    "Nitric acid and sulfuric acid together generate the nitronium ion, a cation hungry enough to be attacked by an aromatic ring. The π system supplies two electrons to it, and the ring pays for them with its aromaticity: the intermediate is a cation in which positive charge is spread over the three carbons not bonded to the new group. Loss of a proton from the carbon that was attacked restores the aromatic system and gives the substituted ring. The first step is much the slower of the two, so whatever stabilises that cationic intermediate speeds the whole reaction.",
+    "That single idea accounts for both the rate and the position of attack. A substituent that donates electron density into the ring helps carry the positive charge of the intermediate and the reaction runs faster; one that withdraws density leaves the intermediate less stable and the reaction slower. Position follows from the same accounting, carbon by carbon: the positive charge of the intermediate reaches the carbon that carries the substituent only when the attack is ortho or para to it, so a donor can quench that charge in exactly those cases, and steers the product there, while a withdrawing group makes attack ortho and para to itself worst of all and leaves the meta product. Halogens show both effects at once, withdrawing density through the sigma bond while holding a lone pair they can lend to the ring.",
+    "Table 1 gives the rate of nitration of four rings relative to benzene, together with the proportions of the three products. The spread of rates is the striking thing: a single methyl group speeds nitration by more than an order of magnitude, while a single nitro group slows it by seven orders of magnitude.",
+    "The sequence of interest here nitrates toluene, separates the para product, and nitrates that a second time. The ring now carries one group of each kind, and the two must be weighed against each other: where they direct to the same carbon, the question answers itself, and where they do not, the stronger director decides and the yield suffers."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Nitration of four rings: rate relative to benzene, and where the nitro group ends up.",
+    "markup": "<table><thead><tr><th>Substituent already on the ring</th><th>Relative rate</th><th>ortho (%)</th><th>meta (%)</th><th>para (%)</th></tr></thead><tbody><tr><td>-CH₃</td><td>25</td><td>58</td><td>4</td><td>38</td></tr><tr><td>-H</td><td>1.0</td><td>not applicable</td><td>not applicable</td><td>not applicable</td></tr><tr><td>-Cl</td><td>0.033</td><td>30</td><td>1</td><td>69</td></tr><tr><td>-NO₂</td><td>6 × 10⁻⁸</td><td>6</td><td>93</td><td>1</td></tr></tbody></table>"
+   },
+   "sources": [
+    {
+     "label": "Relative rates and isomer distributions for the nitration of toluene, chlorobenzene and nitrobenzene, as tabulated in standard organic chemistry references"
+    }
+   ]
+  },
+  {
+   "id": "cp5-p8",
+   "title": "An instant cold pack",
+   "paragraphs": [
+    "A cold pack holds 50.0 g of ammonium nitrate dry, beside an inner pouch of 150 mL of water. Squeezing the pack breaks the pouch, the salt dissolves, and the contents grow cold, because dissolving ammonium nitrate absorbs 25.7 kJ for every mole that goes into solution. Treating the 200 g of resulting solution as having the specific heat of water, 4.18 J/(g K), the pack falls from 25.0 °C to 5.8 °C and holds there until it has taken heat from its surroundings.",
+    "Why the heat is absorbed can be read as two large numbers almost cancelling. The crystal has to be pulled apart into gaseous ions, which for ammonium nitrate costs 648 kJ/mol, and the ions are then hydrated, which returns 622.3 kJ/mol as each ion gathers a shell of water molecules oriented to its charge. The difference, 25.7 kJ/mol, is all that is left to be noticed. Calcium chloride goes the other way: its cation is small and doubly charged, its hydration releases far more than enough to pay for the lattice, and a pack built on it grows hot.",
+    "A process that absorbs heat is still spontaneous if it disperses enough. Taking an ordered crystal and scattering its ions through a liquid is a large increase in the entropy of the system, and at room temperature the term in which that entropy is multiplied by the absolute temperature outweighs the enthalpy cost, so the free energy change is negative and the salt dissolves until the solution is saturated. The sign of the enthalpy change shows up a second time, in the way solubility answers to temperature.",
+    "Table 1 sets three salts beside one another on the same basis. The solution left in a used cold pack is a concentrated one, and its freezing point lies far below that of water, which is the other everyday use of such salts."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Three salts, each 50.0 g dissolved in 150 mL of water initially at 25.0 °C.",
+    "markup": "<table><thead><tr><th>Salt</th><th>Molar mass (g/mol)</th><th>Enthalpy of solution (kJ/mol)</th><th>Temperature change (°C)</th></tr></thead><tbody><tr><td>NH₄NO₃</td><td>80.0</td><td>+25.7</td><td>-19.2</td></tr><tr><td>NH₄Cl</td><td>53.5</td><td>+14.8</td><td>-16.5</td></tr><tr><td>CaCl₂</td><td>111.0</td><td>-82.8</td><td>+44.6</td></tr></tbody></table>"
+   },
+   "sources": [
+    {
+     "label": "NIST Chemistry WebBook, enthalpies of solution",
+     "url": "https://webbook.nist.gov/chemistry/"
+    }
+   ]
+  },
+  {
+   "id": "cp5-p9",
+   "title": "Finding calcium with a chelator",
+   "paragraphs": [
+    "EDTA is a hexadentate ligand: two nitrogen atoms and four carboxylate oxygens on one molecule, arranged so that all six can reach a single metal ion at once. Whatever the charge on the metal, the complex is one ligand to one ion, which makes the stoichiometry of a titration with it trivial, and the formation constants are enormous. Table 1 lists them as logarithms for four ions of interest.",
+    "The catch is that only the fully deprotonated form of the ligand chelates, and EDTA is a tetraprotic acid. The fraction of the ligand in that form rises steeply with pH: about 3.6 × 10⁻⁹ at pH 4, about 4.8 × 10⁻⁴ at pH 7, and about 0.35 at pH 10. What governs a titration is therefore not the formation constant but the conditional constant, the formation constant multiplied by that fraction. Too acidic and the ligand is protonated and binds nothing; too alkaline and the metal is precipitated as its hydroxide before the ligand can reach it. An ammonia buffer at pH 10 is the compromise, and the indicator used is a dye that binds calcium more weakly than EDTA does and changes colour as the last of it is taken away.",
+    "A sample of spent dialysate is assayed this way. 25.00 mL of it is buffered and titrated with 0.0100 M EDTA, and the colour changes after 3.75 mL have been added. The result is reported both as a molarity and, as clinical laboratories still report calcium, in milligrams per decilitre; the molar mass of calcium is 40.08 g/mol.",
+    "One thing the titration cannot do by itself is tell calcium from magnesium. Magnesium is chelated too, and at pH 10 its conditional constant is quite large enough for it to be titrated alongside the calcium, so the endpoint reports the sum of the two. The classical way round it is to run a second portion at pH 12, where magnesium has been thrown down as the hydroxide and only calcium remains in solution to be titrated."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Formation constants of the one-to-one EDTA complexes, as logarithms to base ten.",
+    "markup": "<table><thead><tr><th>Metal ion</th><th>log of the formation constant</th></tr></thead><tbody><tr><td>Fe³⁺</td><td>25.1</td></tr><tr><td>Cu²⁺</td><td>18.8</td></tr><tr><td>Ca²⁺</td><td>10.7</td></tr><tr><td>Mg²⁺</td><td>8.8</td></tr></tbody></table>"
+   },
+   "sources": [
+    {
+     "label": "Formation constants of EDTA complexes and the fraction of ligand fully deprotonated against pH, as tabulated in standard analytical chemistry references"
+    }
+   ]
+  },
+  {
+   "id": "cp5-p10",
+   "title": "The work of one heartbeat",
+   "paragraphs": [
+    "A ventricle does work on the blood it ejects, and to a good approximation that work is the pressure against which it ejects multiplied by the volume it moves. At rest the left ventricle ejects a stroke volume of 70 mL against a mean pressure of 95 mmHg, while the right ventricle moves the same 70 mL against only 15 mmHg, since the pulmonary circulation it feeds offers much the smaller resistance. One millimetre of mercury is 133.3 Pa, and a millilitre is 10⁻⁶ m³, so the arithmetic comes out in joules. Table 1 gives the result for each ventricle.",
+    "Work per beat becomes power once the rate is known. At 70 beats a minute the two ventricles together deliver 1.03 J of work each beat, which is 1.20 W. Both terms move in exercise: stroke volume rises, mean pressure rises, and rate can double or more, so the mechanical power of the heart climbs several times over.",
+    "There is a second term in the work, usually a small one. Blood leaving the aortic valve has been given speed as well as pressure, a mean of about 1.0 m/s at rest with a peak near 2.0 m/s, and the kinetic energy handed to the 70 mL ejected, which has a mass of 0.070 kg, is half the mass times the square of the speed. The term is small at rest, but it grows as the square of velocity, so it is no longer negligible in hard exercise or through a narrowed valve, where the blood leaves much faster than the mean figure above.",
+    "Set against this, the heart consumes about 25 mL of oxygen a minute at rest. Oxidising fuel releases about 20.1 J per millilitre of oxygen consumed, so the muscle is drawing something like 8.4 W of chemical power to deliver 1.20 W of work on the blood. The remainder leaves as heat, much of it from the tension the wall must hold during systole, which costs energy without moving any blood at all."
+   ],
+   "figure": {
+    "kind": "table",
+    "caption": "Table 1  Stroke work of each ventricle at rest, from the mean ejection pressure and the stroke volume.",
+    "markup": "<table><thead><tr><th>Ventricle</th><th>Mean ejection pressure (mmHg)</th><th>Stroke volume (mL)</th><th>Stroke work (J)</th></tr></thead><tbody><tr><td>Left</td><td>95</td><td>70</td><td>0.89</td></tr><tr><td>Right</td><td>15</td><td>70</td><td>0.14</td></tr><tr><td>Both together</td><td>not applicable</td><td>70</td><td>1.03</td></tr></tbody></table>"
+   },
+   "sources": [
+    {
+     "label": "Energy released per millilitre of oxygen consumed, and resting myocardial oxygen consumption, as given in standard physiology texts"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "cp5-p1-q1",
+   "passageId": "cp5-p1",
+   "stem": "What does the load cell read while Subject A hangs fully submerged? (g = 9.8 m/s²)",
+   "choices": {
+    "A": "33 N",
+    "B": "653 N",
+    "C": "686 N",
+    "D": "719 N"
+   },
+   "correct": "A",
+   "explanation": "The reading is the weight in air minus the buoyant force, and Table 1 has already done that subtraction in mass units: an apparent mass of 3.33 kg. Multiplying by 9.8 m/s² gives 33 N. The same answer comes the long way round: 70.0 kg weighs 686 N, the 66.67 L of water displaced weighs 653 N, and the difference is 33 N.",
+   "wrong": {
+    "B": "653 N is the buoyant force alone, the weight of the water displaced. The scale carries what the buoyancy does not.",
+    "C": "686 N is the weight in air, which is what the scale would read with the subject out of the water altogether.",
+    "D": "719 N adds the buoyant force to the weight instead of subtracting it. Buoyancy acts upward, so it relieves the scale rather than loading it."
+   },
+   "category": "4A",
+   "skill": "skill-2",
+   "difficulty": "easy",
+   "unit": "15"
+  },
+  {
+   "id": "cp5-p1-q2",
+   "passageId": "cp5-p1",
+   "stem": "What is the magnitude of the buoyant force on Subject B while she is fully submerged? (g = 9.8 m/s²)",
+   "choices": {
+    "A": "19.6 N",
+    "B": "764 N",
+    "C": "784 N",
+    "D": "804 N"
+   },
+   "correct": "B",
+   "explanation": "The buoyant force is the weight of the water displaced, and the mass of water displaced is the drop in the reading: 80.0 kg less 2.00 kg, or 78.0 kg. That weighs 78.0 multiplied by 9.8, which is 764 N. Equivalently, the subject displaces 78.0 L of water, which is what a body of 80.0 kg at a density of 1.026 g/cm³ occupies.",
+   "wrong": {
+    "A": "19.6 N is the weight corresponding to the apparent mass of 2.00 kg, which is what the scale still carries rather than what the water supports.",
+    "C": "784 N is the full weight in air of 80.0 kg. The buoyant force is smaller than that, which is why the subject does not float.",
+    "D": "804 N adds the apparent weight to the weight in air. The two readings are to be subtracted, since their difference is the weight of water displaced."
+   },
+   "category": "4B",
+   "skill": "skill-2",
+   "difficulty": "easy",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p1-q3",
+   "passageId": "cp5-p1",
+   "stem": "What fat fraction does the conversion in the passage give for Subject C?",
+   "choices": {
+    "A": "0%",
+    "B": "20.3%",
+    "C": "32.6%",
+    "D": "45.0%"
+   },
+   "correct": "B",
+   "explanation": "Subject C's body density is 1.053 g/cm³, so 4.95 divided by 1.053 is 4.703, and subtracting 4.50 leaves 0.203, or 20.3 per cent of body mass as fat. The figure is lower than Subject B's, as it must be: C is the denser of the two, and density rises as the fraction of the lighter tissue falls.",
+   "wrong": {
+    "A": "0% is what the conversion returns for a density of 1.100 g/cm³, the density assigned to fat-free tissue. That is the anchor of the formula, not Subject C's density.",
+    "C": "32.6% is the entry in Subject B's row. B is the less dense subject of the two, so the value cannot also serve for C.",
+    "D": "45.0% follows from putting the density of water, 1.000 g/cm³, into the conversion rather than the subject's own body density."
+   },
+   "category": "4B",
+   "skill": "skill-4",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p1-q4",
+   "passageId": "cp5-p1",
+   "stem": "Subject A is measured without the correction for the 1.2 L of air left in the lungs. How does the uncorrected result differ from the corrected one?",
+   "choices": {
+    "A": "Body density is underestimated, so the fat fraction comes out about 9 percentage points too high.",
+    "B": "Body density is underestimated, so the fat fraction comes out about 9 percentage points too low.",
+    "C": "Body density is overestimated, so the fat fraction comes out about 9 percentage points too high.",
+    "D": "Body density is overestimated, so the fat fraction comes out about 9 percentage points too low."
+   },
+   "correct": "A",
+   "explanation": "Trapped air displaces water without adding mass, so the volume credited to the body is too large by 1.2 L and the density too small. Correcting Subject A's 66.67 L to 65.47 L raises the density from 1.050 to 1.069 g/cm³, and the conversion then gives 12.9 per cent fat rather than 21.5 per cent. Air in the chest therefore makes a lean subject look fat, which is why the residual volume is measured rather than assumed.",
+   "wrong": {
+    "B": "The direction of the error in the fat fraction is wrong. A smaller density is read by the conversion as more of the lighter tissue, so the fat fraction is pushed up, not down.",
+    "C": "Air that adds volume but no mass lowers the ratio of mass to volume. The uncorrected density is the smaller of the two, not the larger.",
+    "D": "Both halves are wrong: the uncorrected density is too small rather than too large, and the fat fraction that follows from it is too high rather than too low."
+   },
+   "category": "4B",
+   "skill": "skill-3",
+   "difficulty": "hard",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p1-q5",
+   "passageId": "cp5-p1",
+   "stem": "A subject hangs motionless and fully submerged from the load cell. Which of the following are true? I. The buoyant force equals the weight of the water the subject displaces. II. The force the load cell exerts is smaller than the subject's weight in air. III. The buoyant force would be larger if the frame were lowered deeper into the tank.",
+   "choices": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and II only",
+    "D": "I, II and III"
+   },
+   "correct": "C",
+   "explanation": "I is Archimedes' principle itself. II follows from the equilibrium of three forces: weight down, buoyancy up, and the cell's pull up, so the cell supplies only what buoyancy does not, and reads less than the weight. III fails, because the buoyant force depends on the volume displaced and the density of the water, and neither changes with depth in a liquid treated as incompressible. Pressure does rise with depth, but it rises on the underside and the upper side alike, and only the difference between them lifts.",
+   "wrong": {
+    "A": "I is true, but so is II: if the cell carried the whole weight there would be nothing for the buoyant force to do, and the reading would not have fallen on submersion.",
+    "B": "II is true but cannot stand alone, since the reason the reading falls is the buoyant force of statement I, equal to the weight of water displaced.",
+    "D": "III is the statement that fails. Going deeper raises the pressure on every face of the body by the same amount, and buoyancy comes from the difference between faces, which is unchanged."
+   },
+   "category": "4A",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "15"
+  },
+  {
+   "id": "cp5-p2-q1",
+   "passageId": "cp5-p2",
+   "stem": "A patient's ear canal measures 2.80 cm. At what frequency does it first resonate?",
+   "choices": {
+    "A": "3060 Hz",
+    "B": "6130 Hz",
+    "C": "9190 Hz",
+    "D": "12250 Hz"
+   },
+   "correct": "A",
+   "explanation": "The canal holds a quarter of a wavelength at its lowest resonance, so the frequency is the speed of sound divided by four times the length: 343 divided by 0.112 m, which is 3060 Hz. The answer is lower than the 3430 Hz of the 2.50 cm canal, as it must be, since a longer tube accommodates a longer wave.",
+   "wrong": {
+    "B": "6130 Hz divides the speed by twice the length, which is the rule for a tube open at both ends or closed at both. This canal is closed at one end only.",
+    "C": "9190 Hz is the second resonance of this canal, three times the first. The question asks for the lowest frequency at which it resonates.",
+    "D": "12250 Hz puts a whole wavelength in the canal rather than a quarter of one, which does not satisfy the boundary conditions at the two ends."
+   },
+   "category": "4D",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p2-q2",
+   "passageId": "cp5-p2",
+   "stem": "Which description of the standing wave at the canal's first resonance is correct?",
+   "choices": {
+    "A": "A displacement node at the eardrum and a displacement antinode at the open end.",
+    "B": "A displacement antinode at the eardrum and a displacement node at the open end.",
+    "C": "A displacement antinode at both ends, with a single node halfway along the canal.",
+    "D": "A displacement node at both ends, with a single antinode halfway along the canal."
+   },
+   "correct": "A",
+   "explanation": "The air against the drum is not free to move along the canal, which forces a displacement node there; the air at the open end is free to move, which allows a displacement antinode. The shortest wave meeting both conditions has its node and antinode a quarter of a wavelength apart, and that quarter wavelength is the length of the canal.",
+   "wrong": {
+    "B": "This has the two ends the wrong way round. The closed end is the constrained one, so it takes the node, and the open end the antinode.",
+    "C": "Antinodes at both ends with a node between them describes a tube open at both ends, which would hold half a wavelength and resonate an octave higher.",
+    "D": "Nodes at both ends describes a tube closed at both ends. The canal is open to the air at the outer end, which is what lets sound in at all."
+   },
+   "category": "4D",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p2-q3",
+   "passageId": "cp5-p2",
+   "stem": "Which statement about the three canal lengths and their first resonances is best supported by the figures in the passage?",
+   "choices": {
+    "A": "First resonance rises in proportion to canal length, as a longer tube holds a longer standing wave.",
+    "B": "The product of canal length and first resonance is the same for all three, at about 86 m/s.",
+    "C": "First resonance rises as the square of the reciprocal of canal length, which is why the infant's is so much the highest.",
+    "D": "The three differ chiefly because a smaller eardrum is stiffer, which raises the frequency it reflects best."
+   },
+   "correct": "B",
+   "explanation": "Multiplying each length by its frequency gives 0.0250 times 3430, 0.0200 times 4290 and 0.0150 times 5720, which come to 85.8, 85.8 and 85.8 m/s. That is no accident: the product is the speed of sound divided by four, 343/4, so the quarter-wave rule shows up in the data as a constant product. Length and frequency are therefore inversely proportional.",
+   "wrong": {
+    "A": "The data run the other way. The shortest canal has the highest first resonance, 5720 Hz at 1.50 cm against 3430 Hz at 2.50 cm.",
+    "C": "An inverse square would put the infant's resonance at about 9500 Hz, not 5720 Hz. The dependence is on the reciprocal of the length itself.",
+    "D": "The frequencies follow from the lengths alone, through the speed of sound; no property of the drum enters the quarter-wave calculation that reproduces all three."
+   },
+   "category": "4D",
+   "skill": "skill-4",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p2-q4",
+   "passageId": "cp5-p2",
+   "stem": "By how much does the sound pressure level at the eardrum exceed that at the entrance to the canal at its first resonance?",
+   "choices": {
+    "A": "0.60 dB",
+    "B": "6.0 dB",
+    "C": "12 dB",
+    "D": "24 dB"
+   },
+   "correct": "C",
+   "explanation": "The pressure amplitude ratio is 4.0, and a level difference is twenty times the logarithm of a pressure ratio: 20 multiplied by 0.602 is 12 dB. Reached the other way, the intensity ratio is the square of the pressure ratio, 16, and ten times the logarithm of 16 is the same 12 dB.",
+   "wrong": {
+    "A": "0.60 dB is the logarithm of 4.0 with no factor in front of it at all. A level difference carries a factor of twenty for pressures or ten for intensities.",
+    "B": "6.0 dB applies the factor of ten, which belongs to a ratio of intensities, to a ratio of pressures.",
+    "D": "24 dB applies the factor of twenty to the intensity ratio of 16, which counts the squaring of the pressure ratio twice over."
+   },
+   "category": "4D",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p3-q1",
+   "passageId": "cp5-p3",
+   "stem": "Treating the screw as iron and the plate as cobalt, which metal dissolves, and what is the standard potential of the cell?",
+   "choices": {
+    "A": "The steel screw dissolves, and the cell potential is 0.16 V.",
+    "B": "The steel screw dissolves, and the cell potential is 0.72 V.",
+    "C": "The cobalt plate dissolves, and the cell potential is 0.16 V.",
+    "D": "The cobalt plate dissolves, and the cell potential is 0.72 V."
+   },
+   "correct": "A",
+   "explanation": "Iron has the more negative reduction potential of the two, -0.44 V against -0.28 V, so iron is the more easily oxidised and the screw is the electrode that dissolves. The cell potential is the reduction potential of the half-reaction that runs forward, cobalt at -0.28 V, minus that of the one that runs in reverse, iron at -0.44 V, which is +0.16 V.",
+   "wrong": {
+    "B": "0.72 V adds the two magnitudes instead of subtracting the potentials. The difference between -0.28 and -0.44 is 0.16 V.",
+    "C": "The potential is right but the wrong metal is corroding. Cobalt is the less easily oxidised of the two, so it takes the reduction and survives.",
+    "D": "This has the anode and the arithmetic both wrong: cobalt is the cathode here, and 0.72 V comes from adding magnitudes rather than subtracting potentials."
+   },
+   "category": "4C",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "14"
+  },
+  {
+   "id": "cp5-p3-q2",
+   "passageId": "cp5-p3",
+   "stem": "What is the standard free energy change for the reaction that corrodes the screw, per mole of metal dissolved?",
+   "choices": {
+    "A": "-62 kJ/mol",
+    "B": "-31 kJ/mol",
+    "C": "-15 kJ/mol",
+    "D": "+31 kJ/mol"
+   },
+   "correct": "B",
+   "explanation": "Each iron atom that dissolves as Fe²⁺ gives up two electrons, so n is 2, and the standard free energy change is minus 2 times 96485 C/mol times 0.16 V, which is -31 kJ/mol. The sign is negative because the cell potential is positive, which is the thermodynamic statement that the pairing corrodes without help.",
+   "wrong": {
+    "A": "-62 kJ/mol takes n as 4. Iron dissolving as Fe²⁺ releases two electrons, as Table 1 shows in its half-reaction.",
+    "C": "-15 kJ/mol takes n as 1, which halves the charge moved per mole of iron and so halves the free energy.",
+    "D": "+31 kJ/mol has the right size and the wrong sign. A positive cell potential gives a negative free energy change, which is what makes the corrosion spontaneous."
+   },
+   "category": "4C",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "14"
+  },
+  {
+   "id": "cp5-p3-q3",
+   "passageId": "cp5-p3",
+   "stem": "At the steady 1.0 microampere measured in the test assembly, how much iron is lost from the screw in a year?",
+   "choices": {
+    "A": "0.025 mg",
+    "B": "4.6 mg",
+    "C": "9.1 mg",
+    "D": "18 mg"
+   },
+   "correct": "C",
+   "explanation": "A current of 1.0 microampere for 3.16 × 10⁷ s moves 32 C of charge, which is 32 divided by 96485, or 3.3 × 10⁻⁴ mol of electrons. Two electrons leave with each iron atom, so 1.6 × 10⁻⁴ mol of iron dissolves, and at 55.85 g/mol that is 9.1 mg. The figure is worth a moment: a microampere sounds like nothing, and over a year it costs the screw about nine milligrams.",
+   "wrong": {
+    "A": "0.025 mg is the loss in a day rather than a year. The question asks over 3.16 × 10⁷ s, not over 86400 s.",
+    "B": "4.6 mg divides the moles of electrons by four. Iron goes to Fe²⁺ here, which takes two electrons per atom.",
+    "D": "18 mg counts one electron per iron atom, which would be right for a metal dissolving as a singly charged ion."
+   },
+   "category": "4C",
+   "skill": "skill-4",
+   "difficulty": "hard",
+   "unit": "14"
+  },
+  {
+   "id": "cp5-p3-q4",
+   "passageId": "cp5-p3",
+   "stem": "What does the positive standard cell potential of the iron and cobalt pairing establish?",
+   "choices": {
+    "A": "That the corrosion is favoured under standard conditions, while saying nothing about how fast it proceeds.",
+    "B": "That the corrosion is favoured, and that a larger potential would necessarily mean a faster loss of metal.",
+    "C": "That the corrosion has an equilibrium constant below one, so no more than a trace of iron can dissolve.",
+    "D": "That the corrosion needs free energy supplied from outside, which the surrounding tissue provides."
+   },
+   "correct": "A",
+   "explanation": "A positive cell potential is equivalent to a negative standard free energy change, which settles the direction the reaction tends to go and nothing else. How quickly it gets there is a question about the rate, and at an implant the rate is set largely by oxide films: the passage notes that currents are measured in microamperes where the potential alone would allow amperes.",
+   "wrong": {
+    "B": "Thermodynamics and kinetics are independent here. A couple with a large potential can corrode imperceptibly slowly behind a passivating film, as chromium and titanium alloys do.",
+    "C": "A negative free energy change corresponds to an equilibrium constant above one, not below it. The constant for this couple is very large.",
+    "D": "A spontaneous reaction releases free energy rather than requiring it. A pairing that needed an external supply would show a negative cell potential."
+   },
+   "category": "5E",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p3-q5",
+   "passageId": "cp5-p3",
+   "stem": "Each of the following modifications would be expected to slow the loss of iron from the screw EXCEPT:",
+   "choices": {
+    "A": "plating the screw with a thin layer of copper, which is harder to oxidise than iron.",
+    "B": "coating the screw with zinc, which is more easily oxidised than iron.",
+    "C": "fitting an insulating polymer washer between the screw head and the plate.",
+    "D": "replacing the cobalt-chromium plate with one of the same steel as the screw."
+   },
+   "correct": "A",
+   "explanation": "Copper sits at +0.34 V, well above iron's -0.44 V, so pairing the two gives a cell potential of 0.78 V, nearly five times that of the iron and cobalt couple. A copper layer protects only while it is unbroken; at the first scratch or pore the small area of exposed iron becomes the anode of a stronger cell than before, and corrodes faster there than it did.",
+   "wrong": {
+    "B": "Zinc at -0.76 V is the more easily oxidised metal, so it becomes the anode and is consumed in place of the iron. That is what a sacrificial coating is.",
+    "C": "A galvanic cell needs a path for electrons between the two metals. Insulating them from one another leaves each to corrode on its own account, far more slowly.",
+    "D": "Two pieces of the same alloy have the same reduction potential, so there is no galvanic driving force between them and the couple is eliminated."
+   },
+   "category": "4C",
+   "skill": "skill-3",
+   "difficulty": "medium",
+   "unit": "14"
+  },
+  {
+   "id": "cp5-p4-q1",
+   "passageId": "cp5-p4",
+   "stem": "The 50.0 mL of hot aqueous solution is cooled to 25 °C and the crystals are collected. At most, how much of the drug is recovered?",
+   "choices": {
+    "A": "0.25 g",
+    "B": "4.50 g",
+    "C": "4.75 g",
+    "D": "5.00 g"
+   },
+   "correct": "C",
+   "explanation": "At 25 °C water holds 0.5 g of the drug per 100 mL, so 50.0 mL retains 0.25 g in solution. The rest comes out of solution: 5.00 g less 0.25 g is 4.75 g, a recovery of 95 per cent. The recovery is high because the cold solubility is low and because the hot solution was made up to the minimum volume.",
+   "wrong": {
+    "A": "0.25 g is the quantity that stays dissolved in the mother liquor and is lost, not the quantity recovered as crystals.",
+    "B": "4.50 g is the recovery from 100 mL of water, twice the minimum volume. Doubling the solvent doubles the drug the mother liquor carries away.",
+    "D": "5.00 g is the mass taken up at the start. Some drug must remain in solution at 25 °C, since the cold solubility is not zero."
+   },
+   "category": "5C",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p4-q2",
+   "passageId": "cp5-p4",
+   "stem": "Which solvent in Table 1 is the best choice for recrystallising this drug, and why?",
+   "choices": {
+    "A": "Ethanol, because it dissolves more of the drug hot than either of the others.",
+    "B": "Toluene, because the drug is less soluble in it at 25 °C than in either of the others.",
+    "C": "A hot mixture of ethanol and toluene, because a mixed solvent dissolves more than either component alone.",
+    "D": "Water, because it holds twenty times as much of the drug hot as it does cold."
+   },
+   "correct": "D",
+   "explanation": "What matters is the ratio of hot solubility to cold, since the hot figure sets the volume needed and the cold figure sets what is lost. Water goes from 0.5 to 10.0 g/100 mL, a factor of twenty; ethanol from 9.0 to 36.0, a factor of four; toluene from 0.2 to 0.5, a factor of 2.5. Water also dissolves enough when hot for the volumes to stay manageable.",
+   "wrong": {
+    "A": "Ethanol does dissolve the most when hot, but it also dissolves 9.0 g per 100 mL cold, so most of a 5.00 g crop would stay in the mother liquor.",
+    "B": "A low cold solubility is only half of what is wanted. Toluene dissolves just 0.5 g per 100 mL hot, so 5.00 g would need a litre of it and would barely crystallise on cooling.",
+    "C": "Mixed solvents are used in recrystallisation, but to tune solubility, not to raise it; and nothing in Table 1 supports the claim that a mixture dissolves more than both components."
+   },
+   "category": "5C",
+   "skill": "skill-4",
+   "difficulty": "easy",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p4-q3",
+   "passageId": "cp5-p4",
+   "stem": "The recrystallised solid is compared with the crude material. Which of the following are expected? I. A melting point that begins higher. II. A narrower range between the start and the end of melting. III. A greater mass of solid than was taken up.",
+   "choices": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and II only",
+    "D": "I, II and III"
+   },
+   "correct": "C",
+   "explanation": "An impurity lowers the temperature at which melting begins and spreads melting over a wider range, so removing it does both of the first two things, and the figures bear it out: 151 to 158 °C before, 162 to 163 °C after. III is impossible. Purification can only discard material, and the mother liquor always leaves with some of the compound dissolved in it.",
+   "wrong": {
+    "A": "I is true, but II is as well: the crude melted over seven degrees and the purified solid over one, which is the sharpening a clean lattice produces.",
+    "B": "II is true but incomplete. The onset of melting rises too, from 151 to 162 °C, because a soluble impurity depresses it.",
+    "D": "III is the statement that fails: a recrystallisation recovers less than it starts with, here about 95 per cent at best."
+   },
+   "category": "5C",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p4-q4",
+   "passageId": "cp5-p4",
+   "stem": "What do the two aqueous solubilities in Table 1 indicate about dissolving this drug in water?",
+   "choices": {
+    "A": "Dissolution is endothermic, so heating shifts the dissolution equilibrium toward the dissolved drug.",
+    "B": "Dissolution is exothermic, which is why more of the drug dissolves at the higher temperature.",
+    "C": "Dissolution is endothermic, but the equilibrium constant for it is fixed and only the rate of dissolving changes.",
+    "D": "Dissolution is athermal, and the rise in solubility reflects the fall in the viscosity of hot water."
+   },
+   "correct": "A",
+   "explanation": "Solubility is the position of an equilibrium between solid and dissolved drug, and it rises twentyfold between 25 and 70 °C. By Le Chatelier's principle, a rise in temperature shifts an equilibrium in the direction that absorbs heat, so the forward direction here must be the endothermic one: the energy needed to break the lattice is more than the solvation returns.",
+   "wrong": {
+    "B": "An exothermic dissolution becomes less favoured as the temperature rises, so its solubility falls with heating. Calcium hydroxide and most gases in water behave that way.",
+    "C": "A temperature change does alter an equilibrium constant whenever the enthalpy change is not zero, and a solubility that rises twentyfold is that constant changing, not merely a faster approach to the same one.",
+    "D": "Viscosity governs how fast a solid dissolves, not how much. The saturation point is a thermodynamic limit, and it has moved."
+   },
+   "category": "5E",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p5-q1",
+   "passageId": "cp5-p5",
+   "stem": "What is the purification factor for the gel filtration step, the figure Table 1 leaves out?",
+   "choices": {
+    "A": "1.17-fold",
+    "B": "52.5-fold",
+    "C": "70-fold",
+    "D": "140-fold"
+   },
+   "correct": "C",
+   "explanation": "The purification factor is the specific activity divided by the specific activity of the lysate: 140 divided by 2.0 units/mg, which is 70-fold. The column's own contribution is modest, from 120 to 140 units/mg, but the factor is quoted against the starting material throughout the table, which is why it climbs to 70 while the step itself gains only a sixth.",
+   "wrong": {
+    "A": "1.17-fold is the gain over the preceding step, 140 divided by 120. Every other row of the table is quoted against the lysate instead.",
+    "B": "52.5-fold is the yield from the last column of the table, the activity left as a percentage of the lysate's. Yield and purification measure different things.",
+    "D": "140-fold is the specific activity itself. It becomes a purification factor only after division by the lysate's 2.0 units/mg."
+   },
+   "category": "5C",
+   "skill": "skill-4",
+   "difficulty": "medium",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p5-q2",
+   "passageId": "cp5-p5",
+   "stem": "The anion exchange step removes four fifths of the protein but only a fifth of the activity. Which inference does that best support?",
+   "choices": {
+    "A": "The lysate assay overstated the activity, so the apparent loss of a fifth is an artefact of the first row.",
+    "B": "Most of the protein in the lysate is denatured by the salt gradient, while the enzyme survives it.",
+    "C": "The enzyme is a minor component of the lysate but has an unusually high turnover number.",
+    "D": "Most of the protein in the lysate fails to bind the column under conditions where the enzyme binds and is recovered."
+   },
+   "correct": "D",
+   "explanation": "Specific activity is what settles it, and it rises from 2.0 to 8.0 units/mg, exactly the fourfold the protein-to-activity figures imply. That is what selective retention looks like: contaminating protein passes through unbound at pH 8.0 while the enzyme, whose isoelectric point of 5.2 leaves it negatively charged there, is held and then eluted with salt.",
+   "wrong": {
+    "A": "An overstated starting activity would inflate the apparent loss, but it cannot explain the fourfold rise in specific activity, which compares protein and activity measured on the same samples.",
+    "B": "Denaturing the contaminants would not remove them from the protein assay, which counts protein whether it is folded or not. The protein mass itself fell, so the contaminants left the column.",
+    "C": "The turnover number is a property of the enzyme and cannot be read from a purification table at all; the same figures would appear for a sluggish enzyme present in larger amounts."
+   },
+   "category": "5C",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p5-q3",
+   "passageId": "cp5-p5",
+   "stem": "Why does a buffer containing free imidazole release the tagged enzyme from the nickel column?",
+   "choices": {
+    "A": "Imidazole lowers the pH of the buffer, which protonates the nickel ions and strips their charge.",
+    "B": "Imidazole offers the nickel the same kind of lone pair the tag's side chains offer, and competes for the sites.",
+    "C": "Imidazole reduces the nickel to the metal, which no longer coordinates the histidine side chains.",
+    "D": "Imidazole is a detergent, and it displaces the tag by disrupting hydrophobic contact with the resin."
+   },
+   "correct": "B",
+   "explanation": "The tag is held by coordinate bonds: a nitrogen lone pair on each imidazole ring of a histidine side chain is donated to the nickel ion. Free imidazole in solution is the same ring without the protein attached, so it binds the same sites, and at a high enough concentration it occupies them by weight of numbers, leaving the protein to wash off. Lowering the pH works too, by protonating the ring nitrogen so that it has no lone pair to donate.",
+   "wrong": {
+    "A": "Imidazole is a weak base, so adding it raises the pH if anything; and it is the ligand's nitrogen, not the metal ion, that a proton would compete for.",
+    "C": "Nothing in the elution is a redox reaction. Reducing the nickel would ruin the column, and the resin is reused many times after imidazole elution.",
+    "D": "The interaction being broken is a coordinate bond to a metal ion, not a hydrophobic contact, and imidazole is a small water-soluble heterocycle rather than a detergent."
+   },
+   "category": "5D",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p5-q4",
+   "passageId": "cp5-p5",
+   "stem": "Why is the activity assay run with substrate far above the concentration that half-saturates the enzyme?",
+   "choices": {
+    "A": "So that the rate is proportional to the amount of enzyme and insensitive to how much substrate has been used up.",
+    "B": "So that the rate is proportional to the substrate concentration, which is the quantity the assay measures most precisely.",
+    "C": "So that the enzyme is driven past its maximum rate, which makes small amounts of it detectable.",
+    "D": "So that any inhibitor carried over from the previous column is diluted below the concentration that matters."
+   },
+   "correct": "A",
+   "explanation": "Well above half-saturation the enzyme is working at close to its maximum rate, which is proportional to how much enzyme is present and independent of substrate concentration: the reaction is zero order in substrate. That is what makes a unit a measure of enzyme rather than of substrate supply, and it also means the rate stays constant as the assay runs and substrate is consumed, so a straight line can be fitted to the progress curve.",
+   "wrong": {
+    "B": "A rate proportional to substrate concentration is what saturating conditions are chosen to avoid, since the reading would then fall as the assay proceeded and would depend on the substrate stock.",
+    "C": "No amount of substrate takes an enzyme past its maximum rate; that rate is the ceiling the saturating condition approaches.",
+    "D": "Excess substrate does not dilute a carried-over inhibitor, and it would relieve only a competitive one. Buffer exchange, not substrate concentration, deals with carry-over."
+   },
+   "category": "5E",
+   "skill": "skill-3",
+   "difficulty": "hard",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p6-q1",
+   "passageId": "cp5-p6",
+   "stem": "5.00 g of the crystalline alpha anomer is dissolved in water to 50.0 mL and read at once in a 2.00 dm tube. What rotation is observed?",
+   "choices": {
+    "A": "+5.6 degrees",
+    "B": "+11.2 degrees",
+    "C": "+22.4 degrees",
+    "D": "+112 degrees"
+   },
+   "correct": "C",
+   "explanation": "The concentration is 5.00 g in 50.0 mL, which is 0.100 g/mL, and the observed rotation is the specific rotation multiplied by that concentration and by the path in decimetres: 112 times 0.100 times 2.00, which is +22.4 degrees. Reading at once matters, because the figure begins to fall as soon as the sugar starts to equilibrate.",
+   "wrong": {
+    "A": "+5.6 degrees halves the path length instead of doubling it, as though the tube were 0.500 dm rather than 2.00 dm.",
+    "B": "+11.2 degrees is the reading in a 1.00 dm tube, the conditions used for the figures in the passage. This tube is twice as long.",
+    "D": "+112 degrees is the specific rotation itself, which is the rotation for the standard 1 g/mL in a 1 dm tube, not for this solution."
+   },
+   "category": "4D",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-p6-q2",
+   "passageId": "cp5-p6",
+   "stem": "What is the relationship between the two crystalline anomers?",
+   "choices": {
+    "A": "They are enantiomers, since their specific rotations differ.",
+    "B": "They are diastereomers, differing in configuration at one stereocentre only.",
+    "C": "They are conformers, interconverting by a flip of the six-membered ring.",
+    "D": "They are constitutional isomers, differing in which oxygen closes the ring."
+   },
+   "correct": "B",
+   "explanation": "Glucose has several stereocentres, and the two anomers differ at exactly one of them, the anomeric carbon; the rest of the molecule is identical. Stereoisomers that are not mirror images are diastereomers, and that is the correct name here. It is also why they have different physical properties, including two quite different specific rotations and different melting points.",
+   "wrong": {
+    "A": "Enantiomers are mirror images at every stereocentre and have specific rotations equal in size and opposite in sign. Both of these rotate light the same way, by +112 and +18.7.",
+    "C": "Conformers interconvert by rotation about single bonds and cannot be separated at room temperature. These two are isolated as separate crystalline solids.",
+    "D": "Constitutional isomers differ in which atoms are bonded to which. Both anomers close the same ring using the same two carbons and the same oxygen."
+   },
+   "category": "5D",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p6-q3",
+   "passageId": "cp5-p6",
+   "stem": "What percentage of the sugar is the alpha anomer once the rotation has settled?",
+   "choices": {
+    "A": "4.7%",
+    "B": "36%",
+    "C": "47%",
+    "D": "64%"
+   },
+   "correct": "B",
+   "explanation": "The settled rotation is the mole-weighted mean of the two specific rotations, so if the alpha fraction is x then 112x plus 18.7 times (1 - x) equals 52.7. That gives 93.3x equal to 34.0, so x is 0.36, which is 36 per cent. Just over a third of the sugar is the alpha anomer at equilibrium, which fits the observation that the mixture rotates light much less than the alpha crystal does.",
+   "wrong": {
+    "A": "4.7% divides the settled rotation of the solution, 5.27 degrees in a 1.00 dm tube, by the specific rotation 112. Those are not quantities of the same kind.",
+    "C": "47% divides the settled specific rotation of 52.7 by 112, which would be the answer only if the beta anomer did not rotate light at all. It rotates by +18.7.",
+    "D": "64% is the fraction of the other anomer. The two make up the mixture between them, so this is the complement of the figure asked for."
+   },
+   "category": "5E",
+   "skill": "skill-4",
+   "difficulty": "medium",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p6-q4",
+   "passageId": "cp5-p6",
+   "stem": "Both curves in Figure 1 approach the same final rotation. Which conclusion about the mechanism does that support?",
+   "choices": {
+    "A": "The two anomers must be enantiomers, since equal mixtures of enantiomers always share one rotation.",
+    "B": "The ring must flip between two chair conformations, which averages the rotation of the solution.",
+    "C": "The configuration at the anomeric carbon must invert directly, with no bond to that carbon broken.",
+    "D": "The ring must open to the free aldehyde and close again onto either face of its carbonyl carbon."
+   },
+   "correct": "D",
+   "explanation": "Two different starting solids reaching one final rotation means both are reaching the same mixture, so each anomer must have a route to the other. The hemiacetal supplies it: the ring opens to the open-chain aldehyde, and when the hydroxyl closes again it can attack either face of the planar carbonyl carbon, giving both anomers. The passage's other evidence points the same way, since a methyl glycoside, which cannot open, does not drift at all.",
+   "wrong": {
+    "A": "A single rotation shared by two samples says they have the same composition, not that the components are mirror images; and enantiomers would rotate light oppositely, which +112 and +18.7 do not.",
+    "B": "A chair flip changes conformation, not configuration, so it cannot turn one anomer into the other, and conformational change is far too fast to be followed over an hour.",
+    "C": "Direct inversion without breaking a bond to the anomeric carbon is not a mechanism available to it; the configuration at that carbon can only change if one of its bonds is broken and remade."
+   },
+   "category": "5D",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p6-q5",
+   "passageId": "cp5-p6",
+   "stem": "Why does the rotation of a methyl glycoside hold steady in neutral water?",
+   "choices": {
+    "A": "Its anomeric carbon bears two ether oxygens, so there is no hydroxyl to be lost and the ring cannot open.",
+    "B": "Its anomeric carbon is no longer a stereocentre once the hydroxyl has been replaced by a methoxy group.",
+    "C": "The methyl group is too bulky for water to reach the anomeric carbon, so no exchange with the solvent occurs.",
+    "D": "A glycoside is already an equal mixture of both anomers, so no further change of rotation is possible."
+   },
+   "correct": "A",
+   "explanation": "A hemiacetal carbon carries one ether oxygen and one hydroxyl, and it is the hydroxyl that leaves when the ring opens to the carbonyl. Capping it as a methyl ether gives an acetal, with two ether oxygens and no leaving group available under neutral conditions, so there is no open-chain form to pass through and no route from one anomer to the other. Acid does hydrolyse an acetal, which is how glycosides are cleaved.",
+   "wrong": {
+    "B": "The anomeric carbon of a methyl glycoside still carries four different groups, so it remains a stereocentre; that is why alpha and beta methyl glycosides are distinct compounds with distinct rotations.",
+    "C": "A methoxy group is small, and the objection is not steric: the hemiacetal's own hydroxyl is no bulkier. What has gone is the leaving group, not the room to approach.",
+    "D": "A glycoside is prepared and isolated as one anomer. Being unable to mutarotate is precisely what keeps it from becoming a mixture."
+   },
+   "category": "5D",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p7-q1",
+   "passageId": "cp5-p7",
+   "stem": "Which substituent in Table 1 leaves the ring LEAST reactive toward the nitronium ion?",
+   "choices": {
+    "A": "the methyl group",
+    "B": "the hydrogen of benzene itself",
+    "C": "the chlorine",
+    "D": "the nitro group"
+   },
+   "correct": "D",
+   "explanation": "Relative rate is the measure asked for, and the nitro group's is 6 × 10⁻⁸, seven orders of magnitude below benzene. It withdraws density both through the sigma bond and by resonance into its own oxygens, so the cationic intermediate is left with no help at all from the substituent, and the barrier to forming it is raised accordingly.",
+   "wrong": {
+    "A": "The methyl group is the only activating substituent in the table, raising the rate to 25 times that of benzene by donating density into the ring.",
+    "B": "Benzene is the reference at a relative rate of 1.0, so two entries in the table are below it. The question asks for the least reactive of the four.",
+    "C": "Chlorine does deactivate, to 0.033 of benzene's rate, but that is still more than five orders of magnitude above the nitro-substituted ring."
+   },
+   "category": "5D",
+   "skill": "skill-4",
+   "difficulty": "easy",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p7-q2",
+   "passageId": "cp5-p7",
+   "stem": "Chlorine slows nitration yet sends 99 per cent of the product to the ortho and para positions. What accounts for the combination?",
+   "choices": {
+    "A": "Chlorine withdraws density by resonance, which slows every position, but relieves crowding at the meta position.",
+    "B": "Chlorine withdraws density through the sigma bond, slowing all positions, while a lone pair it can donate stabilises only the ortho and para intermediates.",
+    "C": "Chlorine is large enough to block the meta positions sterically, so attack happens where there is room for the nitro group.",
+    "D": "Chlorine is displaced by the nitronium ion and then returns to the ring, which fixes the product at the positions next to it."
+   },
+   "correct": "B",
+   "explanation": "The two effects run in opposite directions and act on different things. Inductively, chlorine is electronegative and pulls density out of the whole ring, which destabilises the cationic intermediate wherever attack occurs and makes nitration 30 times slower than on benzene. By resonance it can donate a lone pair, but only into the cation whose positive charge reaches the carbon bearing it, which happens for ortho and para attack and not for meta. So the rate falls and the distribution still favours ortho and para.",
+   "wrong": {
+    "A": "Chlorine's resonance contribution is donation, not withdrawal: it has lone pairs to lend and no empty orbital or electronegative appendage to accept into.",
+    "C": "Chlorine is not bulky enough to control this distribution, and a steric argument predicts the wrong pattern anyway, since the ortho positions are the crowded ones and they take 30 per cent of the product.",
+    "D": "The chlorine stays where it is. Aromatic substitution replaces a hydrogen, and the halogen is still on the ring in the product."
+   },
+   "category": "5B",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-p7-q3",
+   "passageId": "cp5-p7",
+   "stem": "Where does the second nitro group go when 4-nitrotoluene is nitrated?",
+   "choices": {
+    "A": "Equally at the two kinds of free position, since the two substituents direct against one another.",
+    "B": "Nowhere: the ring already carries a nitro group, so no further substitution is possible.",
+    "C": "Next to the nitro group, since the stronger electronic effect in the molecule is the one that decides.",
+    "D": "Next to the methyl group, which is also the position two carbons away from the nitro group."
+   },
+   "correct": "D",
+   "explanation": "Take the two substituents in turn. The methyl group directs ortho and para; the para position is occupied by the nitro group, so its remaining choice is the two carbons flanking the methyl. The nitro group directs meta to itself, and the carbons meta to it are those same two. Both substituents therefore point at the same pair of positions, and the product is the ring nitrated beside the methyl group.",
+   "wrong": {
+    "A": "The two groups do not direct against one another here. Ortho to the methyl and meta to the nitro group name the same carbons, which is why this substitution is a clean one.",
+    "B": "A deactivated ring reacts more slowly, not never: nitrobenzene is nitrated under more forcing conditions, and the methyl group here helps as well.",
+    "C": "The position next to the nitro group is meta to the methyl, which neither substituent favours. A conflict would have to be resolved this way, but there is no conflict."
+   },
+   "category": "5D",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-p7-q4",
+   "passageId": "cp5-p7",
+   "stem": "By how much does the nitro group raise the free energy barrier to nitration at 298 K, given its relative rate in Table 1? (R = 8.314 J/(mol K))",
+   "choices": {
+    "A": "-41 kJ/mol",
+    "B": "17.9 kJ/mol",
+    "C": "41 kJ/mol",
+    "D": "95 kJ/mol"
+   },
+   "correct": "C",
+   "explanation": "A ratio of rates is an exponential in the difference of barriers, so the difference is RT multiplied by the natural logarithm of the ratio. Here the ratio is 1 divided by 6 × 10⁻⁸, which is 1.67 × 10⁷, whose natural logarithm is 16.6. Multiplying by 8.314 and by 298 gives 41 kJ/mol. A barrier raised by 41 kJ/mol costing seven orders of magnitude in rate is the usual order of things at room temperature.",
+   "wrong": {
+    "A": "-41 kJ/mol has the sign reversed, which would say that the nitro group lowers the barrier. Nitrobenzene reacts far more slowly than benzene, so its barrier is the higher one.",
+    "B": "17.9 kJ/mol uses the logarithm to base ten in place of the natural logarithm, which leaves the answer short by a factor of 2.303.",
+    "D": "95 kJ/mol applies the factor of 2.303 after the natural logarithm has already been taken, so the conversion between the two logarithms is made twice."
+   },
+   "category": "5E",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p8-q1",
+   "passageId": "cp5-p8",
+   "stem": "A smaller pack holds 25.0 g of NH₄NO₃ and the same 150 mL of water at 25.0 °C. What temperature does it reach?",
+   "choices": {
+    "A": "5.8 °C",
+    "B": "11.0 °C",
+    "C": "14.0 °C",
+    "D": "15.4 °C"
+   },
+   "correct": "C",
+   "explanation": "25.0 g is 0.3125 mol, which absorbs 0.3125 times 25.7, or 8.03 kJ. The solution now weighs 175 g, so the fall is 8030 divided by 175 and by 4.18, which is 11.0 K, and the pack reaches 14.0 °C. Halving the salt does not halve the cooling, because the solution being cooled is lighter as well.",
+   "wrong": {
+    "A": "5.8 °C is the temperature the full 50.0 g pack reaches. Half the salt absorbs half the heat, so the smaller pack cannot get as cold.",
+    "B": "11.0 °C is the size of the temperature fall, not the temperature reached. It has to be subtracted from the starting 25.0 °C.",
+    "D": "15.4 °C halves the 19.2 K fall of the full pack, which assumes the mass being cooled is unchanged. It is 175 g rather than 200 g."
+   },
+   "category": "5E",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p8-q2",
+   "passageId": "cp5-p8",
+   "stem": "Dissolving ammonium nitrate absorbs heat, yet it happens without any help. Which account of that is correct?",
+   "choices": {
+    "A": "The entropy gained in scattering an ordered lattice as hydrated ions outweighs the enthalpy cost at room temperature.",
+    "B": "The entropy of the system falls as water orders itself around the ions, and a fall in entropy drives a process forward.",
+    "C": "Spontaneity is settled by enthalpy alone, so the dissolution must in fact be weakly exothermic once mixing is included.",
+    "D": "The surroundings supply the free energy needed, which is why the pack must be squeezed before it will work."
+   },
+   "correct": "A",
+   "explanation": "Direction is set by the free energy change, which is the enthalpy change less the temperature multiplied by the entropy change. Here the first term is positive, 25.7 kJ/mol, but breaking a crystal into ions free to wander through a liquid is a large positive entropy change, and at 298 K the product of temperature and entropy change is the larger of the two. The free energy change is therefore negative and the salt dissolves, cooling its surroundings as it goes.",
+   "wrong": {
+    "B": "Water does order itself around each ion, but that is a local effect inside a much larger gain as the lattice disperses; and a fall in the system's entropy opposes a process rather than driving it.",
+    "C": "Enthalpy alone does not settle spontaneity, which is the whole point of an endothermic process that proceeds. The measured enthalpy of solution is positive, as the cooling shows.",
+    "D": "Squeezing only breaks the inner pouch so that salt and water meet. No free energy is supplied: the heat absorbed comes from the solution's own thermal energy, which is why it cools."
+   },
+   "category": "5E",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p8-q3",
+   "passageId": "cp5-p8",
+   "stem": "Why is the enthalpy of solution of CaCl₂ strongly negative where that of NH₄NO₃ is slightly positive?",
+   "choices": {
+    "A": "Its lattice is the weaker of the two, so less energy is needed to pull the crystal apart.",
+    "B": "Its cation is small and doubly charged, so hydrating it releases much more than enough to pay for the lattice.",
+    "C": "It releases three ions per formula unit rather than two, and each ion contributes the same hydration enthalpy.",
+    "D": "Its ions are larger, so they fit into the hydrogen-bonded structure of water without disturbing it."
+   },
+   "correct": "B",
+   "explanation": "The enthalpy of solution is what is left after the lattice enthalpy is paid for out of the hydration enthalpies, and both terms grow with charge density. A calcium ion carries two charges on a small ion, so water dipoles are drawn in hard and the hydration enthalpy is very large and negative, large enough to overpay the lattice term and leave 82.8 kJ/mol released. Ammonium and nitrate are both singly charged and bulky, and their hydration barely covers their lattice.",
+   "wrong": {
+    "A": "A doubly charged cation makes for a stronger lattice, not a weaker one; the lattice enthalpy of calcium chloride is the larger of the two. The hydration term is what settles the sign.",
+    "C": "Ion count alone will not do it, because more ions means a stronger lattice to break as well. Hydration enthalpy per ion depends on charge and size, and is not the same for all.",
+    "D": "Larger ions are hydrated more weakly, which pushes the enthalpy of solution in the positive direction. Calcium's small radius is part of why it goes the other way."
+   },
+   "category": "5B",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-p8-q4",
+   "passageId": "cp5-p8",
+   "stem": "Which of the following are true of dissolving NH₄NO₃ in water? I. Its solubility rises as the temperature rises. II. The equilibrium constant for its dissolution rises as the temperature rises. III. The entropy change of the system is positive.",
+   "choices": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and II only",
+    "D": "I, II and III"
+   },
+   "correct": "D",
+   "explanation": "All three hold, and they are the same fact told three ways. Dissolution here is endothermic, so raising the temperature shifts the equilibrium toward solution, which is both the rise in solubility of I and the rise in the equilibrium constant of II. III is what allows an endothermic process to be spontaneous at all: the entropy change of the system must be positive and large enough that the temperature times it exceeds 25.7 kJ/mol.",
+   "wrong": {
+    "A": "I is true but so is II, since a solubility that changes with temperature is an equilibrium constant changing with temperature; the two statements describe the same shift.",
+    "B": "II is true but incomplete. The constant that rises is the ratio of dissolved ions to solid, so the solubility of I rises with it.",
+    "C": "III is as true as the other two. An endothermic process that runs by itself at 298 K must be driven by a positive entropy change in the system."
+   },
+   "category": "5E",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p8-q5",
+   "passageId": "cp5-p8",
+   "stem": "Treating the salt as fully dissociated and the solution as ideal, by how much is the freezing point of the solution in the used 50.0 g pack depressed? (Kf for water is 1.86 °C kg/mol)",
+   "choices": {
+    "A": "7.75 °C",
+    "B": "8.33 °C",
+    "C": "11.6 °C",
+    "D": "15.5 °C"
+   },
+   "correct": "D",
+   "explanation": "Freezing point depression counts dissolved particles, per kilogram of solvent. 50.0 g of NH₄NO₃ is 0.625 mol, which gives 1.25 mol of ions, and the solvent is 0.150 kg of water, so the particle molality is 8.33 mol/kg. Multiplying by 1.86 gives 15.5 °C. Treating the salt as fully dissociated flatters the answer a little, since ions at this concentration do not behave independently, but the order of magnitude is right and it is why such salts are used to make freezing baths.",
+   "wrong": {
+    "A": "7.75 °C counts one particle per formula unit. The salt dissociates into two ions, and a colligative property counts particles rather than formula units.",
+    "B": "8.33 °C is the particle molality in mol/kg, quoted as though it were the depression. It still has to be multiplied by Kf.",
+    "C": "11.6 °C divides by the 200 g mass of the whole solution. Molality is per kilogram of solvent, which is the 150 mL of water."
+   },
+   "category": "5A",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-p9-q1",
+   "passageId": "cp5-p9",
+   "stem": "What is the total calcium concentration of the dialysate sample?",
+   "choices": {
+    "A": "0.750 mM",
+    "B": "1.50 mM",
+    "C": "3.00 mM",
+    "D": "10.0 mM"
+   },
+   "correct": "B",
+   "explanation": "The titre delivers 0.0100 M times 3.75 mL, which is 3.75 × 10⁻⁵ mol of EDTA, and the complex is one ligand to one ion, so that is also the number of moles of calcium. Dividing by the 25.00 mL of sample gives 1.50 × 10⁻³ M, or 1.50 mM, which is the range a dialysate is formulated to.",
+   "wrong": {
+    "A": "0.750 mM halves the result, as though two ligands were needed per metal ion. EDTA is hexadentate, and one molecule satisfies one ion.",
+    "C": "3.00 mM doubles the result, as though each ligand took two metal ions. The complex is one to one whatever the charge on the metal.",
+    "D": "10.0 mM divides the moles of EDTA by the titrant volume rather than the sample volume, which simply returns the concentration of the titrant."
+   },
+   "category": "5A",
+   "skill": "skill-2",
+   "difficulty": "easy",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-p9-q2",
+   "passageId": "cp5-p9",
+   "stem": "Reported in the units a clinical laboratory uses, what is that concentration?",
+   "choices": {
+    "A": "0.601 mg/dL",
+    "B": "1.50 mg/dL",
+    "C": "6.01 mg/dL",
+    "D": "60.1 mg/dL"
+   },
+   "correct": "C",
+   "explanation": "1.50 × 10⁻³ mol/L times 40.08 g/mol is 0.0601 g/L, which is 60.1 mg/L. A decilitre is a tenth of a litre, so the figure per decilitre is 6.01 mg. That is the right order for a dialysate, which is formulated a little above the ionised calcium of plasma; total plasma calcium is reported as about 9 to 10 mg/dL.",
+   "wrong": {
+    "A": "0.601 mg/dL divides the figure per litre by 100 rather than by 10. There are ten decilitres in a litre.",
+    "B": "1.50 mg/dL is the millimolar figure with a mass unit attached to it. Converting needs the molar mass of calcium.",
+    "D": "60.1 mg/dL is the concentration per litre, not per decilitre, so it is ten times too large for the unit it carries."
+   },
+   "category": "5A",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-p9-q3",
+   "passageId": "cp5-p9",
+   "stem": "What is the conditional formation constant of the calcium complex if the same titration is attempted at pH 4?",
+   "choices": {
+    "A": "1.8 × 10²",
+    "B": "1.8 × 10¹⁰",
+    "C": "5.0 × 10¹⁰",
+    "D": "1.4 × 10¹⁹"
+   },
+   "correct": "A",
+   "explanation": "A log of 10.7 means a formation constant of 5.0 × 10¹⁰, and the conditional constant is that multiplied by the fraction of ligand in the fully deprotonated form, which at pH 4 is 3.6 × 10⁻⁹. The product is 1.8 × 10². A constant of a couple of hundred is far too small for a sharp endpoint: the complex would be substantially dissociated at the equivalence point, and the colour change would be a slow drift rather than a jump.",
+   "wrong": {
+    "B": "1.8 × 10¹⁰ is the conditional constant at pH 10, where 0.35 of the ligand is fully deprotonated. That is the pH the titration is run at, not the pH asked about.",
+    "C": "5.0 × 10¹⁰ is the formation constant itself, which applies to the fully deprotonated ligand and takes no account of how little of it exists at pH 4.",
+    "D": "1.4 × 10¹⁹ divides by the fraction instead of multiplying by it. Protonating the ligand can only weaken its hold on the metal, so the conditional constant must come out below the formation constant."
+   },
+   "category": "5A",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "10"
+  },
+  {
+   "id": "cp5-p9-q4",
+   "passageId": "cp5-p9",
+   "stem": "Which addition to the procedure would best establish how much of the titre at pH 10 is due to calcium alone?",
+   "choices": {
+    "A": "Repeat the titration at pH 4, where the ligand no longer binds magnesium.",
+    "B": "Add a large excess of the ammonia buffer, which masks magnesium by complexing it.",
+    "C": "Titrate a larger sample, since the magnesium contribution does not grow with sample size.",
+    "D": "Titrate a second portion at pH 12, where magnesium has been precipitated as its hydroxide."
+   },
+   "correct": "D",
+   "explanation": "The interference is magnesium competing for the same ligand, so the fix is to take magnesium out of solution before titrating. At pH 12 it is thrown down as the hydroxide, while calcium hydroxide is soluble enough to stay in solution, and the second titre reports calcium alone; the difference between the two titres gives the magnesium. Both portions come from the same sample, so nothing else about the measurement has changed.",
+   "wrong": {
+    "A": "At pH 4 the ligand is almost entirely protonated and binds neither ion usefully, as the conditional constant of about 200 shows. The titration would simply fail rather than become selective.",
+    "B": "Ammonia does complex magnesium weakly, but nowhere near strongly enough to keep it from a ligand whose formation constant with magnesium has a logarithm of 8.8; and the buffer is already present at pH 10 while the interference occurs.",
+    "C": "Both ions scale with the volume taken, so a larger sample enlarges both contributions equally and leaves their ratio exactly where it was."
+   },
+   "category": "5E",
+   "skill": "skill-3",
+   "difficulty": "medium",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-p10-q1",
+   "passageId": "cp5-p10",
+   "stem": "In exercise the mean ejection pressure of the left ventricle rises to 120 mmHg and its stroke volume to 100 mL. What is its stroke work then?",
+   "choices": {
+    "A": "0.89 J",
+    "B": "1.12 J",
+    "C": "1.27 J",
+    "D": "1.60 J"
+   },
+   "correct": "D",
+   "explanation": "Work is pressure times volume: 120 mmHg is 1.60 × 10⁴ Pa and 100 mL is 1.00 × 10⁻⁴ m³, so the product is 1.60 J. Both factors have risen by a little over a quarter and a little under a half, and because they multiply, the work is nearly double the resting 0.89 J.",
+   "wrong": {
+    "A": "0.89 J is the resting value from Table 1, which neither the pressure nor the volume of the exercising ventricle supports.",
+    "B": "1.12 J raises the pressure to 120 mmHg but leaves the stroke volume at its resting 70 mL.",
+    "C": "1.27 J raises the stroke volume to 100 mL but leaves the mean pressure at its resting 95 mmHg."
+   },
+   "category": "4A",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "15"
+  },
+  {
+   "id": "cp5-p10-q2",
+   "passageId": "cp5-p10",
+   "stem": "At that stroke work, and a heart rate of 150 beats a minute, what is the mechanical power of the left ventricle?",
+   "choices": {
+    "A": "0.64 W",
+    "B": "1.60 W",
+    "C": "4.00 W",
+    "D": "240 W"
+   },
+   "correct": "C",
+   "explanation": "150 beats a minute is 2.50 beats a second, and power is work per beat times beats per second: 1.60 times 2.50 is 4.00 W. The resting figure for both ventricles together was 1.20 W, so the left ventricle alone is now delivering more than three times the mechanical power of the whole heart at rest.",
+   "wrong": {
+    "A": "0.64 W divides the work per beat by the beats per second instead of multiplying. More beats a second means more power, not less.",
+    "B": "1.60 W is the work of a single beat quoted as a power, which would be right only at one beat a second, or 60 a minute.",
+    "D": "240 W uses 150 beats a minute as though it were 150 beats a second. The conversion by 60 has been left out."
+   },
+   "category": "4A",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "15"
+  },
+  {
+   "id": "cp5-p10-q3",
+   "passageId": "cp5-p10",
+   "stem": "At rest, about what fraction of the left ventricle's stroke work is the kinetic energy given to the ejected blood?",
+   "choices": {
+    "A": "0.4%",
+    "B": "4%",
+    "C": "8%",
+    "D": "16%"
+   },
+   "correct": "B",
+   "explanation": "The kinetic energy is half of 0.070 kg times the square of 1.0 m/s, which is 0.035 J, against a stroke work of 0.89 J: about 4 per cent. The term is small enough to ignore at rest, which is why the pressure-volume product is quoted as the stroke work, and large enough to matter when the velocity is several times higher.",
+   "wrong": {
+    "A": "0.4% follows from taking the mass of the ejected blood as 7.0 g. 70 mL of blood has a mass of about 0.070 kg, ten times that.",
+    "C": "8% leaves out the factor of one half in the kinetic energy, and so doubles the term.",
+    "D": "16% uses the peak velocity of 2.0 m/s rather than the mean of 1.0 m/s. Since the term goes as the square of speed, that quadruples it."
+   },
+   "category": "4A",
+   "skill": "skill-4",
+   "difficulty": "hard",
+   "unit": "15"
+  },
+  {
+   "id": "cp5-p10-q4",
+   "passageId": "cp5-p10",
+   "stem": "Why is the right ventricle's stroke work so much smaller than the left ventricle's?",
+   "choices": {
+    "A": "Because the pulmonary circuit offers far less resistance, so the same volume is moved against a much lower pressure.",
+    "B": "Because the right ventricle ejects its blood more slowly, and work done slowly is less than the same work done quickly.",
+    "C": "Because the right ventricle's stroke volume is smaller, as its lower ejection pressure implies.",
+    "D": "Because blood entering the lungs is less viscous, so less work is lost to friction along the way."
+   },
+   "correct": "A",
+   "explanation": "Work is pressure times volume, and the volumes are identical: both ventricles move 70 mL a beat, since they sit in series in one circuit. What differs is the pressure each must develop, 95 mmHg against 15 mmHg, and that difference is set by the resistance downstream of each. The pulmonary vessels are short, numerous and distensible, so a mean pressure under a sixth of the systemic one drives the same flow.",
+   "wrong": {
+    "B": "Work does not depend on how long it takes; the rate of doing it is power. The two ventricles in any case eject over much the same interval.",
+    "C": "The two stroke volumes are the same 70 mL in Table 1, as they must be over time for two pumps in series.",
+    "D": "It is the same blood in both circuits, so viscosity cannot differ between them; and the resistance difference lies in the geometry of the vessels, not in the fluid."
+   },
+   "category": "4B",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-d1",
+   "passageId": null,
+   "stem": "A bag of saline hangs with its fluid surface 1.2 m above a vein in which the pressure is 10 mmHg. What gauge pressure does the fluid column alone produce at the needle? (density 1.0 × 10³ kg/m³, g = 9.8 m/s², 1 mmHg = 133 Pa)",
+   "choices": {
+    "A": "8.8 mmHg",
+    "B": "78 mmHg",
+    "C": "88 mmHg",
+    "D": "98 mmHg"
+   },
+   "correct": "C",
+   "explanation": "The pressure a stationary column adds is the density times g times the height: 1.0 × 10³ times 9.8 times 1.2, which is 1.2 × 10⁴ Pa. Dividing by 133 Pa per mmHg gives 88 mmHg. Comfortably above the 10 mmHg in the vein, which is why the fluid runs in; lower the bag toward the arm and the infusion stops.",
+   "wrong": {
+    "A": "8.8 mmHg is out by a factor of ten, from dividing the 1.2 × 10⁴ Pa by 1330 rather than by 133.",
+    "B": "78 mmHg subtracts the venous pressure, which gives the net driving pressure rather than what the column itself produces.",
+    "D": "98 mmHg adds the venous pressure to the column's contribution. The pressure in the vein opposes the infusion rather than assisting it."
+   },
+   "category": "4B",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-d2",
+   "passageId": null,
+   "stem": "Two leads of resistance 2.0 kΩ and 6.0 kΩ are connected in parallel across a 12 V source. What current does the source deliver?",
+   "choices": {
+    "A": "1.5 mA",
+    "B": "2.0 mA",
+    "C": "6.0 mA",
+    "D": "8.0 mA"
+   },
+   "correct": "D",
+   "explanation": "Resistances in parallel combine as reciprocals: one over 2.0 plus one over 6.0 kΩ gives a combined 1.5 kΩ. The current from the source is then 12 V divided by 1500 Ω, which is 8.0 mA. The same figure comes from adding the branch currents, 6.0 mA through the smaller resistance and 2.0 mA through the larger.",
+   "wrong": {
+    "A": "1.5 mA adds the resistances as though they were in series, giving 8.0 kΩ. Parallel resistances combine to less than either branch, not more than both.",
+    "B": "2.0 mA is the current in the 6.0 kΩ branch alone. The source supplies both branches.",
+    "C": "6.0 mA is the current in the 2.0 kΩ branch alone, which is the larger share but still not the whole."
+   },
+   "category": "4C",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "17"
+  },
+  {
+   "id": "cp5-d3",
+   "passageId": null,
+   "stem": "An ultrasound probe sends 5.0 MHz pulses into soft tissue, in which sound travels at 1540 m/s. What is the wavelength in the tissue?",
+   "choices": {
+    "A": "0.069 mm",
+    "B": "0.31 mm",
+    "C": "0.62 mm",
+    "D": "308 mm"
+   },
+   "correct": "B",
+   "explanation": "Wavelength is speed divided by frequency: 1540 divided by 5.0 × 10⁶, which is 3.1 × 10⁻⁴ m, or 0.31 mm. The figure sets the scale of detail the image can resolve along the beam, which is why a probe is chosen at the highest frequency that will still penetrate to the depth of interest.",
+   "wrong": {
+    "A": "0.069 mm uses the speed of sound in air, 343 m/s. The pulse travels in tissue, where sound is more than four times faster.",
+    "C": "0.62 mm is twice the wavelength. Axial resolution is often quoted as about half a wavelength, but the wavelength itself is what the question asks for.",
+    "D": "308 mm treats 5.0 MHz as 5.0 kHz, a thousandfold error in the frequency."
+   },
+   "category": "4D",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-d4",
+   "passageId": null,
+   "stem": "What is the greatest number of electrons that can occupy the shell with principal quantum number n = 3?",
+   "choices": {
+    "A": "6",
+    "B": "8",
+    "C": "10",
+    "D": "18"
+   },
+   "correct": "D",
+   "explanation": "The third shell holds an s, a p and a d subshell, with one, three and five orbitals respectively, and two electrons to an orbital: 2 plus 6 plus 10, which is 18. The general result is twice the square of n, and the 18 is why the fourth row of the periodic table is the first to be eighteen elements long.",
+   "wrong": {
+    "A": "6 is the capacity of the p subshell by itself, three orbitals at two electrons each.",
+    "B": "8 is the capacity of the second shell, which has only s and p subshells; it is also the octet of the simplest bonding rules.",
+    "C": "10 is the capacity of the d subshell by itself, and leaves out the s and p subshells that share the same shell."
+   },
+   "category": "4E",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-d5",
+   "passageId": null,
+   "stem": "Light of wavelength 300 nm falls on a metal whose work function is 3.00 eV. What is the greatest kinetic energy an ejected electron can have? (hc = 1240 eV nm)",
+   "choices": {
+    "A": "1.13 eV",
+    "B": "1.38 eV",
+    "C": "4.13 eV",
+    "D": "7.13 eV"
+   },
+   "correct": "A",
+   "explanation": "The photon carries 1240 divided by 300, which is 4.13 eV. The work function is the least energy needed to free an electron, so the most that can remain as kinetic energy is 4.13 less 3.00, or 1.13 eV. Electrons from deeper in the metal emerge with less, which is why the result is a maximum rather than a fixed value.",
+   "wrong": {
+    "B": "1.38 eV divides the photon energy by the work function. The work function is subtracted, not divided out, since both are energies and the balance is what is left over.",
+    "C": "4.13 eV is the whole photon energy, which would be the kinetic energy only if the electron were free to begin with.",
+    "D": "7.13 eV adds the work function instead of subtracting it. Freeing the electron costs energy and cannot add to what it carries away."
+   },
+   "category": "4E",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "16"
+  },
+  {
+   "id": "cp5-d6",
+   "passageId": null,
+   "stem": "Which of these atoms has the smallest atomic radius?",
+   "choices": {
+    "A": "Na",
+    "B": "Mg",
+    "C": "P",
+    "D": "Cl"
+   },
+   "correct": "D",
+   "explanation": "All four are in the same period, so each step to the right adds a proton without adding a shell. The effective nuclear charge felt by the outer electrons therefore grows across the period while the shielding barely changes, and the outer shell is pulled in tighter. Chlorine is furthest to the right of the four and has the smallest radius.",
+   "wrong": {
+    "A": "Sodium is the largest of the four, not the smallest: it has the fewest protons holding a third shell that all four possess.",
+    "B": "Magnesium is larger than both phosphorus and chlorine, since it sits three and five places to their left in the same period.",
+    "C": "Phosphorus is smaller than sodium and magnesium but still larger than chlorine, which carries two more protons in the same shell."
+   },
+   "category": "4E",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-d7",
+   "passageId": null,
+   "stem": "At 37 °C the ion product of water is 2.4 × 10⁻¹⁴. What is the pH of pure water at that temperature?",
+   "choices": {
+    "A": "1.55",
+    "B": "6.81",
+    "C": "7.00",
+    "D": "13.62"
+   },
+   "correct": "B",
+   "explanation": "In pure water the two ion concentrations are equal, so each is the square root of the ion product: 1.55 × 10⁻⁷ M. The negative logarithm of that is 6.81. Water at body temperature is still neutral, because hydrogen and hydroxide ions are present in equal amounts; neutrality is an equality of the two, and only at 25 °C does it happen to fall at 7.00.",
+   "wrong": {
+    "A": "1.55 reports the mantissa of the hydrogen ion concentration rather than its negative logarithm. A pH of 1.55 would be a strong acid.",
+    "C": "7.00 is the neutral pH at 25 °C. The ion product grows with temperature, so the neutral point moves down the pH scale as water is warmed.",
+    "D": "13.62 is the negative logarithm of the ion product itself, which is the sum of the pH and the pOH, not either one alone."
+   },
+   "category": "5A",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "10"
+  },
+  {
+   "id": "cp5-d8",
+   "passageId": null,
+   "stem": "Equal volumes of two 0.10 M solutions are mixed. Which pair gives a precipitate? (For CaSO₄, the solubility product is 4.9 × 10⁻⁵)",
+   "choices": {
+    "A": "NaCl and KNO₃",
+    "B": "CaCl₂ and Na₂SO₄",
+    "C": "NH₄Cl and MgSO₄",
+    "D": "KI and NaNO₃"
+   },
+   "correct": "B",
+   "explanation": "Mixing equal volumes halves each concentration to 0.050 M, so the product of the calcium and sulfate concentrations is 2.5 × 10⁻³, some fifty times the solubility product of calcium sulfate. The solution is supersaturated with respect to that salt and it comes out of solution; the sodium and chloride ions are spectators.",
+   "wrong": {
+    "A": "Every combination here is soluble: sodium and potassium salts of chloride and nitrate are among the most soluble there are.",
+    "C": "Magnesium sulfate is freely soluble, as is ammonium chloride, so neither pairing of the four ions gives a solid.",
+    "D": "Potassium and sodium salts of iodide and nitrate are all soluble, so mixing them changes nothing but the dilution."
+   },
+   "category": "5A",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-d9",
+   "passageId": null,
+   "stem": "What shape does the sulfite ion take about its sulfur atom, and what bond angle follows?",
+   "choices": {
+    "A": "Trigonal planar, with angles of 120 degrees.",
+    "B": "T-shaped, with angles of 90 degrees.",
+    "C": "Tetrahedral, with angles of 109.5 degrees.",
+    "D": "Trigonal pyramidal, with angles a little under 109.5 degrees."
+   },
+   "correct": "D",
+   "explanation": "The sulfur is surrounded by four regions of electron density: three bonds to oxygen and one lone pair. Four regions arrange themselves tetrahedrally, but only three of the four are bonds, so the ion itself is trigonal pyramidal. A lone pair spreads more widely than a bonding pair, so it presses the three bonds together and the angles come out slightly below the tetrahedral 109.5 degrees.",
+   "wrong": {
+    "A": "Trigonal planar with 120 degree angles describes three regions of electron density around the central atom, with no lone pair. That is the shape of the nitrate ion, not the sulfite.",
+    "B": "A T-shaped arrangement requires five regions of electron density, two of them lone pairs. Sulfur here has four.",
+    "C": "The four electron regions are tetrahedrally arranged, but a shape is named for the atoms, and one of the four positions holds a lone pair rather than an oxygen."
+   },
+   "category": "5B",
+   "skill": "skill-2",
+   "difficulty": "medium",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-d10",
+   "passageId": null,
+   "stem": "All three carbon-oxygen bonds of the carbonate ion are found to be the same length, between that of a single and that of a double bond. What accounts for it?",
+   "choices": {
+    "A": "The true structure is a single delocalised one to which three equivalent drawn structures contribute equally.",
+    "B": "The ion is a rapidly equilibrating mixture of three isomers, and the measurement returns their average.",
+    "C": "The carbon is sp3 hybridised, and all four of its hybrid orbitals are necessarily alike.",
+    "D": "Each oxygen hydrogen bonds to the surrounding water, which stretches the shorter bonds and compresses the longer."
+   },
+   "correct": "A",
+   "explanation": "No one drawn structure describes the ion. The π electrons and the negative charge are spread over all three oxygens, and the three structures that can be drawn are equivalent contributors to one delocalised whole, giving every bond an order of about one and a third. That the bonds are measured identical is evidence for delocalisation rather than for anything moving.",
+   "wrong": {
+    "B": "Resonance contributors are not isomers and nothing interconverts: only electron distribution differs between the drawn structures, and the ion has a single structure at all times.",
+    "C": "The carbon has three regions of electron density and is sp2 hybridised and planar; and in any case the hybridisation of the central atom would not by itself equalise bonds to three separate oxygens.",
+    "D": "The equal lengths are found for carbonate in crystals and in the gas phase as well as in solution, so hydrogen bonding to water cannot be the cause."
+   },
+   "category": "5B",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "12"
+  },
+  {
+   "id": "cp5-d11",
+   "passageId": null,
+   "stem": "Which of the following conversions requires an oxidising agent?",
+   "choices": {
+    "A": "a ketone to a secondary alcohol",
+    "B": "a primary alcohol to an aldehyde",
+    "C": "a carboxylic acid to an ester",
+    "D": "an alkene to an alkane"
+   },
+   "correct": "B",
+   "explanation": "Count the bonds to oxygen at the carbon in question. A primary alcohol's carbon carries one bond to oxygen and two to hydrogen; the aldehyde's carries two to oxygen and one to hydrogen, so the carbon has been oxidised and an oxidising agent is needed to do it. In the cell the same step is done by a dehydrogenase that hands the two electrons and a proton to a nicotinamide cofactor.",
+   "wrong": {
+    "A": "Adding hydride and then a proton across a carbonyl is a reduction, which needs a reducing agent such as borohydride.",
+    "C": "Esterification exchanges one oxygen substituent for another, and the oxidation level of the carbonyl carbon is unchanged throughout.",
+    "D": "Adding hydrogen across a double bond is a reduction of both carbons, and the reagent supplying the hydrogen is the reducing agent."
+   },
+   "category": "5D",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "13"
+  },
+  {
+   "id": "cp5-d12",
+   "passageId": null,
+   "stem": "A reaction has an enthalpy change of +55 kJ/mol and an entropy change of +150 J/(mol K), both taken as constant. Above what temperature is it spontaneous?",
+   "choices": {
+    "A": "0.37 K",
+    "B": "94 K",
+    "C": "367 K",
+    "D": "640 K"
+   },
+   "correct": "C",
+   "explanation": "The free energy change is the enthalpy change less the temperature times the entropy change, and it turns negative when the temperature exceeds the ratio of the two: 55000 J/mol divided by 150 J/(mol K), which is 367 K. Both terms being positive is the case in which heating helps, and 367 K is about 94 °C.",
+   "wrong": {
+    "A": "0.37 K leaves the enthalpy change in kilojoules while the entropy change is in joules, an error of a thousandfold in the ratio.",
+    "B": "94 K is the Celsius value of the answer with a kelvin label attached. The crossover is at 94 °C, which is 367 K.",
+    "D": "640 K adds 273 to the correct kelvin answer, as though the ratio had come out in degrees Celsius. The ratio of joules to joules per kelvin is already a kelvin temperature."
+   },
+   "category": "5E",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-d13",
+   "passageId": null,
+   "stem": "A reaction has the rate law: rate equals k times the concentration of A times the square of the concentration of B. The concentration of A is halved while that of B is tripled. By what factor does the rate change?",
+   "choices": {
+    "A": "1.5",
+    "B": "3.0",
+    "C": "4.5",
+    "D": "18"
+   },
+   "correct": "C",
+   "explanation": "Each concentration enters raised to its own order, and the factors multiply: halving A contributes a factor of 0.5, and tripling B contributes 3 squared, or 9. The rate rises by 0.5 times 9, a factor of 4.5. Orders are exponents in the rate law and are not read off the balanced equation.",
+   "wrong": {
+    "A": "1.5 multiplies 0.5 by 3 without squaring the change in B, which treats the reaction as first order in B.",
+    "B": "3.0 uses the change in B alone and ignores the halving of A, which the rate law says the rate is proportional to.",
+    "D": "18 doubles the contribution of A instead of halving it: 2 times 9. A was halved, so its factor is below one."
+   },
+   "category": "5E",
+   "skill": "skill-2",
+   "difficulty": "hard",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-d14",
+   "passageId": null,
+   "stem": "Which of the following is NOT a state function?",
+   "choices": {
+    "A": "enthalpy",
+    "B": "entropy",
+    "C": "internal energy",
+    "D": "heat"
+   },
+   "correct": "D",
+   "explanation": "A state function has a value fixed by the condition of the system, so a change in it depends only on the initial and final states. Heat is not such a quantity: it is energy in transit, and how much of a given energy change arrives as heat rather than as work depends on the path taken. That is why a reaction run in a bomb and the same reaction run in a cylinder release different amounts of heat while their internal energy change is the same.",
+   "wrong": {
+    "A": "Enthalpy is a state function, defined from internal energy, pressure and volume, all of which are themselves properties of the state.",
+    "B": "Entropy is a state function, which is what allows a tabulated standard entropy to be assigned to each substance and differences taken.",
+    "C": "Internal energy is the original state function of thermodynamics; the first law is the statement that its change is the heat and work added, however they are divided."
+   },
+   "category": "5E",
+   "skill": "skill-1",
+   "difficulty": "easy",
+   "unit": "11"
+  },
+  {
+   "id": "cp5-d15",
+   "passageId": null,
+   "stem": "The reaction 2 NO₂ ⇌ N₂O₄ sits at equilibrium in a sealed cylinder, which is then compressed to half its volume at constant temperature. What happens?",
+   "choices": {
+    "A": "The equilibrium shifts toward NO₂, and the equilibrium constant falls.",
+    "B": "The equilibrium shifts toward NO₂, and the equilibrium constant is unchanged.",
+    "C": "The equilibrium shifts toward N₂O₄, and the equilibrium constant is unchanged.",
+    "D": "The equilibrium shifts toward N₂O₄, and the equilibrium constant rises."
+   },
+   "correct": "C",
+   "explanation": "Compression raises the partial pressure of every gas present, and the system relieves that by reducing the number of gas molecules: two molecules on the left become one on the right, so the equilibrium shifts toward N₂O₄ and the colour of the mixture fades. The equilibrium constant is untouched, because it depends on temperature alone, and the temperature was held fixed; what has changed is the pressures, which move so as to satisfy the same constant.",
+   "wrong": {
+    "A": "Both halves are wrong. A shift toward more gas molecules would worsen the compression rather than relieve it, and an equilibrium constant answers to temperature, not to volume.",
+    "B": "The constant is indeed unchanged, but the direction is wrong: relieving a rise in pressure means moving to the side with fewer gas molecules, which is the dimer.",
+    "D": "The direction is right and the constant is not. Compressing a mixture at fixed temperature changes no equilibrium constant; it changes the pressures that satisfy it."
+   },
+   "category": "5E",
+   "skill": "skill-1",
+   "difficulty": "medium",
+   "unit": "11"
+  }
+ ]
+}

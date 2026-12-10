@@ -76,7 +76,7 @@ export const EXAMS: ExamSummary[] = [
     number: 5,
     blurb:
       "The last form before test day, meant to be sat two weeks out at the hour your real exam starts. Part of Complete.",
-    ready: false,
+    ready: true,
     free: false,
   },
 ];
@@ -124,6 +124,10 @@ const CONTENT: Record<string, () => Promise<SectionFile>> = {
   "fl4/cars": () => import("./content/fl4/cars.json").then(file => file.default as unknown as SectionFile),
   "fl4/bio-biochem": () => import("./content/fl4/bio-biochem.json").then(file => file.default as unknown as SectionFile),
   "fl4/psych-soc": () => import("./content/fl4/psych-soc.json").then(file => file.default as unknown as SectionFile),
+  "fl5/chem-phys": () => import("./content/fl5/chem-phys.json").then(file => file.default as unknown as SectionFile),
+  "fl5/cars": () => import("./content/fl5/cars.json").then(file => file.default as unknown as SectionFile),
+  "fl5/bio-biochem": () => import("./content/fl5/bio-biochem.json").then(file => file.default as unknown as SectionFile),
+  "fl5/psych-soc": () => import("./content/fl5/psych-soc.json").then(file => file.default as unknown as SectionFile),
 };
 
 async function sectionFile(examId: string, sectionId: ExamSectionId): Promise<SectionFile | null> {
