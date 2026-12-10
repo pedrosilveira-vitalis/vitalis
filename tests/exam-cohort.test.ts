@@ -177,7 +177,6 @@ test("a student who answers better scores higher", () => {
   // more knowledge can lower the number, every trend line in the product is
   // meaningless.
   const exam = FORMS[0];
-  const random = rng(4242);
   const abilities = [0.2, 0.4, 0.6, 0.8, 0.95];
   const totals = abilities.map(level => {
     const ability = Object.fromEntries(SECTIONS.map(section => [section.id, level]));
@@ -189,7 +188,6 @@ test("a student who answers better scores higher", () => {
       `a stronger student scored lower: ${abilities.join("/")} gave ${totals.join("/")}`,
     );
   }
-  assert.ok(random() >= 0, "rng used");
 });
 
 test("the forms are equivalent enough to read as a trend", () => {
@@ -258,14 +256,14 @@ test("every shipped question carries the prose the score page promises", () => {
     for (const section of exam.sections) {
       for (const question of section.questions) {
         assert.ok(
-          question.explanation?.trim().length > 40,
+          (question.explanation ?? "").trim().length > 40,
           `${exam.id}/${section.id} ${question.id}: explanation too thin for the score page`,
         );
         const wrong = Object.entries(question.wrong ?? {});
         assert.equal(wrong.length, 3, `${exam.id} ${question.id}: expected a note on each of the three distractors`);
         for (const [letter, note] of wrong) {
           assert.ok(
-            note?.trim().length > 20,
+            (note ?? "").trim().length > 20,
             `${exam.id} ${question.id}: the note on ${letter} says too little to explain the mistake`,
           );
           assert.notEqual(letter, question.correct, `${exam.id} ${question.id}: the key has a wrong-answer note`);
