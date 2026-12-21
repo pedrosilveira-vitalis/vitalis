@@ -108,7 +108,36 @@ export async function POST(request: Request) {
     return Response.json({ reply, requestId });
   } catch (error) {
     const status = error instanceof Anthropic.APIError ? error.status : undefined;
-    console.warn("Nori unavailable", { requestId, status, reason: status ? "provider_error" : "generation_failed" });
-    return Response.json({ error: "Nori couldn’t respond. Please try again.", requestId }, { status: 503 });
+    /**
+     * Name the cause, coarsely, in the response.
+     *
+     * Every failure here used to come back as one sentence with the reason
+     * only in a server log, so working out why Nori was down meant having
+     * Vercel open and knowing where to look. An expired key, an empty
+     * account and a retired model all looked identical from outside, and
+     * that cost days of guessing during one rotation.
+     *
+     * What is returned is a category, never the provider's text: a message
+     * can quote the key or an internal detail, a category cannot.
+     */
+    const cause =
+      status === 401 || status === 403
+        ? "api_key_rejected"
+        : status === 402
+          ? "billing"
+          : status === 404
+            ? "model_unavailable"
+            : status === 429
+              ? "rate_limited"
+              : status && status >= 500
+                ? "provider_down"
+                : status === 400
+                  ? "bad_request"
+                  : "generation_failed";
+    console.warn("Nori unavailable", { requestId, status, cause });
+    return Response.json(
+      { error: "Nori couldn’t respond. Please try again.", requestId, cause, providerStatus: status ?? null },
+      { status: 503 },
+    );
   }
 }
