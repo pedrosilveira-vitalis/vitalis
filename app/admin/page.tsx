@@ -3,6 +3,7 @@ import { auth } from "@/auth";
 import { isAdmin } from "@/lib/engagement";
 import MainNav from "@/components/MainNav";
 import AdminOverview from "@/components/AdminOverview";
+import ServiceStatus from "@/components/ServiceStatus";
 
 export default async function AdminPage() {
   const email = (await auth())?.user?.email;
@@ -39,7 +40,13 @@ export default async function AdminPage() {
             </p>
           </section>
         ) : (
-          <AdminOverview />
+          <>
+            {/* Above the revenue numbers on purpose: if a credential has
+                stopped working, that is the thing to know before reading
+                anything else on this page. */}
+            <ServiceStatus />
+            <AdminOverview />
+          </>
         )}
       </div>
     </div>
