@@ -52,6 +52,11 @@ function PracticeSessionContent() {
   const numQuestions = Number.isInteger(requestedCount) && requestedCount >= 1 && requestedCount <= 20 ? requestedCount : 10;
   const format = searchParams.get("f") || "standalone";
   const difficulty = (searchParams.get("d") as "mixed" | "easy" | "medium" | "hard") || "mixed";
+  // Set when a score report sends someone here to work on one unit. Anything
+  // that is not a unit id is ignored rather than erroring, since this comes
+  // from a URL a student can edit.
+  const requestedUnit = Number(searchParams.get("unit"));
+  const unit = Number.isInteger(requestedUnit) && requestedUnit >= 1 && requestedUnit <= 28 ? requestedUnit : null;
 
   const [exhausted, setExhausted] = useState(false);
   const [blend, setBlend] = useState(false);
@@ -91,7 +96,7 @@ function PracticeSessionContent() {
         signal: controller.signal,
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ section: sectionId, count: numQuestions, difficulty, format, custom, seen: review ? [] : readHistory() }),
+        body: JSON.stringify({ section: sectionId, count: numQuestions, difficulty, format, custom, unit, seen: review ? [] : readHistory() }),
       });
       if (controller.signal.aborted) return;
       if (data.exhausted) { setExhausted(true); setLoading(false); return; }
@@ -111,7 +116,9 @@ function PracticeSessionContent() {
       setError(error instanceof Error ? error.message : "Couldn't load questions. Try again.");
       setLoading(false);
     }
-  }, [sectionId, numQuestions, difficulty, format]);
+    // unit included deliberately: without it, following a second "drill this
+    // unit" link from the same report would re-use the first unit's questions.
+  }, [sectionId, numQuestions, difficulty, format, unit]);
 
   useEffect(() => {
     loadQuestions();

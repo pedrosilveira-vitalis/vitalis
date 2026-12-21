@@ -1,6 +1,7 @@
 import { createHash, randomInt } from "node:crypto";
 import { Pool } from "pg";
 import { sections, type Question, type Section, type sessionSettings } from "@/lib/practice";
+import { unitFor } from "@/lib/practice-units";
 import { starterQuestions } from "./starter";
 import supplement from "./foundation.json";
 
@@ -13,6 +14,13 @@ function stemKey(stem: string) {
 const fixed: Entry[] = sections.flatMap(section =>
   starterQuestions(section, "passage", "mixed").map(q => ({ ...q, id: stemKey(q.question_text), family: q.topic, mode: section === "cars" ? "passage" as const : "both" as const })));
 for (const q of supplement) fixed.push({ ...q, mode: q.section === "cars" ? "passage" : "both" });
+/**
+ * Resolve each bundled question's unit title to its id once, at module load.
+ * They have carried a title all along; nothing ever turned it into the number
+ * the rest of the app indexes units by, so the bank could not be filtered by
+ * unit and a score report had nowhere to send anyone.
+ */
+for (const q of fixed) q.unitId = unitFor(q.section, q.unit)?.id ?? null;
 
 let pool: Pool | undefined;
 
@@ -48,10 +56,10 @@ async function readCatalog() {
     try {
       pool ??= new Pool({ connectionString: process.env.POSTGRES_URL, connectionTimeoutMillis: 12000, statement_timeout: 15000, max: 3 });
       const result = await queryWithRetry(pool, `
-        SELECT q.question_text, q.choice_a, q.choice_b, q.choice_c, q.choice_d, q.correct_answer, q.explanation, l.title AS topic, u.section
+        SELECT q.question_text, q.choice_a, q.choice_b, q.choice_c, q.choice_d, q.correct_answer, q.explanation, l.title AS topic, u.section, u.title AS unit
         FROM study_lesson_questions q JOIN study_lessons l ON l.id=q."lessonId" JOIN study_units u ON u.id=l."unitId"
         UNION ALL
-        SELECT q.question_text, q.choice_a, q.choice_b, q.choice_c, q.choice_d, q.correct_answer, q.explanation, u.title AS topic, u.section
+        SELECT q.question_text, q.choice_a, q.choice_b, q.choice_c, q.choice_d, q.correct_answer, q.explanation, u.title AS topic, u.section, u.title AS unit
         FROM study_unit_questions q JOIN study_units u ON u.id=q."unitId"`);
       const known = new Set(fixed.map(q => stemKey(q.question_text)));
       for (const q of result.rows) {
@@ -60,7 +68,7 @@ async function readCatalog() {
         const answer=String(q.correct_answer).trim().toUpperCase(), id=stemKey(q.question_text);
         if (!"ABCD".split("").includes(answer) || known.has(id) || new Set(choices.map(x=>x.trim().toLowerCase())).size!==4) continue;
         known.add(id);
-        rows.push({...q,id,correct_answer:answer,difficulty:"unrated",family:q.topic,mode:"guide",wrongAnswerExplanations:{}});
+        rows.push({...q,id,correct_answer:answer,difficulty:"unrated",family:q.topic,mode:"guide",wrongAnswerExplanations:{},unitId:unitFor(q.section,q.unit)?.id ?? null});
       }
       connected = true;
     } catch (error) {
@@ -100,6 +108,7 @@ export async function reserveQuestions(settings: Settings, seen: Set<string>, ne
     if (index !== undefined) { last.set(q.family,Math.max(index,last.get(q.family) ?? -1)); continue; }
     if (settings.format==="drills" && !q.variant) continue;
     if (settings.difficulty !== "mixed" && q.difficulty !== settings.difficulty) continue;
+    if (settings.unit != null && q.unitId !== settings.unit) continue;
     if (settings.format==="guide" ? q.mode !== "guide" : q.mode==="guide" && (settings.format==="passage" || section==="cars")) continue;
     if (!groups.has(q.family)) groups.set(q.family,[]);
     groups.get(q.family)!.push(q);

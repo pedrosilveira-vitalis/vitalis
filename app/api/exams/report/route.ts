@@ -44,7 +44,11 @@ export async function GET(request: Request) {
       unitName: unit?.title ?? "Unit",
       lessonHref: unit ? `/study/${unit.section}` : null,
       sheetHref: unit ? `/cheatsheets/${unit.section}/${unit.id}` : null,
-      drillHref: unit ? `/practice/${unit.section}?n=10&d=mixed` : null,
+      // Carry the unit, not just the section. This link sits under "Unit 14
+      // cost you six marks" and used to serve ten questions from anywhere in
+      // the section, so the report named the weakness and then practised
+      // something else. The bank can filter by unit now.
+      drillHref: unit ? `/practice/${unit.section}?n=10&d=mixed&unit=${unit.id}` : null,
     };
   });
 

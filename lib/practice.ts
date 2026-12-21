@@ -4,6 +4,12 @@ export type Question = {
   activityToken?: string; id: string; question_text: string; choice_a: string; choice_b: string;
   choice_c: string; choice_d: string; correct_answer: string; explanation: string;
   topic: string; section: string; difficulty: string;
+  /**
+   * The syllabus unit this question belongs to: its title as the student sees
+   * it, and the numeric id the rest of the app uses. Both optional, because a
+   * question generated on the fly has no unit until someone files it.
+   */
+  unit?: string; unitId?: number | null;
   passage?: { title: string; content: string };
   wrongAnswerExplanations: Record<string, string>;
 };
@@ -16,7 +22,16 @@ export function sessionSettings(input: Record<string, unknown>) {
   if (typeof count !== 'number' || !Number.isInteger(count) || count < 1 || count > 20) throw new Error('Choose 1–20 questions.');
   if (!['mixed', 'easy', 'medium', 'hard'].includes(String(difficulty))) throw new Error('Choose a valid difficulty.');
   if (!['standalone', 'passage', 'guide', 'drills'].includes(String(format))) throw new Error('Choose a valid format.');
-  return { section, count, difficulty: String(difficulty), format: String(format) };
+  // A score report that says "revise Unit 14" can now hand the student
+  // straight into practice on unit 14, so a session may name one.
+  const rawUnit = input.unit;
+  let unit: number | null = null;
+  if (rawUnit !== undefined && rawUnit !== null && rawUnit !== '') {
+    const parsed = typeof rawUnit === 'number' ? rawUnit : Number(rawUnit);
+    if (!Number.isInteger(parsed) || parsed < 1 || parsed > 28) throw new Error('Choose a valid unit.');
+    unit = parsed;
+  }
+  return { section, count, difficulty: String(difficulty), format: String(format), unit };
 }
 export function allocateSections(section: string, count: number): { section: Section; count: number }[] {
   if (section !== 'mixed') return [{ section: section as Section, count }];
