@@ -1,0 +1,31 @@
+<!--
+  The tab icon, drawn for small sizes.
+
+  Nori's geometry comes from components/Nori.tsx, but simplified: each dendrite
+  keeps only its first segment, the strokes are thicker, the highlight is gone
+  and the face sits larger in the frame. The full drawing turns to a grey
+  smudge at 16 pixels, which is the size that matters most — this one still
+  reads as a face with antennae there, and is unmistakably Nori by 32.
+
+  public/icon.svg keeps the detailed version for anywhere it is shown large.
+-->
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="b" x1="75" y1="75" x2="148" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe3c8"/><stop offset=".46" stop-color="#f6b99f"/><stop offset="1" stop-color="#df847e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#f5f1ea"/>
+  <g transform="translate(-85 -75) scale(3.34)">
+    <g stroke="#223d54" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M73 93 57 67M101 87 103 50M131 91 150 66"/>
+      <path d="M101 76c-12 15-51 22-54 57-5 54 100 64 107 8 4-32-25-48-53-65Z" fill="url(#b)"/>
+    </g>
+    <ellipse cx="65" cy="145" rx="10" ry="5.5" fill="#e98286"/>
+    <ellipse cx="136" cy="145" rx="10" ry="5.5" fill="#e98286"/>
+    <g fill="#223d54">
+      <ellipse cx="79" cy="130" rx="6.5" ry="9"/><ellipse cx="121" cy="130" rx="6.5" ry="9"/>
+    </g>
+    <path d="M90 146q11 14 21 0" stroke="#223d54" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

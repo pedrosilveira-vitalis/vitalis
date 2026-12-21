@@ -1,12 +1,42 @@
+<!--
+  The tab icon: Nori.
+
+  What was here before was an EKG trace, which at tab size reads as "vital
+  signs" rather than as Vitalis — a stock medical glyph that any of a hundred
+  health products could have used, and nothing to do with the brand people
+  actually see on the site.
+
+  Nori's geometry is copied from components/Nori.tsx so the two cannot drift.
+  Arms, legs and the ground shadow are left out: at 16 pixels they are a grey
+  smudge round the edge, and dropping them lets the head fill the square. The
+  dendrites stay, thickened, because they are what makes him a neuron rather
+  than a blob, and they survive down to about 20 pixels.
+-->
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-  <rect width="512" height="512" rx="80" fill="#f5f1ea"/>
-  <path
-    d="M60 256 L150 256 L185 160 L240 360 L295 110 L350 320 L390 256 L460 256"
-    stroke="#a8324a"
-    stroke-width="32"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    fill="none"
-  />
-  <circle cx="475" cy="256" r="24" fill="#a8324a"/>
+  <defs>
+    <linearGradient id="noriBody" x1="75" y1="75" x2="148" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe3c8"/>
+      <stop offset=".46" stop-color="#f6b99f"/>
+      <stop offset="1" stop-color="#df847e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="#f5f1ea"/>
+
+  <g transform="translate(-18 -9) scale(2.62)">
+    <g stroke="#223d54" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M73 93 58 68 52 38M58 68 33 60 28 49M101 87 104 49 118 30 119 17M104 49 88 35 85 22M131 91 149 65 155 39M149 65 172 62 181 51"/>
+      <path d="M101 76c-12 15-51 22-54 57-5 54 100 64 107 8 4-32-25-48-53-65Z" fill="url(#noriBody)"/>
+    </g>
+    <path d="M67 113c4-10 13-13 20-17" stroke="#fff4e1" stroke-width="7" stroke-linecap="round" opacity=".75" fill="none"/>
+    <ellipse cx="65" cy="145" rx="9" ry="5" fill="#e98286"/>
+    <ellipse cx="136" cy="145" rx="9" ry="5" fill="#e98286"/>
+    <g fill="#223d54">
+      <ellipse cx="80" cy="131" rx="5.5" ry="8"/>
+      <ellipse cx="120" cy="131" rx="5.5" ry="8"/>
+    </g>
+    <path d="M91 145q9 13 19 0" stroke="#223d54" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <circle cx="78" cy="128" r="1.7" fill="#ffffff"/>
+    <circle cx="118" cy="128" r="1.7" fill="#ffffff"/>
+  </g>
 </svg>
