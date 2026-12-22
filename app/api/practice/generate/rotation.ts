@@ -7,15 +7,22 @@ import foundation from "./foundation.json";
 import bankCars from "./bank-cars.json";
 import bankBioBiochem from "./bank-bio-biochem.json";
 import bankPsychSoc from "./bank-psych-soc.json";
+import bankChemPhys from "./bank-chem-phys.json";
 
 /**
  * Every bundled question, foundation plus the per-section banks.
  *
  * The banks are separate files because they were written separately and are
- * reviewed separately; a question's section is already on the question, so
- * nothing here needs to know which file it arrived in.
+ * reviewed separately. A question already carries its own section, so nothing
+ * here needs to know which file it arrived in.
  */
-const supplement = [...foundation, ...bankCars, ...bankBioBiochem, ...bankPsychSoc];
+const supplement = [
+  ...foundation,
+  ...bankCars,
+  ...bankBioBiochem,
+  ...bankPsychSoc,
+  ...bankChemPhys,
+];
 
 type Settings = ReturnType<typeof sessionSettings>;
 type Entry = Question & { variant?: boolean; family: string; mode: "guide" | "both" | "passage" };

@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "c0e928fb5a2ab8d51f187a51",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Dilution and pH",
+  "family": "Dilution and pH",
+  "difficulty": "easy",
+  "question_text": "A technician withdraws 25.0 mL of 0.10 M HCl and dilutes it to a final volume of 250 mL with distilled water. What is the pH of the diluted solution?",
+  "choice_a": "2.00",
+  "choice_b": "3.00",
+  "choice_c": "4.00",
+  "choice_d": "12.00",
+  "correct_answer": "A",
+  "explanation": "Dilution from 25.0 to 250 mL is tenfold, giving 0.010 M HCl. A strong acid is fully dissociated, so [H\u207a] = 1.0 \u00d7 10\u207b\u00b2 M and pH = 2.00.",
+  "wrongAnswerExplanations": {
+   "B": "3.00 applies the dilution twice over, treating 25.0 mL in 250 mL as a hundredfold step; it is a tenfold step.",
+   "C": "pH 4.00 corresponds to 1.0 \u00d7 10\u207b\u2074 M, which would need the 25.0 mL taken to 2.5 L rather than to 250 mL.",
+   "D": "12.00 is 14 minus the correct pH, the value obtained by computing pOH and reporting it as pH; hydrochloric acid cannot give a basic solution."
+  },
+  "variant": true
+ },
+ {
+  "id": "3a28a9ab060cc45b6255ec7f",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Ka from percent ionisation",
+  "family": "Ka from percent ionisation",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Four acids by conductivity",
+   "content": "A teaching laboratory prepares 0.10 M solutions of four monoprotic acids and measures the conductivity of each against a sodium chloride ladder, converting the reading to the percentage of acid molecules that have given up their proton.\n\nAcid | Ionised at 0.10 M | \nAcid 1 | 100% | \nAcid 2 | 1.3% | \nAcid 3 | 0.42% | \nAcid 4 | 0.030% | \n\nAll readings are at 25 \u00b0C in water of conductivity below 1 \u00b5S/cm, and each solution was prepared by weight from dried solid. The laboratory treats activity coefficients as unity at these concentrations."
+  },
+  "question_text": "Using the conductimetric result for Acid 2 in Table 1, what is its acid dissociation constant?",
+  "choice_a": "1.7 \u00d7 10\u207b\u2076",
+  "choice_b": "1.7 \u00d7 10\u207b\u2075",
+  "choice_c": "1.7 \u00d7 10\u207b\u2074",
+  "choice_d": "1.3 \u00d7 10\u207b\u00b3",
+  "correct_answer": "B",
+  "explanation": "At 1.3% ionisation, [H\u207a] = [A\u207b] = 0.013 \u00d7 0.10 = 1.3 \u00d7 10\u207b\u00b3 M and [HA] = 0.10 \u2212 0.0013 = 0.0987 M, so Ka = (1.3 \u00d7 10\u207b\u00b3)\u00b2/0.0987 = 1.7 \u00d7 10\u207b\u2075.",
+  "wrongAnswerExplanations": {
+   "A": "This is the numerator alone; the equilibrium expression also divides by the concentration of acid left undissociated.",
+   "C": "Dividing by 0.010 M instead of the stated 0.10 M raises the constant about tenfold.",
+   "D": "1.3 \u00d7 10\u207b\u00b3 is the hydrogen ion concentration itself, not the constant; Ka requires squaring it and dividing by the undissociated acid."
+  },
+  "variant": true
+ },
+ {
+  "id": "3b38ad1c906ee2d3ce6d61b6",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "pH at half-neutralisation",
+  "family": "pH at half-neutralisation",
+  "difficulty": "medium",
+  "question_text": "A weak monoprotic acid of pKa 4.20 is titrated with sodium hydroxide. What is the pH of the mixture once exactly half the acid has been neutralised?",
+  "choice_a": "9.80",
+  "choice_b": "8.40",
+  "choice_c": "7.00",
+  "choice_d": "4.20",
+  "correct_answer": "D",
+  "explanation": "At half-neutralisation [A\u207b] equals [HA], so the log term in pH = pKa + log([A\u207b]/[HA]) is zero and pH = pKa = 4.20.",
+  "wrongAnswerExplanations": {
+   "A": "9.80 is 14 minus the pKa, which converts a pKa to a pKb rather than giving a pH.",
+   "B": "Doubling the pKa has no basis; at half-neutralisation the logarithmic term vanishes and the pH simply equals the pKa.",
+   "C": "pH 7.00 is the equivalence point of a strong acid with a strong base, and is not reached at half-neutralisation of a weak acid in any case."
+  },
+  "variant": true
+ },
+ {
+  "id": "1a726c541d7c070ad7cdb04c",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Polyprotic speciation",
+  "family": "Polyprotic speciation",
+  "difficulty": "medium",
+  "question_text": "Phosphoric acid has pKa values of 2.1, 7.2 and 12.3. Which species is present in the greatest amount in a phosphate solution held at pH 7.4?",
+  "choice_a": "H\u2082PO\u2084\u207b, because the second proton is the hardest of the three to remove",
+  "choice_b": "H\u2083PO\u2084, because the first proton is only weakly acidic",
+  "choice_c": "PO\u2084\u00b3\u207b, because each pKa is exceeded in turn as the pH rises",
+  "choice_d": "HPO\u2084\u00b2\u207b, because the pH sits just above the second pKa",
+  "correct_answer": "D",
+  "explanation": "Each pKa marks the pH at which two adjacent species are equal. At pH 7.4, just above pKa\u2082 of 7.2, the pair HPO\u2084\u00b2\u207b and H\u2082PO\u2084\u207b dominate and the ratio of 10\u2070\u00b7\u00b2 \u2248 1.6 favours HPO\u2084\u00b2\u207b.",
+  "wrongAnswerExplanations": {
+   "A": "H\u2082PO\u2084\u207b dominates below pH 7.2; above the second pKa the species that has already lost that proton is in the majority.",
+   "B": "The fully protonated acid is the majority species only below pH 2.1; by pH 7.4 it is present in vanishing amounts.",
+   "C": "The fully deprotonated ion needs a pH above 12.3; at 7.4 the third proton is still firmly attached."
+  },
+  "variant": true
+ },
+ {
+  "id": "337b629c4f93e8e5c4e1d171",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Buffer challenged with base",
+  "family": "Buffer challenged with base",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A buffer stress test",
+   "content": "A formulation group prepares one litre of buffer containing 0.20 mol of a weak acid and 0.20 mol of its sodium salt. The apparent pKa of the pair under formulation conditions is 7.20. To test how much insult the buffer tolerates, the group adds solid sodium hydroxide in 0.050 mol portions, stirring until each portion has dissolved and reading the pH with a calibrated electrode between additions. Volume change on adding the solid is negligible, and the vessel is closed to the air throughout."
+  },
+  "question_text": "Using the formulation in the protocol, what is the pH of the litre of buffer after the 0.050 mol of sodium hydroxide has been added?",
+  "choice_a": "6.98",
+  "choice_b": "7.30",
+  "choice_c": "7.42",
+  "choice_d": "12.70",
+  "correct_answer": "C",
+  "explanation": "The base converts 0.050 mol of acid to conjugate base: 0.20 + 0.050 = 0.25 mol base against 0.20 \u2212 0.050 = 0.15 mol acid. pH = 7.20 + log(0.25/0.15) = 7.20 + 0.22 = 7.42.",
+  "wrongAnswerExplanations": {
+   "A": "Inverting the ratio lets added base lower the pH, which cannot happen; base converts acid to conjugate base and must raise it.",
+   "B": "Adding the hydroxide to the conjugate base without subtracting it from the acid leaves the denominator too large and so understates the rise.",
+   "D": "12.70 is the pH of 0.050 M hydroxide in pure water; the whole point of a buffer is that the added base is consumed instead."
+  },
+  "variant": true
+ },
+ {
+  "id": "27f0e43fc7994db3c03204ef",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Salt hydrolysis",
+  "family": "Salt hydrolysis",
+  "difficulty": "medium",
+  "question_text": "Ammonia has Kb = 1.8 \u00d7 10\u207b\u2075. What is the pH of a 0.10 M solution of ammonium chloride at 25 \u00b0C?",
+  "choice_a": "5.13",
+  "choice_b": "8.87",
+  "choice_c": "9.26",
+  "choice_d": "11.13",
+  "correct_answer": "A",
+  "explanation": "Ka for NH\u2084\u207a is Kw/Kb = 1.0 \u00d7 10\u207b\u00b9\u2074 / 1.8 \u00d7 10\u207b\u2075 = 5.6 \u00d7 10\u207b\u00b9\u2070, so [H\u207a] = \u221a(5.6 \u00d7 10\u207b\u00b9\u2070 \u00d7 0.10) = 7.5 \u00d7 10\u207b\u2076 M and pH = 5.13.",
+  "wrongAnswerExplanations": {
+   "B": "8.87 is the pOH of this solution reported as a pH, which would make a solution of an ammonium salt basic.",
+   "C": "9.26 is the pKa of the ammonium ion, the pH at the half-neutralisation point of ammonia, not the pH of its salt.",
+   "D": "11.13 comes from using Kb in place of the ammonium ion's Ka and then converting through 14; the ion that hydrolyses here is the conjugate acid."
+  },
+  "variant": true
+ },
+ {
+  "id": "577ae036e0c0495a329d7fdf",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Equivalence volume",
+  "family": "Equivalence volume",
+  "difficulty": "easy",
+  "passage": {
+   "title": "A sulfuric acid assay",
+   "content": "A quality laboratory assays a sulfuric acid feedstock. A 25.00 mL aliquot of the diluted feedstock, labelled 0.0500 M in sulfuric acid, is transferred by pipette into a conical flask and titrated against standardised 0.200 M sodium hydroxide delivered from a 50 mL burette. Both acidic protons are titrated in a single step under these conditions, and the endpoint is taken from a pH electrode rather than an indicator. Each sample is run in triplicate and the mean titre reported."
+  },
+  "question_text": "What volume of titrant does the run in the protocol need to reach the equivalence point?",
+  "choice_a": "200.00 mL",
+  "choice_b": "100.00 mL",
+  "choice_c": "25.00 mL",
+  "choice_d": "12.50 mL",
+  "correct_answer": "D",
+  "explanation": "The aliquot holds 25.00 \u00d7 0.0500 = 1.25 mmol of acid, which is 2.50 mmol of titratable protons. At 0.200 M that needs 2.50/0.200 = 12.5 mL of titrant.",
+  "wrongAnswerExplanations": {
+   "A": "200.0 mL comes from interchanging the two concentrations, treating the acid as 0.200 M and the titrant as 0.0500 M.",
+   "B": "100.0 mL takes the 0.0500 M figure as the titrant strength and overlooks the second proton as well.",
+   "C": "25.00 mL follows from reading the titrant as 0.100 M; the protocol specifies 0.200 M."
+  },
+  "variant": true
+ },
+ {
+  "id": "f0ea6ddd75c663964938bf59",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Indicator selection",
+  "family": "Indicator selection",
+  "difficulty": "medium",
+  "question_text": "A weak acid of pKa 4.8 is titrated with sodium hydroxide, giving an equivalence point near pH 8.8. Which indicator is LEAST suitable for marking that endpoint?",
+  "choice_a": "Phenolphthalein, which changes colour between pH 8.2 and 10.0",
+  "choice_b": "Thymol blue, which changes colour between pH 8.0 and 9.6",
+  "choice_c": "Cresol purple, which changes colour between pH 7.4 and 9.0",
+  "choice_d": "Methyl orange, which changes colour between pH 3.1 and 4.4",
+  "correct_answer": "D",
+  "explanation": "The indicator must change where the titration curve is steep, near pH 8.8. Methyl orange turns between 3.1 and 4.4, close to the pKa of the acid and therefore near half-neutralisation, so it would signal an endpoint at roughly half the true titre.",
+  "wrongAnswerExplanations": {
+   "A": "This range straddles the equivalence pH of 8.8, which makes it a good choice rather than a poor one.",
+   "B": "This range also brackets the equivalence pH, so the colour change arrives where the curve is steepest.",
+   "C": "This range includes the equivalence pH, so the indicator turns close to the correct titre."
+  },
+  "variant": true
+ },
+ {
+  "id": "be6a2c8057a31048adae834f",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Conjugate base strength",
+  "family": "Conjugate base strength",
+  "difficulty": "easy",
+  "question_text": "A weak acid has Ka = 4.0 \u00d7 10\u207b\u2075 at 25 \u00b0C. What is Kb for its conjugate base?",
+  "choice_a": "4.0 \u00d7 10\u207b\u00b9\u2079",
+  "choice_b": "2.5 \u00d7 10\u207b\u00b9\u2070",
+  "choice_c": "4.0 \u00d7 10\u207b\u00b9\u2070",
+  "choice_d": "4.0 \u00d7 10\u207b\u2075",
+  "correct_answer": "B",
+  "explanation": "For a conjugate pair, KaKb = Kw, so Kb = 1.0 \u00d7 10\u207b\u00b9\u2074 / 4.0 \u00d7 10\u207b\u2075 = 2.5 \u00d7 10\u207b\u00b9\u2070.",
+  "wrongAnswerExplanations": {
+   "A": "Multiplying by Kw instead of dividing by it gives an impossibly small constant and inverts the relation KaKb = Kw.",
+   "C": "4.0 \u00d7 10\u207b\u00b9\u2070 comes from subtracting the exponents but carrying the mantissa 4.0 straight through instead of dividing by it.",
+   "D": "This is Ka repeated; the conjugate pair's constants are related through Kw and are not equal unless both are 10\u207b\u2077."
+  },
+  "variant": true
+ },
+ {
+  "id": "6ea2e69fe8fc361bf44cb7cb",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "pH from hydroxide concentration",
+  "family": "pH from hydroxide concentration",
+  "difficulty": "easy",
+  "question_text": "A cleaning solution is found to have [OH\u207b] = 2.0 \u00d7 10\u207b\u00b3 M at 25 \u00b0C. What is its pH?",
+  "choice_a": "2.70",
+  "choice_b": "3.00",
+  "choice_c": "11.30",
+  "choice_d": "11.70",
+  "correct_answer": "C",
+  "explanation": "pOH = \u2212log(2.0 \u00d7 10\u207b\u00b3) = 3.00 \u2212 0.30 = 2.70, and pH = 14.00 \u2212 2.70 = 11.30.",
+  "wrongAnswerExplanations": {
+   "A": "2.70 is the pOH of this solution; converting to pH requires subtracting it from 14.",
+   "B": "Rounding 2.0 \u00d7 10\u207b\u00b3 to 10\u207b\u00b3 gives a pOH of 3.00, and that figure has then been reported as the pH as well.",
+   "D": "Taking log 2 as 0.70 instead of 0.30 shifts the pOH, and so the pH, by four tenths of a unit."
+  },
+  "variant": true
+ },
+ {
+  "id": "a209b29e7aaf8bba3f44948b",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Net charge of a peptide",
+  "family": "Net charge of a peptide",
+  "difficulty": "medium",
+  "question_text": "A tripeptide carries a free \u03b1-amino group of pKa 9.0, a free \u03b1-carboxyl group of pKa 2.2 and one glutamate side chain of pKa 4.3. What is its net charge at pH 7.0?",
+  "choice_a": "\u22122",
+  "choice_b": "\u22121",
+  "choice_c": "0",
+  "choice_d": "+1",
+  "correct_answer": "B",
+  "explanation": "At pH 7.0 both carboxyl groups are above their pKa values and carry \u22121 each, while the amino group is below its pKa of 9.0 and carries +1. The net charge is \u22122 + 1 = \u22121.",
+  "wrongAnswerExplanations": {
+   "A": "A charge of \u22122 would need the ammonium group deprotonated as well, which happens only well above pH 9.0.",
+   "C": "A net charge of zero holds at the isoelectric point, which for this peptide lies between the two acidic pKa values, far below pH 7.0.",
+   "D": "A charge of +1 counts the ammonium group but overlooks one of the two carboxylates, both of which are ionised at pH 7.0."
+  },
+  "variant": true
+ },
+ {
+  "id": "c556072c022ae24f4166cd61",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Levelling in water",
+  "family": "Levelling in water",
+  "difficulty": "hard",
+  "question_text": "Measured at 25 \u00b0C, 0.10 M HCl and 0.10 M HBr in water give the same pH. What best accounts for this?",
+  "choice_a": "Each gives its proton to water completely, so the acid present in both is H\u2083O\u207a at the same concentration",
+  "choice_b": "Their acid dissociation constants in water are both close to unity, leaving similar amounts of undissociated acid",
+  "choice_c": "Chloride and bromide are equally basic, and the pH of a strong acid solution is set by its anion",
+  "choice_d": "Hydrobromic acid is the stronger of the two, but its larger anion diffuses more slowly and so registers a lower reading",
+  "correct_answer": "A",
+  "explanation": "Water levels any acid stronger than H\u2083O\u207a: both acids are converted to hydronium quantitatively, so each 0.10 M solution contains 0.10 M H\u2083O\u207a and reads pH 1.00. Their intrinsic strengths can be separated only in a less basic solvent.",
+  "wrongAnswerExplanations": {
+   "B": "Both constants are enormous rather than near unity, which is why neither acid survives in water in measurable amounts.",
+   "C": "The pH is set by the hydronium concentration; the anions here are so feebly basic that they take up no appreciable share of the protons.",
+   "D": "Ion mobility affects conductivity, not the equilibrium hydronium concentration that a pH electrode reports."
+  },
+  "variant": true
+ },
+ {
+  "id": "cb046414cfa1318216108695",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Very dilute strong acid",
+  "family": "Very dilute strong acid",
+  "difficulty": "hard",
+  "question_text": "What is the pH of a 1.0 \u00d7 10\u207b\u2078 M solution of hydrochloric acid at 25 \u00b0C?",
+  "choice_a": "6.98",
+  "choice_b": "7.00",
+  "choice_c": "7.02",
+  "choice_d": "8.00",
+  "correct_answer": "A",
+  "explanation": "Water's own ionisation cannot be neglected here. Charge balance with Kw gives [H\u207a] = (10\u207b\u2078 + \u221a(10\u207b\u00b9\u2076 + 4 \u00d7 10\u207b\u00b9\u2074))/2 = 1.05 \u00d7 10\u207b\u2077 M, so the pH is 6.98, just on the acid side of neutral.",
+  "wrongAnswerExplanations": {
+   "B": "Treating the acid as too dilute to matter at all is nearly right but gives the pH of pure water; the acid does shift it slightly to the acidic side.",
+   "C": "7.02 puts the solution on the basic side of neutral, which follows from adding the acid's contribution to the hydroxide rather than to the hydrogen ion.",
+   "D": "Taking \u2212log of the acid concentration alone ignores water's own ionisation and absurdly reports an acid solution as basic."
+  },
+  "variant": true
+ },
+ {
+  "id": "10598dacbe735d93faec6b6f",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Ionisation of a drug at plasma pH",
+  "family": "Ionisation of a drug at plasma pH",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Screening a drug candidate",
+   "content": "A discovery team characterises four candidate molecules for the fraction crossing a model membrane, which only the neutral form does appreciably. Each compound's pKa is measured by potentiometric titration in water at 37 \u00b0C.\n\nCandidate | Group | pKa | \nC1 | carboxylic acid | 3.40 | \nC2 | carboxylic acid | 4.80 | \nC3 | aliphatic amine | 9.60 | \nC4 | aromatic amine | 4.90 | \n\nThe team models plasma as a well-stirred compartment at pH 7.40 and assumes each compound behaves as a single ionisable group. Protein binding is ignored at this stage."
+  },
+  "question_text": "For candidate C1 in the screen, what percentage of the drug is in its neutral, un-ionised form in plasma at pH 7.40?",
+  "choice_a": "99.99%",
+  "choice_b": "50.00%",
+  "choice_c": "0.99%",
+  "choice_d": "0.01%",
+  "correct_answer": "D",
+  "explanation": "For an acid, log([A\u207b]/[HA]) = pH \u2212 pKa = 4.00, so the ionised form outnumbers the neutral one 10,000 to 1 and the neutral fraction is 1/10,001, or 0.01%.",
+  "wrongAnswerExplanations": {
+   "A": "99.99% is the ionised fraction; the ratio has been inverted, which would have a carboxylic acid largely neutral four units above its pKa.",
+   "B": "Equal amounts of the two forms occur only where the pH equals the pKa; plasma sits four units above it.",
+   "C": "A two-unit difference between pH and pKa gives about 1%, but the pH here stands four units above the pKa, not two."
+  },
+  "variant": true
+ },
+ {
+  "id": "b4ad8574292c9e901fedea3c",
+  "section": "chem-phys",
+  "unit": "Acid-Base Chemistry",
+  "topic": "Diluting a buffer",
+  "family": "Diluting a buffer",
+  "difficulty": "medium",
+  "question_text": "A litre of buffer at pH 6.8 contains 0.10 mol of a weak acid and 0.10 mol of its conjugate base. Which of the following are true after the buffer is diluted tenfold with pure water?  I. The ratio of conjugate base to acid is essentially unchanged.  II. The pH is essentially unchanged.  III. The buffer capacity falls.",
+  "choice_a": "I only",
+  "choice_b": "I and II only",
+  "choice_c": "I and III only",
+  "choice_d": "I, II and III",
+  "correct_answer": "D",
+  "explanation": "Dilution divides both components by the same factor, so the ratio and therefore the pH are essentially unchanged. Capacity, however, scales with the concentrations themselves, so the diluted buffer absorbs ten times less acid or base for the same pH shift.",
+  "wrongAnswerExplanations": {
+   "A": "Statement I is true, but so are the other two: the unchanged ratio keeps the pH where it was, and the smaller absolute amounts weaken the buffer.",
+   "B": "Statements I and II are true, but III is as well; capacity depends on how many moles of acid and base are present, and dilution lowers both concentrations.",
+   "C": "Statements I and III are true, but II is also true: with the ratio unchanged, the logarithmic term and hence the pH are unchanged."
+  },
+  "variant": true
+ },
+ {
+  "id": "d609d697afad67e300ce671a",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Rate law from initial rates",
+  "family": "Rate law from initial rates",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Initial rates for a hydrolysis",
+   "content": "A kinetics group follows the hydrolysis of substrate S in a buffered flow cell, reading the initial slope of absorbance against time before more than 3% of S has reacted. The co-reactant is supplied in a separate line so that each concentration can be set independently.\n\nRun | [S] | [co-reactant] | Initial rate | \n1 | 0.10 M | 0.10 M | 2.0 \u00d7 10\u207b\u2074 M/s | \n2 | 0.20 M | 0.10 M | 8.0 \u00d7 10\u207b\u2074 M/s | \n3 | 0.10 M | 0.30 M | 2.0 \u00d7 10\u207b\u2074 M/s | \n\nTemperature is held at 25.0 \u00b0C and the buffer is identical in every run."
+  },
+  "question_text": "On the basis of the three runs in Table 1, what initial rate should the next run show at 0.30 M in S and 0.20 M in the co-reactant?",
+  "choice_a": "1.8 \u00d7 10\u207b\u00b3 M/s",
+  "choice_b": "3.6 \u00d7 10\u207b\u00b3 M/s",
+  "choice_c": "5.4 \u00d7 10\u207b\u00b3 M/s",
+  "choice_d": "1.8 \u00d7 10\u207b\u00b2 M/s",
+  "correct_answer": "A",
+  "explanation": "Runs 1 and 2 show the rate quadrupling when [S] doubles, so the reaction is second order in S. Runs 1 and 3 show no change when the co-reactant triples, so it is zero order there. Tripling [S] multiplies the rate by nine: 2.0 \u00d7 10\u207b\u2074 \u00d7 9 = 1.8 \u00d7 10\u207b\u00b3 M/s.",
+  "wrongAnswerExplanations": {
+   "B": "Doubling again for the doubled co-reactant contradicts Runs 1 and 3, which show the rate unchanged when that concentration triples.",
+   "C": "This applies a factor of three for the co-reactant, taken from Run 3 rather than from the doubling the question sets, and the data show no dependence on it at all.",
+   "D": "Writing 0.30\u00b2 as 0.90 rather than 0.090 inflates the result tenfold."
+  },
+  "variant": true
+ },
+ {
+  "id": "47e993fddfcfe5973db0096a",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Second-order half-life",
+  "family": "Second-order half-life",
+  "difficulty": "hard",
+  "question_text": "A reaction is second order in its single reactant, with k = 0.050 M\u207b\u00b9 s\u207b\u00b9. Starting from 0.20 M, how long does it take for half the reactant to be consumed?",
+  "choice_a": "13.9 s",
+  "choice_b": "69.3 s",
+  "choice_c": "100.0 s",
+  "choice_d": "200.0 s",
+  "correct_answer": "C",
+  "explanation": "For a second-order reaction, t\u00bd = 1/(k[A]\u2080) = 1/(0.050 \u00d7 0.20) = 100 s. Unlike a first-order half-life, it lengthens as the reactant is used up.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing ln 2 by k is the first-order half-life and ignores the concentration, which a second-order half-life must depend on.",
+   "B": "Keeping the ln 2 factor inside the second-order expression imports a constant that belongs only to first-order decay.",
+   "D": "Doubling the result would be the time for the concentration to fall to one third, not one half, of its starting value."
+  },
+  "variant": true
+ },
+ {
+  "id": "f74a1523769d151218e0fde1",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Time to 90% conversion",
+  "family": "Time to 90% conversion",
+  "difficulty": "medium",
+  "question_text": "A drug degrades by a first-order process with a half-life of 30 minutes. How long does it take for 90% of an initial amount to degrade?",
+  "choice_a": "300 min",
+  "choice_b": "100 min",
+  "choice_c": "90 min",
+  "choice_d": "30 min",
+  "correct_answer": "B",
+  "explanation": "With k = ln 2 / 30 min = 0.0231 min\u207b\u00b9, the time to fall to a tenth is t = ln 10 / k = 2.303/0.0231 = 100 minutes, a little over three half-lives.",
+  "wrongAnswerExplanations": {
+   "A": "Multiplying the half-life by ten assumes the loss is linear in time; first-order decay removes a constant fraction per unit time, not a constant amount.",
+   "C": "Three half-lives leave one eighth of the drug, which is 87.5% degraded, close to but short of 90%.",
+   "D": "One half-life removes 50%, not 90%; reaching a tenth of the starting amount takes several half-lives."
+  },
+  "variant": true
+ },
+ {
+  "id": "823c46c2ee9ef2453a8e7f46",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Temperature threshold for spontaneity",
+  "family": "Temperature threshold for spontaneity",
+  "difficulty": "medium",
+  "question_text": "A process has \u0394H\u00b0 = +59.0 kJ/mol and \u0394S\u00b0 = +118 J mol\u207b\u00b9 K\u207b\u00b9, both taken as independent of temperature. Above what temperature does it become spontaneous under standard conditions?",
+  "choice_a": "6,962 K",
+  "choice_b": "773 K",
+  "choice_c": "500 K",
+  "choice_d": "0.5 K",
+  "correct_answer": "C",
+  "explanation": "\u0394G\u00b0 = \u0394H\u00b0 \u2212 T\u0394S\u00b0 turns negative once T exceeds \u0394H\u00b0/\u0394S\u00b0 = 59,000 J mol\u207b\u00b9 / 118 J mol\u207b\u00b9 K\u207b\u00b9 = 500 K, since both terms are positive.",
+  "wrongAnswerExplanations": {
+   "A": "Multiplying \u0394H\u00b0 by \u0394S\u00b0 inverts the relation; setting \u0394G\u00b0 = 0 requires T = \u0394H\u00b0/\u0394S\u00b0.",
+   "B": "Adding 273 converts Celsius to kelvin, but the division has already produced a kelvin temperature, so the conversion is applied to a value that does not need it.",
+   "D": "Dividing kilojoules by joules without converting leaves the answer a thousand times too small; the entropy term must be put in kJ mol\u207b\u00b9 K\u207b\u00b9 or the enthalpy in J/mol."
+  },
+  "variant": true
+ },
+ {
+  "id": "0097dfb726c1d42600e29c4e",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Free energy from an equilibrium constant",
+  "family": "Free energy from an equilibrium constant",
+  "difficulty": "medium",
+  "question_text": "An isomerisation has K = 3.2 \u00d7 10\u207b\u00b3 at 298 K. What is \u0394G\u00b0 for the reaction as written? (R = 8.314 J mol\u207b\u00b9 K\u207b\u00b9)",
+  "choice_a": "14.23 kJ/mol",
+  "choice_b": "6.18 kJ/mol",
+  "choice_c": "1.19 kJ/mol",
+  "choice_d": "\u221214.23 kJ/mol",
+  "correct_answer": "A",
+  "explanation": "\u0394G\u00b0 = \u2212RT ln K = \u22128.314 \u00d7 298 \u00d7 ln(3.2 \u00d7 10\u207b\u00b3) = \u22122,478 \u00d7 (\u22125.745) = +14,234 J/mol, or +14.23 kJ/mol. A constant below one requires a positive \u0394G\u00b0.",
+  "wrongAnswerExplanations": {
+   "B": "Using log\u2081\u2080 in place of ln omits the factor of 2.303 that converts between the two.",
+   "C": "Putting 25 into the expression uses the Celsius temperature; the relation requires absolute temperature, here 298 K.",
+   "D": "Dropping the minus sign from \u0394G\u00b0 = \u2212RT ln K makes a reaction with K far below one look favourable."
+  },
+  "variant": true
+ },
+ {
+  "id": "f200af4db3623b5ebbe65459",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Enthalpy from bond energies",
+  "family": "Enthalpy from bond energies",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Bond energies from a data compilation",
+   "content": "A physical chemistry course supplies mean bond dissociation energies for use in estimating reaction enthalpies in the gas phase. Students are reminded that these are averages over many compounds and that an estimate built from them will not match a calorimetric value exactly.\n\nBond | Mean bond energy | \nH\u2013H | 436 kJ/mol | \nCl\u2013Cl | 243 kJ/mol | \nH\u2013Cl | 431 kJ/mol | \nH\u2013Br | 366 kJ/mol | \n\nAll values are quoted for the homolytic cleavage of one mole of bonds at 298 K, and all species in the exercises are gases."
+  },
+  "question_text": "Using the bond energies in Table 1, what is the enthalpy change for H\u2082(g) + Cl\u2082(g) \u2192 2 HCl(g)?",
+  "choice_a": "+1,541 kJ/mol",
+  "choice_b": "+248 kJ/mol",
+  "choice_c": "+183 kJ/mol",
+  "choice_d": "\u2212183 kJ/mol",
+  "correct_answer": "D",
+  "explanation": "Breaking one H\u2013H and one Cl\u2013Cl bond costs 436 + 243 = 679 kJ/mol; forming two H\u2013Cl bonds releases 2 \u00d7 431 = 862 kJ/mol. The net change is 679 \u2212 862 = \u2212183 kJ/mol.",
+  "wrongAnswerExplanations": {
+   "A": "Adding all four bond energies with one sign treats bond breaking and bond formation as the same process.",
+   "B": "Counting one H\u2013Cl bond instead of the two the balanced equation forms leaves half the released energy unaccounted for.",
+   "C": "Subtracting the bonds broken from the bonds formed reverses the convention; energy is absorbed to break bonds and released to form them."
+  },
+  "variant": true
+ },
+ {
+  "id": "13205298d4b04a8023e05b42",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Entropy change of a reaction",
+  "family": "Entropy change of a reaction",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Standard entropies",
+   "content": "A course handout lists standard molar entropies at 298 K and 1 bar for use in calculating entropy changes of gas-phase reactions.\n\nSubstance | S\u00b0 (J mol\u207b\u00b9 K\u207b\u00b9) | \nN\u2082O\u2084(g) | 304.3 | \nNO\u2082(g) | 240.1 | \nNO(g) | 210.8 | \nO\u2082(g) | 205.2 | \n\nThe handout notes that every substance has a positive standard molar entropy, because the reference point is the perfectly ordered crystal at absolute zero, and that gases carry larger values than liquids or solids of comparable molar mass."
+  },
+  "question_text": "From the standard entropies in Table 1, what is \u0394S\u00b0 for N\u2082O\u2084(g) \u2192 2 NO\u2082(g)?",
+  "choice_a": "+784.5 J mol\u207b\u00b9 K\u207b\u00b9",
+  "choice_b": "+175.9 J mol\u207b\u00b9 K\u207b\u00b9",
+  "choice_c": "\u221264.2 J mol\u207b\u00b9 K\u207b\u00b9",
+  "choice_d": "\u2212175.9 J mol\u207b\u00b9 K\u207b\u00b9",
+  "correct_answer": "B",
+  "explanation": "\u0394S\u00b0 = \u03a3S\u00b0(products) \u2212 \u03a3S\u00b0(reactants) = 2 \u00d7 240.1 \u2212 304.3 = +175.9 J mol\u207b\u00b9 K\u207b\u00b9, positive because one mole of gas becomes two.",
+  "wrongAnswerExplanations": {
+   "A": "Adding the reactant's entropy to the products' gives a total entropy, not a change; \u0394S\u00b0 is products minus reactants.",
+   "C": "Using one mole of NO\u2082 ignores the stoichiometric coefficient of two and reverses the sign of the answer.",
+   "D": "This is the value for the reverse reaction; as written, one mole of gas becomes two, so the entropy must rise."
+  },
+  "variant": true
+ },
+ {
+  "id": "3168c8bf71dc39b3f6abd23a",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Thermal equilibrium of two bodies",
+  "family": "Thermal equilibrium of two bodies",
+  "difficulty": "easy",
+  "question_text": "A 150 g aluminium block at 95 \u00b0C is dropped into 300 g of water at 20 \u00b0C in an insulated flask. Aluminium has a specific heat capacity of 0.90 J g\u207b\u00b9 K\u207b\u00b9 and water 4.18 J g\u207b\u00b9 K\u207b\u00b9. What final temperature does the mixture reach?",
+  "choice_a": "27.3 \u00b0C",
+  "choice_b": "45.0 \u00b0C",
+  "choice_c": "57.5 \u00b0C",
+  "choice_d": "72.4 \u00b0C",
+  "correct_answer": "A",
+  "explanation": "Heat lost equals heat gained: T = (150 \u00d7 0.90 \u00d7 95 + 300 \u00d7 4.18 \u00d7 20)/(150 \u00d7 0.90 + 300 \u00d7 4.18) = 37,905/1,389 = 27.3 \u00b0C. The water's far larger heat capacity keeps the result close to its starting temperature.",
+  "wrongAnswerExplanations": {
+   "B": "Weighting by mass alone ignores that a gram of water takes up more than four times the heat of a gram of aluminium for the same rise.",
+   "C": "A simple average of the two temperatures would hold only if the two bodies had equal heat capacities, which they do not.",
+   "D": "Interchanging the two specific heat capacities gives the aluminium the dominant capacity and pulls the result far too high."
+  },
+  "variant": true
+ },
+ {
+  "id": "b54c8c71e351fb485aefb008",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Latent heat",
+  "family": "Latent heat",
+  "difficulty": "easy",
+  "question_text": "How much energy is needed to convert 120 g of water already at 100 \u00b0C entirely to steam at 100 \u00b0C? The enthalpy of vaporisation is 2,260 J/g and that of fusion 334 J/g.",
+  "choice_a": "40.1 kJ",
+  "choice_b": "50.2 kJ",
+  "choice_c": "271.2 kJ",
+  "choice_d": "2,712.0 kJ",
+  "correct_answer": "C",
+  "explanation": "A phase change at constant temperature needs only the latent term: q = m\u0394H\u1d65\u2090\u209a = 120 g \u00d7 2,260 J/g = 271,200 J, or 271.2 kJ.",
+  "wrongAnswerExplanations": {
+   "A": "334 J/g is the enthalpy of fusion, which applies to melting ice, not to boiling water.",
+   "B": "This is the energy to warm 120 g of water from 0 to 100 \u00b0C; the water in the question has already been heated and now has to change phase.",
+   "D": "Dividing joules by 100 rather than 1,000 to reach kilojoules leaves the answer ten times too large."
+  },
+  "variant": true
+ },
+ {
+  "id": "2c4adcb198aad93618325edf",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Zero-order elimination",
+  "family": "Zero-order elimination",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A saturable elimination pathway",
+   "content": "A pharmacology unit follows a compound whose metabolising enzyme is fully saturated across the range studied, so the plasma concentration falls along a straight line rather than an exponential curve. Serial venous samples from one volunteer are taken hourly after a single oral dose. The concentration peaks at 2.00 g/L and then falls at a steady 0.15 g L\u207b\u00b9 h\u207b\u00b9 over the next several hours. The unit treats 0.50 g/L as the threshold below which the volunteer may be discharged, and assumes the straight-line fall continues down to it."
+  },
+  "question_text": "Using the kinetics reported for the volunteer, how long after the 2.00 g/L peak does the concentration fall to the 0.50 g/L threshold?",
+  "choice_a": "13.3 h",
+  "choice_b": "10.0 h",
+  "choice_c": "3.3 h",
+  "choice_d": "1.0 h",
+  "correct_answer": "B",
+  "explanation": "Zero-order elimination removes a fixed amount per hour, so t = \u0394C/rate = (2.00 \u2212 0.50)/0.15 = 10.0 hours.",
+  "wrongAnswerExplanations": {
+   "A": "Clearing the whole 2.00 g/L overshoots the question, which asks only for the time to reach the threshold.",
+   "C": "0.50 g/L is where the fall stops, not how much has to be removed; the amount cleared is the difference between the two concentrations.",
+   "D": "Reading the elimination rate as 1.5 g L\u207b\u00b9 h\u207b\u00b9 rather than 0.15 shortens the predicted time tenfold."
+  },
+  "variant": true
+ },
+ {
+  "id": "52d16e90ccfa188d7f18f8da",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Temperature dependence of K",
+  "family": "Temperature dependence of K",
+  "difficulty": "hard",
+  "passage": {
+   "title": "An equilibrium measured twice",
+   "content": "A group measures the equilibrium constant of a gas-phase isomerisation in a sealed, thermostatted cell, sampling through a heated transfer line into a gas chromatograph once successive samples agree within 2%.\n\nTemperature | K | \n298 K | 0.40 | \n348 K | 1.6 | \n\nThe cell volume is fixed and the total pressure is low enough that the group treats both species as ideal. The group assumes that the enthalpy change does not vary appreciably over this 50 K interval, and that no side reaction consumes either species during the hours needed to reach equilibrium."
+  },
+  "question_text": "From the two equilibrium constants in the study, what is \u0394H\u00b0 for the reaction? (R = 8.314 J mol\u207b\u00b9 K\u207b\u00b9)",
+  "choice_a": "\u221223.91 kJ/mol",
+  "choice_b": "0.43 kJ/mol",
+  "choice_c": "10.38 kJ/mol",
+  "choice_d": "23.91 kJ/mol",
+  "correct_answer": "D",
+  "explanation": "The van 't Hoff relation gives ln(K\u2082/K\u2081) = \u2212(\u0394H\u00b0/R)(1/T\u2082 \u2212 1/T\u2081). With ln 4 = 1.386 and 1/298 \u2212 1/348 = 4.82 \u00d7 10\u207b\u2074 K\u207b\u00b9, \u0394H\u00b0 = 8.314 \u00d7 1.386 / 4.82 \u00d7 10\u207b\u2074 = +23.9 kJ/mol. A constant that rises with temperature marks an endothermic reaction.",
+  "wrongAnswerExplanations": {
+   "A": "Reversing the order of the reciprocal temperatures makes a reaction whose constant grows on heating look exothermic, which contradicts the data.",
+   "B": "Putting Celsius temperatures into the reciprocals destroys the relation; only absolute temperatures may be inverted this way.",
+   "C": "Using log\u2081\u2080 where the van 't Hoff relation calls for a natural logarithm shrinks the result by the factor 2.303."
+  },
+  "variant": true
+ },
+ {
+  "id": "63699ff71a4924876a8cfc76",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Kinetic and thermodynamic control",
+  "family": "Kinetic and thermodynamic control",
+  "difficulty": "hard",
+  "question_text": "At \u221280 \u00b0C a diene gives mainly product P; after warming to 40 \u00b0C and standing for hours the mixture is mainly product Q. Which account best fits these observations?",
+  "choice_a": "Q forms over the lower barrier, and raising the temperature always favours whichever product forms faster",
+  "choice_b": "P is the more stable product but is destroyed by a side reaction above 0 \u00b0C, leaving Q behind",
+  "choice_c": "The two products have equal free energies, so their ratio is fixed by the entropy of activation at each temperature",
+  "choice_d": "P forms over the lower barrier; Q is the more stable product and takes over once warming lets the kinetic product revert",
+  "correct_answer": "D",
+  "explanation": "A low barrier decides the outcome when the first-formed product cannot revert, which is the cold, short-time regime. Warming supplies enough energy for the kinetic product to return to starting material, so the mixture drifts toward the thermodynamically favoured product.",
+  "wrongAnswerExplanations": {
+   "A": "If Q formed over the lower barrier it would already dominate in the cold run; what changes on warming is that the system can now reach the more stable product.",
+   "B": "Nothing in the observation requires a destructive side reaction, and the stable product is the one that accumulates at long times, which is Q.",
+   "C": "Equal free energies would give a roughly even mixture at equilibrium rather than the decisive shift toward Q that is reported."
+  },
+  "variant": true
+ },
+ {
+  "id": "4f14272c528eadd6f8f8683b",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Rate law from a mechanism",
+  "family": "Rate law from a mechanism",
+  "difficulty": "medium",
+  "question_text": "A reaction proceeds by a fast reversible first step, A \u21cc B, followed by a slow step, B + C \u2192 P. Which rate law follows from this mechanism?",
+  "choice_a": "rate = k[A][C], first order in each of them, with the first step's equilibrium constant folded into k",
+  "choice_b": "rate = k[B][C], taken directly from the slow step",
+  "choice_c": "rate = k[A], because the first step of the sequence is the one that sets the pace",
+  "choice_d": "rate = k[A]\u00b2[C], because A appears in both steps once B is substituted",
+  "correct_answer": "A",
+  "explanation": "The slow step gives rate = k\u2082[B][C], and the fast pre-equilibrium gives [B] = K\u2081[A]. Substituting leaves rate = k\u2082K\u2081[A][C], first order in each of A and C.",
+  "wrongAnswerExplanations": {
+   "B": "B is an intermediate whose concentration is not controlled by the chemist; a usable rate law must be written in terms of species that can be measured.",
+   "C": "The first step is fast and reversible, so it is not rate determining; the slow step also consumes C and so the rate must depend on it.",
+   "D": "Substituting for B introduces only one power of [A], since the pre-equilibrium relates [B] linearly to [A]."
+  },
+  "variant": true
+ },
+ {
+  "id": "0370f38958188f1427db7391",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Work of expansion",
+  "family": "Work of expansion",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Expansion against a weighted piston",
+   "content": "A teaching rig holds a gas in a cylinder closed by a frictionless piston loaded with weights so that the pressure opposing the piston stays at 1.5 atm throughout. The gas is warmed slowly through a resistive element in the base, and a linear encoder on the piston rod records the volume. In the run of interest the gas expands from 2.0 L to 6.0 L. The rig is open to the laboratory through the loading column, so the external pressure does not change as the piston rises, and the expansion is slow enough to be treated as quasi-static."
+  },
+  "question_text": "In the apparatus described, what work is done on the gas as it expands from 2.0 L to 6.0 L against the constant external pressure? (1 L\u00b7atm = 101.3 J)",
+  "choice_a": "\u2212608 J",
+  "choice_b": "\u2212304 J",
+  "choice_c": "\u221261 J",
+  "choice_d": "608 J",
+  "correct_answer": "A",
+  "explanation": "Against a constant external pressure, w = \u2212P\u2091\u2093\u209c\u0394V = \u22121.5 atm \u00d7 4.0 L = \u22126.0 L\u00b7atm, which is \u22126.0 \u00d7 101.3 = \u2212608 J.",
+  "wrongAnswerExplanations": {
+   "B": "Using the initial volume of 2.0 L instead of the 4.0 L change halves the distance the piston is credited with travelling.",
+   "C": "Taking 1 L\u00b7atm as 10.13 J rather than 101.3 J loses a factor of ten.",
+   "D": "A gas that expands does work on its surroundings, so the work done on the gas is negative; this value has the sign the other way round."
+  },
+  "variant": true
+ },
+ {
+  "id": "1d6a31f2b7c170ebe12a29ee",
+  "section": "chem-phys",
+  "unit": "Thermodynamics & Kinetics",
+  "topic": "Spontaneous endothermic processes",
+  "family": "Spontaneous endothermic processes",
+  "difficulty": "easy",
+  "question_text": "A process absorbs heat from its surroundings and yet occurs spontaneously at constant temperature and pressure. Which of the following must be true of it?  I. The entropy of the system increases.  II. The entropy of the surroundings decreases.  III. The free energy change of the system is negative.",
+  "choice_a": "I only",
+  "choice_b": "I and II only",
+  "choice_c": "I and III only",
+  "choice_d": "I, II and III",
+  "correct_answer": "D",
+  "explanation": "\u0394G = \u0394H \u2212 T\u0394S is negative for a spontaneous process at constant temperature and pressure, and with \u0394H positive that requires T\u0394S to exceed it, so \u0394S of the system is positive. The surroundings lose the absorbed heat, so their entropy falls.",
+  "wrongAnswerExplanations": {
+   "A": "The entropy of the system must rise, but the other two follow as well: the surroundings give up the heat, and spontaneity at constant temperature and pressure means a negative \u0394G.",
+   "B": "Both of these are true, and so is the third; spontaneity under these conditions is defined by \u0394G being negative.",
+   "C": "These two are true, but so is the second: the heat absorbed by the system comes out of the surroundings, whose entropy falls by that heat divided by the temperature."
+  },
+  "variant": true
+ },
+ {
+  "id": "3e653468e0cca244b353447b",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Adding an inert gas",
+  "family": "Adding an inert gas",
+  "difficulty": "medium",
+  "question_text": "A gas-phase reaction whose forward direction gives out heat has come to equilibrium in a rigid, sealed vessel. Argon, which takes no part in the reaction, is injected until the total pressure has doubled, with the volume and temperature held fixed. What happens to the position of equilibrium?",
+  "choice_a": "The mixture shifts toward the side with fewer moles of gas, as it would under compression",
+  "choice_b": "The mixture shifts toward the side with more moles of gas, because the argon dilutes it",
+  "choice_c": "The equilibrium constant falls, because K is defined against a total pressure of one bar",
+  "choice_d": "Nothing shifts, because the partial pressure of every reacting species is left exactly as it was",
+  "correct_answer": "D",
+  "explanation": "At fixed volume and temperature, the amount of each reacting species per unit volume is untouched by the argon. Every partial pressure, and so the reaction quotient, is exactly what it was, and the system is still at equilibrium.",
+  "wrongAnswerExplanations": {
+   "A": "Compression works by raising the partial pressures of the reacting species; injecting argon at fixed volume leaves every one of them where it was.",
+   "B": "Dilution would need the reacting species spread through a larger volume; the vessel is rigid and their concentrations do not change.",
+   "C": "The standard state fixes the reference pressure once and for all; K is a function of temperature alone and does not move with the total pressure in the vessel."
+  },
+  "variant": true
+ },
+ {
+  "id": "9f55b67ebcdeb31fcdfc43ca",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Converting Kc to Kp",
+  "family": "Converting Kc to Kp",
+  "difficulty": "hard",
+  "question_text": "For N\u2082(g) + 3 H\u2082(g) \u21cc 2 NH\u2083(g), Kc = 0.50 at 700 K. What is Kp at that temperature? (R = 0.08206 L atm mol\u207b\u00b9 K\u207b\u00b9)",
+  "choice_a": "0.00015",
+  "choice_b": "0.0087",
+  "choice_c": "0.50",
+  "choice_d": "1,650",
+  "correct_answer": "A",
+  "explanation": "Kp = Kc(RT)^\u0394n with \u0394n = 2 \u2212 4 = \u22122. RT = 0.08206 \u00d7 700 = 57.4, so Kp = 0.50/57.4\u00b2 = 0.50/3,299 = 1.5 \u00d7 10\u207b\u2074.",
+  "wrongAnswerExplanations": {
+   "B": "Using \u0394n = \u22121 counts only one of the two net moles of gas the reaction consumes.",
+   "C": "Kp equals Kc only when \u0394n is zero, which is not the case for a reaction that consumes two net moles of gas.",
+   "D": "Using \u0394n = +2 rather than \u22122 inverts the conversion; two moles of gas are produced from four, so \u0394n is negative."
+  },
+  "variant": true
+ },
+ {
+  "id": "f9d11624872a788cd1cd93dd",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Solubility product of a 1:2 salt",
+  "family": "Solubility product of a 1:2 salt",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Saturation by slow equilibration",
+   "content": "A group measures the solubility of three sparingly soluble solids by stirring an excess of each with water for 72 hours at 25.0 \u00b0C, filtering through a 0.2 \u00b5m membrane and determining the metal in the filtrate by atomic absorption.\n\nSolid | Dissolved metal at saturation | \nMg(OH)\u2082 | 1.1 \u00d7 10\u207b\u2074 M | \nCaF\u2082 | 2.1 \u00d7 10\u207b\u2074 M | \nAgBr | 7.1 \u00d7 10\u207b\u2077 M | \n\nEach figure is the mean of three independent saturations agreeing within 5%. The group confirms that undissolved solid remained in every flask at the end and treats the filtrate as free of colloidal material."
+  },
+  "question_text": "Using the saturation figure for magnesium hydroxide in Table 1, what is its solubility product at 25 \u00b0C?",
+  "choice_a": "1.3 \u00d7 10\u207b\u00b9\u00b2",
+  "choice_b": "2.7 \u00d7 10\u207b\u00b9\u00b2",
+  "choice_c": "5.3 \u00d7 10\u207b\u00b9\u00b2",
+  "choice_d": "1.2 \u00d7 10\u207b\u2078",
+  "correct_answer": "C",
+  "explanation": "For Mg(OH)\u2082, [Mg\u00b2\u207a] = s and [OH\u207b] = 2s, so Ksp = s(2s)\u00b2 = 4s\u00b3 = 4 \u00d7 (1.1 \u00d7 10\u207b\u2074)\u00b3 = 5.3 \u00d7 10\u207b\u00b9\u00b2.",
+  "wrongAnswerExplanations": {
+   "A": "Cubing the solubility alone omits the factor of four that arises because the hydroxide concentration is twice the solubility and is then squared.",
+   "B": "A factor of two accounts for two hydroxide ions per formula unit but not for the squaring of that doubled concentration, which brings in four.",
+   "D": "s\u00b2 is the expression for a 1:1 salt; magnesium hydroxide releases two hydroxide ions for every magnesium ion."
+  },
+  "variant": true
+ },
+ {
+  "id": "ff302ec742a02ce7586e0cee",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Henry's law",
+  "family": "Henry's law",
+  "difficulty": "easy",
+  "question_text": "A gas dissolves in water with a Henry's law constant of 1.3 \u00d7 10\u207b\u00b3 mol L\u207b\u00b9 atm\u207b\u00b9 at 25 \u00b0C. What concentration does it reach in water equilibrated with air in which its partial pressure is 0.21 atm?",
+  "choice_a": "6.2 \u00d7 10\u207b\u00b3 M",
+  "choice_b": "2.7 \u00d7 10\u207b\u00b3 M",
+  "choice_c": "1.3 \u00d7 10\u207b\u00b3 M",
+  "choice_d": "2.7 \u00d7 10\u207b\u2074 M",
+  "correct_answer": "D",
+  "explanation": "Henry's law gives c = kP = 1.3 \u00d7 10\u207b\u00b3 mol L\u207b\u00b9 atm\u207b\u00b9 \u00d7 0.21 atm = 2.7 \u00d7 10\u207b\u2074 M.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing by the partial pressure instead of multiplying by it makes the dissolved amount rise as the gas above the water becomes scarcer.",
+   "B": "A tenfold slip in the exponent of the Henry's law constant inflates the result by the same factor.",
+   "C": "1.3 \u00d7 10\u207b\u00b3 M is the concentration at a partial pressure of one atmosphere; the gas here supplies only 0.21 atm of that."
+  },
+  "variant": true
+ },
+ {
+  "id": "f62cc14994658015ca9987c1",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Molarity to molality",
+  "family": "Molarity to molality",
+  "difficulty": "hard",
+  "question_text": "An aqueous solution is 1.50 M in a solute of molar mass 60.0 g/mol and has a density of 1.05 g/mL. What is its molality?",
+  "choice_a": "16.67 mol/kg",
+  "choice_b": "1.56 mol/kg",
+  "choice_c": "1.50 mol/kg",
+  "choice_d": "1.43 mol/kg",
+  "correct_answer": "B",
+  "explanation": "One litre weighs 1,050 g and contains 1.50 \u00d7 60.0 = 90.0 g of solute, leaving 960 g = 0.960 kg of water. The molality is 1.50/0.960 = 1.56 mol/kg.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing by the mass of solute rather than of solvent inverts the roles of the two components.",
+   "C": "Molality equals molarity only in dilute aqueous solutions whose density is close to 1.00 g/mL; at 1.05 g/mL with 90 g of solute per litre the two differ.",
+   "D": "Dividing by the mass of the whole solution treats solute plus water as solvent; molality counts only the kilograms of solvent."
+  },
+  "variant": true
+ },
+ {
+  "id": "0d0dff74be3bc5ef6a28cb4c",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Boiling point elevation",
+  "family": "Boiling point elevation",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Colligative properties of three salts",
+   "content": "An undergraduate project measures boiling points of salt solutions with a thermistor reading to 0.002 K, correcting each run to one atmosphere from a barometer reading taken at the same time. Each solution is made by dissolving a weighed portion of dried salt in 500.0 g of water.\n\nSalt | Amount dissolved | \nNaCl | 0.050 mol | \nCaCl\u2082 | 0.050 mol | \nurea | 0.050 mol | \n\nThe project assumes complete dissociation and ideal behaviour, which it notes will overstate the effect slightly for the divalent salt because ion pairing lowers the effective particle count."
+  },
+  "question_text": "Using the preparation in the study, by how much does the boiling point of the calcium chloride solution rise? (Kb for water is 0.512 K kg mol\u207b\u00b9)",
+  "choice_a": "0.1536 K",
+  "choice_b": "0.1024 K",
+  "choice_c": "0.0768 K",
+  "choice_d": "0.0512 K",
+  "correct_answer": "A",
+  "explanation": "The molality is 0.050 mol / 0.500 kg = 0.100 mol/kg, and calcium chloride gives i = 3, so \u0394T\u1d47 = iK\u1d47m = 3 \u00d7 0.512 \u00d7 0.100 = 0.154 K.",
+  "wrongAnswerExplanations": {
+   "B": "A van 't Hoff factor of two counts the two chloride ions but omits the calcium ion.",
+   "C": "Dividing by one kilogram rather than the 500 g of water actually used halves the molality.",
+   "D": "Omitting the van 't Hoff factor treats calcium chloride as a molecular solute; it supplies three particles per formula unit."
+  },
+  "variant": true
+ },
+ {
+  "id": "0b55ac14da15668a6bff0271",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Percentage by mass to molarity",
+  "family": "Percentage by mass to molarity",
+  "difficulty": "easy",
+  "passage": {
+   "title": "Converting label strengths",
+   "content": "A hospital pharmacy restates the strengths on supplier labels as molarities so that dilutions can be worked out in one step. Every product below is an aqueous solution whose density the pharmacy takes as 1.00 g/mL at room temperature.\n\nProduct | Solute | Strength on label | Molar mass | \n1 | hydrogen peroxide | 6.0% by mass | 34.0 g/mol | \n2 | hydrogen peroxide | 3.0% by mass | 34.0 g/mol | \n3 | sodium chloride | 0.90% by mass | 58.44 g/mol | \n\nThe pharmacy notes that percentage by mass refers to grams of solute in 100 g of solution, not in 100 g of water."
+  },
+  "question_text": "From the label figures for Product 2, what is the molarity of hydrogen peroxide in it?",
+  "choice_a": "8.824 M",
+  "choice_b": "1.765 M",
+  "choice_c": "1.020 M",
+  "choice_d": "0.882 M",
+  "correct_answer": "D",
+  "explanation": "One litre weighs 1,000 g and holds 3.0% of that, or 30 g, of hydrogen peroxide. Dividing by 34.0 g/mol gives 0.882 mol in one litre, so the solution is 0.882 M.",
+  "wrongAnswerExplanations": {
+   "A": "Taking 300 g of peroxide per litre would make the solution 30% by mass, ten times the stated strength.",
+   "B": "Taking the molar mass as 17.0 g/mol is the figure for a hydroxyl group; hydrogen peroxide is H\u2082O\u2082 at 34.0 g/mol.",
+   "C": "Multiplying the mass fraction by the molar mass instead of dividing a mass by it gives a number with no meaning as a concentration."
+  },
+  "variant": true
+ },
+ {
+  "id": "1ac5da1ecb11c69ab6f60f43",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Equilibrium constant from concentrations",
+  "family": "Equilibrium constant from concentrations",
+  "difficulty": "easy",
+  "passage": {
+   "title": "A dissociation at equilibrium",
+   "content": "A sealed quartz cell holds a gas that dissociates reversibly into two molecules of a lighter product. The cell is held at 420 K until the absorbance at the product's band stops changing, and the two concentrations are then read spectrophotometrically against calibration curves recorded for each species separately.\n\nRun | [A] at equilibrium | [B] at equilibrium | \n1 | 0.40 M | 0.20 M | \n2 | 0.90 M | 0.30 M | \n3 | 1.60 M | 0.40 M | \n\nAll three runs are at the same temperature and differ only in how much A was loaded into the cell at the start."
+  },
+  "question_text": "For the dissociation A(g) \u21cc 2 B(g), the measured equilibrium concentrations are listed in Table 1. What is Kc for Run 1?",
+  "choice_a": "0.100",
+  "choice_b": "0.250",
+  "choice_c": "0.500",
+  "choice_d": "10.000",
+  "correct_answer": "A",
+  "explanation": "Kc = [B]\u00b2/[A] = (0.20)\u00b2/0.40 = 0.040/0.40 = 0.100.",
+  "wrongAnswerExplanations": {
+   "B": "Squaring [A] as well applies the coefficient of B to both species; A has a coefficient of one.",
+   "C": "Leaving [B] unsquared ignores the coefficient of two in the balanced equation.",
+   "D": "Placing the reactant over the products inverts the constant; Kc is products over reactants."
+  },
+  "variant": true
+ },
+ {
+  "id": "cbb2f5218841aee75906effb",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Equilibrium from an ICE table",
+  "family": "Equilibrium from an ICE table",
+  "difficulty": "hard",
+  "question_text": "Dinitrogen tetroxide dissociates with Kc = 4.6 \u00d7 10\u207b\u00b3 at 298 K. If 0.100 M N\u2082O\u2084 is allowed to reach equilibrium at that temperature, what is the equilibrium concentration of NO\u2082?",
+  "choice_a": "0.0046 M",
+  "choice_b": "0.0102 M",
+  "choice_c": "0.0203 M",
+  "choice_d": "0.0429 M",
+  "correct_answer": "C",
+  "explanation": "With x the amount dissociating, (2x)\u00b2/(0.100 \u2212 x) = 4.6 \u00d7 10\u207b\u00b3 gives 4x\u00b2 + 4.6 \u00d7 10\u207b\u00b3x \u2212 4.6 \u00d7 10\u207b\u2074 = 0 and x = 0.0102 M. The NO\u2082 concentration is 2x = 0.0203 M.",
+  "wrongAnswerExplanations": {
+   "A": "4.6 \u00d7 10\u207b\u00b3 is the equilibrium constant, which is dimensionless here and is not a concentration.",
+   "B": "This is x, the amount of N\u2082O\u2084 that dissociates; each mole of it yields two moles of NO\u2082.",
+   "D": "Dropping the factor of four that (2x)\u00b2 contributes to the numerator overstates the dissociation by a factor of two."
+  },
+  "variant": true
+ },
+ {
+  "id": "a4f57106f30b93b03942302c",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Selective precipitation",
+  "family": "Selective precipitation",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Separating two cations",
+   "content": "An analytical protocol separates barium from calcium in a single solution by adding dilute sulfate from a syringe pump while the solution is stirred, so that the sulfate concentration rises slowly and uniformly.\n\nIon | Concentration | Ksp of its sulfate | \nBa\u00b2\u207a | 0.010 M | 1.1 \u00d7 10\u207b\u00b9\u2070 | \nCa\u00b2\u207a | 0.010 M | 4.9 \u00d7 10\u207b\u2075 | \n\nThe protocol filters the first precipitate before the sulfate concentration reaches the second threshold. It assumes no mixed solid forms and that stirring prevents local excesses of sulfate at the point of addition."
+  },
+  "question_text": "Sulfate is added very slowly to the mixed solution in the protocol. What sulfate concentration first begins to precipitate barium?",
+  "choice_a": "4.9 \u00d7 10\u207b\u00b3 M",
+  "choice_b": "1.1 \u00d7 10\u207b\u2078 M",
+  "choice_c": "1.1 \u00d7 10\u207b\u00b9\u2070 M",
+  "choice_d": "1.1 \u00d7 10\u207b\u00b9\u00b2 M",
+  "correct_answer": "B",
+  "explanation": "Precipitation begins when the ion product reaches Ksp: [SO\u2084\u00b2\u207b] = Ksp/[Ba\u00b2\u207a] = 1.1 \u00d7 10\u207b\u00b9\u2070 / 0.010 = 1.1 \u00d7 10\u207b\u2078 M, far below the 4.9 \u00d7 10\u207b\u00b3 M that calcium requires.",
+  "wrongAnswerExplanations": {
+   "A": "4.9 \u00d7 10\u207b\u00b3 M is the threshold for calcium sulfate, the salt that precipitates second.",
+   "C": "The solubility product is a product of two concentrations; the sulfate threshold is that product divided by the barium already present.",
+   "D": "Multiplying by the barium concentration rather than dividing by it drives the threshold down by four orders of magnitude."
+  },
+  "variant": true
+ },
+ {
+  "id": "b3d652fb403e54604bbdd75b",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Molar mass by osmometry",
+  "family": "Molar mass by osmometry",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Weighing a polymer by osmotic pressure",
+   "content": "A membrane osmometer holds a dilute polymer solution on one side of a cellulose membrane and pure water on the other, with the membrane chosen to pass water and small ions but no polymer. The instrument reports the steady pressure difference once the reading has drifted less than 0.02 torr in twenty minutes. In the run of interest, 0.500 g of a purified polymer is dissolved to a final volume of 100.0 mL and develops 2.50 torr at 300 K. The laboratory treats the solution as ideal at this concentration."
+  },
+  "question_text": "From the osmometry run described, what molar mass does the polymer have? (R = 0.08206 L atm mol\u207b\u00b9 K\u207b\u00b9; 760 torr = 1 atm)",
+  "choice_a": "37.4 g/mol",
+  "choice_b": "49.2 g/mol",
+  "choice_c": "37,419 g/mol",
+  "choice_d": "374,194 g/mol",
+  "correct_answer": "C",
+  "explanation": "\u03a0 = 2.50/760 = 3.29 \u00d7 10\u207b\u00b3 atm, so n = \u03a0V/RT = 3.29 \u00d7 10\u207b\u00b3 \u00d7 0.1000 / (0.08206 \u00d7 300) = 1.34 \u00d7 10\u207b\u2075 mol. Dividing the 0.500 g dissolved by that amount gives about 37,400 g/mol.",
+  "wrongAnswerExplanations": {
+   "A": "Leaving the volume in millilitres rather than litres makes the calculated amount of polymer a thousand times too large and the molar mass a thousand times too small.",
+   "B": "Leaving the pressure in torr rather than converting to atmospheres inflates the amount of substance by 760 and collapses the molar mass.",
+   "D": "Reading the 100.0 mL sample as 10.0 mL multiplies the molar mass tenfold."
+  },
+  "variant": true
+ },
+ {
+  "id": "7d3c7dcf766c41f5aa83c136",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Preparing a solution by mass",
+  "family": "Preparing a solution by mass",
+  "difficulty": "easy",
+  "question_text": "How much sodium chloride, of molar mass 58.44 g/mol, is needed to prepare 250 mL of a 0.150 M solution?",
+  "choice_a": "8.77 g",
+  "choice_b": "2.19 g",
+  "choice_c": "0.219 g",
+  "choice_d": "0.000642 g",
+  "correct_answer": "B",
+  "explanation": "The solution contains 0.250 L \u00d7 0.150 mol/L = 0.0375 mol, and 0.0375 \u00d7 58.44 = 2.19 g.",
+  "wrongAnswerExplanations": {
+   "A": "This is the mass for a full litre; the preparation calls for a quarter of that volume.",
+   "C": "Reading 250 mL as 0.0250 L rather than 0.250 L loses a factor of ten.",
+   "D": "Dividing the amount in moles by the molar mass instead of multiplying leaves a value far too small to weigh out."
+  },
+  "variant": true
+ },
+ {
+  "id": "71063fffe62b29e72dbfad79",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "A temperature-sensitive complex",
+  "family": "A temperature-sensitive complex",
+  "difficulty": "medium",
+  "question_text": "A solution holds pink [Co(H\u2082O)\u2086]\u00b2\u207a in equilibrium with blue [CoCl\u2084]\u00b2\u207b. Warming the solution turns it blue, and cooling returns it to pink. What does this establish?",
+  "choice_a": "Formation of the blue tetrachloro complex is endothermic, so heating shifts the equilibrium toward it",
+  "choice_b": "The blue complex is the more stable of the two at every temperature, which is why warming reveals it",
+  "choice_c": "Warming raises the chloride concentration in the solution, and the added chloride drives the equilibrium across",
+  "choice_d": "Warming speeds the forward reaction more than the reverse, so the blue form accumulates without any change in the constant",
+  "correct_answer": "A",
+  "explanation": "Temperature is the only variable that changes an equilibrium constant. A shift toward the blue complex on heating means heat behaves as a reactant in that direction, so the forward reaction is endothermic.",
+  "wrongAnswerExplanations": {
+   "B": "If the blue complex were favoured at every temperature the solution would not revert to pink on cooling.",
+   "C": "No chloride is created by warming; the total chloride in a closed vessel is fixed whatever the temperature.",
+   "D": "A catalyst-like speeding of one direction alone cannot shift a position of equilibrium, and the colour change persists rather than relaxing back at constant temperature."
+  },
+  "variant": true
+ },
+ {
+  "id": "623e2522faf29854d6f6adbc",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Dissolved carbon dioxide",
+  "family": "Dissolved carbon dioxide",
+  "difficulty": "medium",
+  "question_text": "Each of the following would increase the amount of carbon dioxide held in a sample of water EXCEPT",
+  "choice_a": "raising the partial pressure of carbon dioxide above the water from 0.1 to 1.0 atm",
+  "choice_b": "adding sodium hydroxide, which converts dissolved carbon dioxide to bicarbonate",
+  "choice_c": "cooling the water from 25 \u00b0C to 5 \u00b0C at a fixed partial pressure of the gas",
+  "choice_d": "warming the water from 5 \u00b0C to 40 \u00b0C with the partial pressure of the gas held fixed",
+  "correct_answer": "D",
+  "explanation": "Dissolving a gas is exothermic, so raising the temperature drives it out of solution. The other three changes each raise the amount held, by pressure, by chemical conversion, or by cooling.",
+  "wrongAnswerExplanations": {
+   "A": "Henry's law makes the dissolved amount proportional to the partial pressure, so this increases it tenfold.",
+   "B": "Removing the dissolved gas as bicarbonate lets more gas enter from above, raising the total carbon dioxide the sample holds.",
+   "C": "Gas solubility rises as temperature falls, which is why a cold drink holds its fizz longer than a warm one."
+  },
+  "variant": true
+ },
+ {
+  "id": "117042e3cd5fd54e03c83109",
+  "section": "chem-phys",
+  "unit": "Solutions & Equilibrium",
+  "topic": "Common ion effect",
+  "family": "Common ion effect",
+  "difficulty": "medium",
+  "question_text": "Solid silver chloride sits in equilibrium with its saturated solution. Which of the following would reduce the number of moles of silver chloride that dissolve?  I. Adding solid sodium chloride.  II. Adding solid silver nitrate.  III. Adding more solid silver chloride.",
+  "choice_a": "I only",
+  "choice_b": "I and II only",
+  "choice_c": "I and III only",
+  "choice_d": "I, II and III",
+  "correct_answer": "B",
+  "explanation": "Either ion common to the salt raises the ion product and forces precipitation until Ksp is restored, so both I and II lower the amount dissolved. Adding more of the solid has no effect, since its activity is already fixed.",
+  "wrongAnswerExplanations": {
+   "A": "Added chloride does suppress dissolution, but so does added silver ion; either ion of the solid will do it.",
+   "C": "Extra solid silver chloride changes nothing, because the solid does not appear in the equilibrium expression and the solution is already saturated.",
+   "D": "Including the extra solid is the error; adding more of a solid already present in excess leaves the saturated concentrations where they were."
+  },
+  "variant": true
+ },
+ {
+  "id": "1c2fabb88b12b7231b8ef9d1",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Regiochemistry of E2 elimination",
+  "family": "Regiochemistry of E2 elimination",
+  "difficulty": "medium",
+  "question_text": "2-Bromo-2-methylbutane is heated with potassium tert-butoxide in tert-butanol. Which alkene predominates, and why?",
+  "choice_a": "2-Methyl-1-butene, because the bulky base reaches most easily the protons on the exposed methyl group",
+  "choice_b": "2-Methyl-2-butene, because the more substituted alkene is the more stable and therefore always the major product",
+  "choice_c": "2-Methyl-2-butanol, because tert-butoxide displaces bromide from the carbon that carries it",
+  "choice_d": "3-Methyl-1-butene, because elimination runs away from the branch point of the chain",
+  "correct_answer": "A",
+  "explanation": "Potassium tert-butoxide is sterically demanding, so it abstracts the most accessible \u03b2 proton rather than the one giving the most substituted alkene. The terminal methyl protons are the least hindered, and the Hofmann product dominates.",
+  "wrongAnswerExplanations": {
+   "B": "Stability does favour the trisubstituted alkene, but a hindered base cannot reach the internal protons that would give it, so the usual preference is overturned.",
+   "C": "A bulky alkoxide attacking a tertiary carbon is the one substitution that essentially never happens; elimination outcompetes it entirely.",
+   "D": "That product has a different carbon skeleton from the substrate, and an E2 elimination does not rearrange the skeleton."
+  },
+  "variant": true
+ },
+ {
+  "id": "4737c7b29dfebb7fcbb467d9",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Hydroboration-oxidation",
+  "family": "Hydroboration-oxidation",
+  "difficulty": "medium",
+  "question_text": "Propene is treated with borane in tetrahydrofuran and the mixture is then worked up with basic hydrogen peroxide. What is the major product?",
+  "choice_a": "2-Propanol, because water adds across the double bond with Markovnikov selectivity",
+  "choice_b": "Propanal, because borane oxidises the alkene straight through to a carbonyl group",
+  "choice_c": "Propane-1,2-diol, because peroxide delivers a hydroxyl to each carbon of the former double bond",
+  "choice_d": "1-Propanol, because boron adds to the less substituted carbon and hydroxyl then replaces it there with retention",
+  "correct_answer": "D",
+  "explanation": "Borane adds with the boron at the less hindered carbon and the hydrogen at the other, both on the same face. Alkaline peroxide then substitutes hydroxyl for boron with retention of configuration, giving the primary alcohol.",
+  "wrongAnswerExplanations": {
+   "A": "Markovnikov selectivity belongs to acid-catalysed hydration; hydroboration places the boron, and so the eventual hydroxyl, at the other carbon.",
+   "B": "The peroxide step replaces carbon-boron with carbon-oxygen at the same oxidation level; stopping at an alcohol is the point of the sequence.",
+   "C": "Two hydroxyls across a double bond come from a reagent such as cold permanganate or osmium tetroxide, not from a hydroboration."
+  },
+  "variant": true
+ },
+ {
+  "id": "021233aecd9caf1ef2f0f988",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Choosing an oxidant",
+  "family": "Choosing an oxidant",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A four-way oxidation screen",
+   "content": "A process group needs the aldehyde from a primary alcohol intermediate and runs four conditions in parallel on 100 mg portions, following each by thin-layer chromatography against authentic samples of the alcohol, the aldehyde and the acid.\n\nCondition | Reagent and solvent | \n1 | chromic acid, aqueous acetone | \n2 | pyridinium chlorochromate, dry dichloromethane | \n3 | sodium borohydride, methanol | \n4 | potassium permanganate, hot aqueous base | \n\nAll four are run at the same substrate concentration for two hours, and the group reports the major spot in each lane."
+  },
+  "question_text": "Which of the four conditions in the screen converts the primary alcohol to the aldehyde and stops there?",
+  "choice_a": "Pyridinium chlorochromate in dry dichloromethane, where no water is available to form the hydrate",
+  "choice_b": "Chromic acid in aqueous acetone, which is the standard way of reaching an aldehyde in one step",
+  "choice_c": "Sodium borohydride in methanol, which removes two hydrogens from the alcohol carbon",
+  "choice_d": "Hot alkaline potassium permanganate, which oxidises mildly enough to leave the aldehyde intact",
+  "correct_answer": "A",
+  "explanation": "The aldehyde survives only where the second oxidation is blocked. Chromium(VI) in an anhydrous solvent cannot form the gem-diol intermediate through which the aldehyde would be oxidised, so the reaction halts at the aldehyde.",
+  "wrongAnswerExplanations": {
+   "B": "Aqueous chromium(VI) carries a primary alcohol straight through to the carboxylic acid, because the aldehyde hydrates and is oxidised again.",
+   "C": "Borohydride is a reducing agent; it delivers hydride and cannot take an alcohol to any higher oxidation level.",
+   "D": "Hot permanganate is among the harshest oxidants here, taking the alcohol to the carboxylate and attacking other positions as well."
+  },
+  "variant": true
+ },
+ {
+  "id": "8f394357a19c13ec5a1b6498",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Stereochemical relationships",
+  "family": "Stereochemical relationships",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Four isolated stereoisomers",
+   "content": "A separation group resolves the four stereoisomers of a 2,3-disubstituted butane derivative and records the melting point and specific rotation of each as a pure solid.\n\nIsomer | Configuration | Melting point | [\u03b1]\u1d05 | \n1 | 2S,3S | 168 \u00b0C | \u221212.4\u00b0 | \n2 | 2R,3R | 168 \u00b0C | +12.4\u00b0 | \n3 | 2R,3S | 141 \u00b0C | 0\u00b0 | \n4 | 2S,3R | 141 \u00b0C | 0\u00b0 | \n\nRotations are quoted at 20 \u00b0C in ethanol at 1 g per 100 mL. The group notes that isomers 3 and 4 proved to be the same substance on further analysis."
+  },
+  "question_text": "From Table 1, what is the relationship between Isomer 2 and Isomer 3?",
+  "choice_a": "Enantiomers, since they differ in configuration and so cannot be superimposed",
+  "choice_b": "Identical, since a compound with two stereocentres has only two distinct forms",
+  "choice_c": "Constitutional isomers, since the substituents sit on different carbons in the two structures",
+  "choice_d": "Diastereomers, since they differ in configuration at one of the two stereocentres but not the other",
+  "correct_answer": "D",
+  "explanation": "Isomers 2 and 3 are (2R,3R) and (2R,3S). They share the configuration at C2 and differ at C3, which makes them stereoisomers that are not mirror images, that is, diastereomers. Their physical properties differ, as the table's melting points show.",
+  "wrongAnswerExplanations": {
+   "A": "Enantiomers must differ at every stereocentre; these two share the configuration at C2 and differ only at C3.",
+   "B": "Two stereocentres allow up to four stereoisomers, and these two differ in a way no rotation about single bonds can undo.",
+   "C": "The connectivity is the same in both; only the three-dimensional arrangement at one carbon differs."
+  },
+  "variant": true
+ },
+ {
+  "id": "5336bb1623b286ed90fda3e4",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Reactivity of acyl derivatives",
+  "family": "Reactivity of acyl derivatives",
+  "difficulty": "medium",
+  "question_text": "Which of these carboxylic acid derivatives is hydrolysed LEAST readily in water at neutral pH?",
+  "choice_a": "The amide, whose nitrogen lone pair is the most strongly donated into the carbonyl",
+  "choice_b": "The acid chloride, whose chloride is held by a strong carbon-halogen bond",
+  "choice_c": "The anhydride, which must break two carbon-oxygen bonds to hydrolyse",
+  "choice_d": "The ester, whose alkoxide leaving group is more basic than an amide's nitrogen",
+  "correct_answer": "A",
+  "explanation": "Reactivity falls as the leaving group becomes more basic and as the heteroatom donates more electron density into the carbonyl. Nitrogen donates best of the four, so the amide is the least electrophilic and the slowest to hydrolyse.",
+  "wrongAnswerExplanations": {
+   "B": "Chloride is an excellent leaving group and the acid chloride is the most reactive of the four, hydrolysing on contact with water.",
+   "C": "Only one bond to the leaving carboxylate breaks, and that carboxylate departs readily, so an anhydride hydrolyses faster than an ester.",
+   "D": "An alkoxide is a weaker base than an amide anion, so the ester is the more reactive of those two."
+  },
+  "variant": true
+ },
+ {
+  "id": "ca477fe14d31915ee7b92a75",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Degrees of unsaturation",
+  "family": "Degrees of unsaturation",
+  "difficulty": "easy",
+  "passage": {
+   "title": "Formulae from accurate mass",
+   "content": "A screening laboratory assigns molecular formulae from high-resolution mass spectrometry, quoting each only where the measured mass agrees with the formula to within 3 parts per million and the isotope pattern is consistent.\n\nUnknown | Formula assigned | \nU1 | C\u2089H\u2081\u2080O\u2082 | \nU2 | C\u2088H\u2089NO | \nU3 | C\u2087H\u2086O\u2083 | \n\nThe laboratory reports formulae only, leaving structure to later spectroscopic work, and notes that the degree of unsaturation calculated from a formula counts rings and \u03c0 bonds together without distinguishing them."
+  },
+  "question_text": "How many degrees of unsaturation does unknown U1 in Table 1 have?",
+  "choice_a": "20",
+  "choice_b": "10",
+  "choice_c": "6",
+  "choice_d": "5",
+  "correct_answer": "D",
+  "explanation": "A saturated acyclic C\u2089 compound would carry 2 \u00d7 9 + 2 = 20 hydrogens, and oxygen does not change that count. The deficit is 20 \u2212 10 = 10 hydrogens, which is 10/2 = 5 degrees of unsaturation.",
+  "wrongAnswerExplanations": {
+   "A": "Twenty is the hydrogen count of the saturated reference compound, not the deficit from it, let alone half that deficit.",
+   "B": "Ten is the hydrogen deficit itself; each degree of unsaturation accounts for two missing hydrogens, so the deficit must be halved.",
+   "C": "Adding a degree for the oxygens counts them as though each were a carbon, which would require them to form four bonds."
+  },
+  "variant": true
+ },
+ {
+  "id": "862c4860b5ef42c4301ce3b5",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Meso compounds",
+  "family": "Meso compounds",
+  "difficulty": "medium",
+  "question_text": "Which compound has two stereocentres and yet is achiral?",
+  "choice_a": "(2R,3R)-2,3-dibromobutane, whose two stereocentres carry the same set of substituents",
+  "choice_b": "(2R)-2-bromobutane, which cannot rotate plane-polarised light appreciably",
+  "choice_c": "(2R,3S)-2-bromo-3-chlorobutane, whose two stereocentres have opposite configurations",
+  "choice_d": "(2R,3S)-2,3-dibromobutane, which has an internal mirror plane between its two identical halves",
+  "correct_answer": "D",
+  "explanation": "A meso compound contains stereocentres but also an internal mirror plane, so its two halves are mirror images of each other. In (2R,3S)-2,3-dibromobutane the two ends are identical and oppositely configured, so the molecule is superimposable on its mirror image.",
+  "wrongAnswerExplanations": {
+   "A": "Identical substituent sets are not enough; with both centres R the molecule has no internal mirror plane and is one of a pair of enantiomers.",
+   "B": "This compound has only one stereocentre, so it fails the condition in the question whatever its rotation.",
+   "C": "Opposite configurations give an internal mirror plane only when the two halves of the molecule are identical, and a bromide against a chloride breaks that symmetry."
+  },
+  "variant": true
+ },
+ {
+  "id": "72ee14bf3964f1e9b2fde256",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Chair conformers",
+  "family": "Chair conformers",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Axial strain increments",
+   "content": "A computational chemistry course supplies measured conformational penalties for a single substituent on a cyclohexane ring, defined as the free energy of the conformer with that group axial relative to the conformer with it equatorial.\n\nSubstituent | Axial penalty | \nmethyl | 7.3 kJ/mol | \nethyl | 7.5 kJ/mol | \nisopropyl | 9.3 kJ/mol | \ntert-butyl | 21 kJ/mol | \n\nStudents are told that the penalties of two substituents may be added where the groups are far enough apart on the ring not to interact with each other directly, and that the tert-butyl figure is a lower bound."
+  },
+  "question_text": "Using the axial penalty in Table 1, by how much does the diaxial chair of trans-1,4-dimethylcyclohexane lie above the diequatorial chair?",
+  "choice_a": "3.6 kJ/mol",
+  "choice_b": "7.3 kJ/mol",
+  "choice_c": "14.6 kJ/mol",
+  "choice_d": "21.9 kJ/mol",
+  "correct_answer": "C",
+  "explanation": "In trans-1,4-dimethylcyclohexane the two methyls are either both equatorial or both axial. The diaxial conformer pays the axial penalty twice: 2 \u00d7 7.3 = 14.6 kJ/mol.",
+  "wrongAnswerExplanations": {
+   "A": "3.6 kJ/mol halves the single-group penalty instead of doubling it; the table's figure is already quoted per axial group, and the ring carries two.",
+   "B": "7.3 kJ/mol is the penalty for a single axial methyl; the trans-1,4 compound puts both methyls axial in the same conformer.",
+   "D": "Three penalties would need three axial substituents; the ring carries two."
+  },
+  "variant": true
+ },
+ {
+  "id": "3593382cbe71c82bbaf2bbd7",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Aromaticity",
+  "family": "Aromaticity",
+  "difficulty": "easy",
+  "question_text": "The cyclopentadienyl anion is planar, cyclic and fully conjugated. How many \u03c0 electrons does it hold in its ring system?",
+  "choice_a": "4",
+  "choice_b": "5",
+  "choice_c": "6",
+  "choice_d": "8",
+  "correct_answer": "C",
+  "explanation": "Two C=C bonds supply four \u03c0 electrons and the carbanion lone pair supplies two more, giving six. Six satisfies H\u00fcckel's 4n + 2 rule with n = 1, which is why the anion is unusually stable.",
+  "wrongAnswerExplanations": {
+   "A": "Four counts only the two formal double bonds and leaves out the lone pair on the deprotonated carbon, which joins the \u03c0 system.",
+   "B": "Five is the number of carbon atoms in the ring, not the number of \u03c0 electrons, and an odd count cannot fill bonding orbitals in pairs.",
+   "D": "Eight counts the lone pair twice over; the anion carries one extra pair of electrons, not two."
+  },
+  "variant": true
+ },
+ {
+  "id": "a065325b93eb6b6309ecd1ba",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Acidity and resonance",
+  "family": "Acidity and resonance",
+  "difficulty": "easy",
+  "question_text": "Acetic acid has a pKa near 4.8 while ethanol's is near 16. What best explains the difference of more than eleven orders of magnitude?",
+  "choice_a": "The carboxylate's negative charge is spread equally over two oxygens, while the alkoxide's sits on one",
+  "choice_b": "The carbonyl group withdraws electron density through the sigma bonds, and that induction accounts for the whole of the difference",
+  "choice_c": "Ethanol's ethyl group donates electron density by hyperconjugation, which makes ethanol the stronger acid of the two",
+  "choice_d": "Acetic acid dissolves more readily in water, so more of it is available to ionise",
+  "correct_answer": "A",
+  "explanation": "pKa reports the stability of the conjugate base. Acetate delocalises its charge over two equivalent oxygens through resonance, which ethoxide cannot do, and that delocalisation is worth most of the eleven units.",
+  "wrongAnswerExplanations": {
+   "B": "Induction contributes, but an inductive effect of this kind shifts a pKa by one or two units, not eleven; delocalisation of the conjugate base is the larger part.",
+   "C": "The reasoning points the wrong way: destabilising the alkoxide makes ethanol the weaker acid, which is what the pKa values show.",
+   "D": "Solubility affects how much acid can be dissolved, not the position of the ionisation equilibrium that pKa measures."
+  },
+  "variant": true
+ },
+ {
+  "id": "5b4cb870d5af3b3ed0115c6a",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Protecting a ketone",
+  "family": "Protecting a ketone",
+  "difficulty": "medium",
+  "question_text": "A compound carries both a ketone and a methyl ester. The ketone must survive treatment with a Grignard reagent intended for the ester. Which protection is best suited?",
+  "choice_a": "Reduce the ketone with sodium borohydride first, then oxidise it back after the Grignard step",
+  "choice_b": "Form the enolate with lithium diisopropylamide and keep it as the enolate through the addition",
+  "choice_c": "Convert the ketone to an oxime with hydroxylamine, which is inert to organometallic reagents",
+  "choice_d": "Convert the ketone to a cyclic acetal with ethylene glycol, and remove it later with aqueous acid",
+  "correct_answer": "D",
+  "explanation": "An acetal has no carbonyl carbon and no acidic proton, so it is inert to strongly basic nucleophiles, and it is cleaved back to the ketone by aqueous acid under conditions the rest of the molecule tolerates.",
+  "wrongAnswerExplanations": {
+   "A": "The intermediate alcohol carries an acidic proton that destroys a Grignard reagent, so this protects nothing unless the alcohol is itself protected.",
+   "B": "An enolate is a nucleophile in its own right and would not survive the workup; it also leaves the carbonyl carbon reactive once quenched.",
+   "C": "An oxime carries an acidic N-hydroxyl proton and is awkward to remove cleanly, so it is a poor choice for a reversible mask here."
+  },
+  "variant": true
+ },
+ {
+  "id": "4cff6cd79e0751eed21b4e5d",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Amide formation",
+  "family": "Amide formation",
+  "difficulty": "easy",
+  "question_text": "A primary amine is treated with an acyl chloride to make an amide, and the procedure calls for two equivalents of the amine. Why is the second equivalent needed?",
+  "choice_a": "It neutralises the hydrogen chloride released, which would otherwise protonate the amine",
+  "choice_b": "It drives the equilibrium toward the amide by raising the concentration of one reactant",
+  "choice_c": "It supplies the second nitrogen that the amide product requires in its structure",
+  "choice_d": "It acts as the solvent, since acyl chlorides do not dissolve in common organic media",
+  "correct_answer": "A",
+  "explanation": "Each acylation liberates one equivalent of hydrogen chloride. Protonated amine is no longer nucleophilic, so without a second equivalent of amine, or a separate base such as triethylamine, half the substrate is lost as its hydrochloride salt.",
+  "wrongAnswerExplanations": {
+   "B": "Acylation of an amine by an acyl chloride is effectively irreversible, so there is no equilibrium here for excess amine to shift.",
+   "C": "An amide contains one nitrogen; the second equivalent of amine does not end up in the product at all.",
+   "D": "Acyl chlorides dissolve readily in dichloromethane and similar solvents, and two equivalents would not be enough to serve as a solvent in any case."
+  },
+  "variant": true
+ },
+ {
+  "id": "d914ae03df8f8896ae54afdc",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Enantiomeric excess",
+  "family": "Enantiomeric excess",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Checking a resolution by polarimetry",
+   "content": "A process group resolves a chiral acid through its salt with a chiral base and checks each recrystallised batch in a polarimeter, reading at the sodium D line in a 1.00 dm cell at 1.00 g per 100 mL in ethanol. An authentic single enantiomer prepared by enzymatic route reads +30.0\u00b0 under those conditions. The batch under test reads +18.0\u00b0. The group assumes that rotation is strictly proportional to enantiomeric composition at this concentration and that no optically active impurity is present."
+  },
+  "question_text": "Using the polarimetry figures in the study, what is the enantiomeric excess of the batch?",
+  "choice_a": "80%",
+  "choice_b": "60%",
+  "choice_c": "40%",
+  "choice_d": "20%",
+  "correct_answer": "B",
+  "explanation": "Enantiomeric excess is the observed rotation as a fraction of the pure enantiomer's: 18.0/30.0 = 0.600, or 60%. That corresponds to 80% of one enantiomer and 20% of the other.",
+  "wrongAnswerExplanations": {
+   "A": "80% is the share of the major enantiomer; the excess is the major share minus the minor share, not the major share itself.",
+   "C": "40% is what remains when the excess is subtracted from 100, which is not a meaningful quantity here.",
+   "D": "20% is the share of the minor enantiomer, which is half of what is left once the excess is accounted for."
+  },
+  "variant": true
+ },
+ {
+  "id": "bb29ca8027929d1d75801bf3",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "Carbonyl stretching frequencies",
+  "family": "Carbonyl stretching frequencies",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Carbonyl bands in four derivatives",
+   "content": "A spectroscopy laboratory records infrared spectra of four acyl derivatives of the same carboxylic acid as thin films between salt plates, calibrating each spectrum against a polystyrene standard.\n\nSample | Strongest band in the carbonyl region | \nW | 1,810 cm\u207b\u00b9 | \nX | 1,735 cm\u207b\u00b9 | \nY | 1,715 cm\u207b\u00b9 | \nZ | 1,660 cm\u207b\u00b9 | \n\nThe four samples are an acid chloride, an ester, a ketone and an amide, in no stated order. Conjugation and hydrogen bonding are absent in all four, so the band positions reflect only the group attached to the carbonyl."
+  },
+  "question_text": "Which of the four samples in Table 1 is the amide?",
+  "choice_a": "Sample W",
+  "choice_b": "Sample X",
+  "choice_c": "Sample Y",
+  "choice_d": "Sample Z",
+  "correct_answer": "D",
+  "explanation": "Nitrogen donates its lone pair into the carbonyl more readily than oxygen or chlorine, which weakens the C=O bond and lowers its stretching frequency. Sample Z, at 1,660 cm\u207b\u00b9, is the lowest of the four and so is the amide.",
+  "wrongAnswerExplanations": {
+   "A": "Sample W has the highest band of the four, which marks the acid chloride: chlorine withdraws strongly and donates almost nothing back into the carbonyl.",
+   "B": "Sample X sits a little above the plain ketone, which identifies the ester, whose alkoxy oxygen withdraws inductively more than it donates.",
+   "C": "Sample Y is the plain ketone, the reference point for a carbonyl with no heteroatom attached to it."
+  },
+  "variant": true
+ },
+ {
+  "id": "78486c2cb9a06219ef899761",
+  "section": "chem-phys",
+  "unit": "Organic Chemistry",
+  "topic": "The most acidic proton",
+  "family": "The most acidic proton",
+  "difficulty": "medium",
+  "question_text": "Ethyl 3-oxobutanoate carries a methyl ketone at one end and an ethyl ester at the other. Which of its protons is removed most easily by base?",
+  "choice_a": "A proton on the terminal methyl group next to the ketone carbonyl",
+  "choice_b": "A proton on the ethyl group's methylene, attached to the ester oxygen",
+  "choice_c": "A proton on the ethyl group's terminal methyl",
+  "choice_d": "A proton on the single carbon that lies between the two carbonyl groups",
+  "correct_answer": "D",
+  "explanation": "Deprotonating the carbon between the two carbonyls gives an anion whose charge is delocalised onto both oxygens. That double stabilisation brings its pKa to about 11, far below any other position in the molecule.",
+  "wrongAnswerExplanations": {
+   "A": "That position is stabilised by one carbonyl only, and a single enolate is some ten pKa units less acidic than a doubly stabilised one.",
+   "B": "Those protons sit on a carbon bonded to oxygen rather than to a carbonyl carbon, so removing one gives no resonance stabilisation at all.",
+   "C": "This is the position furthest from either carbonyl and its anion has no stabilisation; these are among the least acidic protons in the molecule."
+  },
+  "variant": true
+ },
+ {
+  "id": "edd6cf5e2fcc2638ccf0b7fa",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Electrons in a half-reaction",
+  "family": "Electrons in a half-reaction",
+  "difficulty": "easy",
+  "question_text": "In acid, the permanganate ion MnO\u2084\u207b is reduced to Mn\u00b2\u207a. How many electrons does one permanganate ion accept?",
+  "choice_a": "5",
+  "choice_b": "7",
+  "choice_c": "9",
+  "choice_d": "10",
+  "correct_answer": "A",
+  "explanation": "Manganese falls from +7 in permanganate to +2 in the product, a gain of five electrons. The balanced half-reaction is MnO\u2084\u207b + 8 H\u207a + 5 e\u207b \u2192 Mn\u00b2\u207a + 4 H\u2082O.",
+  "wrongAnswerExplanations": {
+   "B": "Seven is manganese's oxidation state in permanganate, which is where the count starts rather than what it equals.",
+   "C": "Nine adds the two oxidation states together; the electron count is the difference between them.",
+   "D": "Ten doubles the count, as though the balanced half-reaction took two permanganate ions; it takes one."
+  },
+  "variant": true
+ },
+ {
+  "id": "d72d1d994959acc183610d3b",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Standard cell potential",
+  "family": "Standard cell potential",
+  "difficulty": "easy",
+  "passage": {
+   "title": "A table of standard reduction potentials",
+   "content": "A laboratory course supplies standard reduction potentials measured at 25 \u00b0C against the standard hydrogen electrode, with all solutes at 1 M and any gases at 1 bar.\n\nHalf-reaction | E\u00b0 | \nZn\u00b2\u207a + 2 e\u207b \u2192 Zn | \u22120.76 V | \nFe\u00b2\u207a + 2 e\u207b \u2192 Fe | \u22120.44 V | \nCu\u00b2\u207a + 2 e\u207b \u2192 Cu | +0.34 V | \nAg\u207a + e\u207b \u2192 Ag | +0.80 V | \n\nStudents are reminded that these potentials are intensive quantities: reversing a half-reaction changes the sign, but multiplying it through to balance electrons does not change the value."
+  },
+  "question_text": "Using Table 1, what is the standard potential of a cell built from a zinc electrode in 1 M Zn\u00b2\u207a and a silver electrode in 1 M Ag\u207a?",
+  "choice_a": "\u22121.56 V",
+  "choice_b": "+0.04 V",
+  "choice_c": "+1.56 V",
+  "choice_d": "+2.36 V",
+  "correct_answer": "C",
+  "explanation": "E\u00b0cell = E\u00b0(cathode) \u2212 E\u00b0(anode) = +0.80 \u2212 (\u22120.76) = +1.56 V. Silver is reduced and zinc is oxidised.",
+  "wrongAnswerExplanations": {
+   "A": "A negative value would describe the cell run backwards; as built, the zinc half-cell is the anode and the overall reaction is spontaneous.",
+   "B": "Subtracting the magnitudes while ignoring the sign of the zinc potential removes rather than adds its contribution.",
+   "D": "Doubling the silver potential for the two electrons transferred is the error; electrode potentials are intensive and are not multiplied by stoichiometric coefficients."
+  },
+  "variant": true
+ },
+ {
+  "id": "323cdfeb58e2c803436c5fa0",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Charge and amount of electrons",
+  "family": "Charge and amount of electrons",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A coulometric pulse",
+   "content": "A microelectrode rig delivers a precisely timed current pulse to a thin-layer cell and integrates the current to confirm the charge passed. The current source is specified to 0.5% and the timing to better than a microsecond, so the charge is known to about 1%. In the run of interest the rig holds 1.0 mA for 2.0 s. The cell is thin enough that essentially all of the electroactive species within it is consumed, and the rig reports both the integrated charge and the amount of electrons it implies."
+  },
+  "question_text": "From the coulometric run described, how many moles of electrons pass through the cell during the 2.0 s pulse?",
+  "choice_a": "1.04 \u00d7 10\u207b\u2078 mol",
+  "choice_b": "2.07 \u00d7 10\u207b\u2078 mol",
+  "choice_c": "4.15 \u00d7 10\u207b\u2078 mol",
+  "choice_d": "2.07 \u00d7 10\u207b\u2075 mol",
+  "correct_answer": "B",
+  "explanation": "Charge is Q = It = 1.0 \u00d7 10\u207b\u00b3 A \u00d7 2.0 s = 2.0 \u00d7 10\u207b\u00b3 C, which is 2.0 mC, not 2 C. Dividing by the Faraday constant gives 2.0 \u00d7 10\u207b\u00b3 / 96,485 = 2.07 \u00d7 10\u207b\u2078 mol of electrons.",
+  "wrongAnswerExplanations": {
+   "A": "Halving the result assumes two electrons per ion, which the question does not ask about; the amount of electrons follows from the charge alone.",
+   "C": "Doubling the charge has no basis in the measurement; 1.0 mA for 2.0 s delivers 2.0 mC and no more.",
+   "D": "Reading 1.0 mA \u00d7 2.0 s as 2.0 C rather than 2.0 mC inflates the answer a thousandfold."
+  },
+  "variant": true
+ },
+ {
+  "id": "ddbf90eb18540d8e9b7e48e6",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Volume of gas from electrolysis",
+  "family": "Volume of gas from electrolysis",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Electrolysis of dilute sulfuric acid",
+   "content": "A demonstration cell electrolyses dilute sulfuric acid between inert platinum electrodes, with an inverted graduated tube over each electrode to collect the gas evolved there. A regulated supply holds the current at 2.0 A, checked against a series ammeter, and the run lasts 30 minutes. The gases are collected over the electrolyte and the volumes corrected to standard temperature and pressure. Current efficiency is taken as 100%, since no competing electrode reaction is available in this electrolyte."
+  },
+  "question_text": "In the electrolysis described, what volume of hydrogen is collected at standard temperature and pressure, where one mole of gas occupies 22.4 L?",
+  "choice_a": "7 mL",
+  "choice_b": "209 mL",
+  "choice_c": "418 mL",
+  "choice_d": "836 mL",
+  "correct_answer": "C",
+  "explanation": "Q = 2.0 A \u00d7 1,800 s = 3,600 C, so 3,600/96,485 = 0.0373 mol of electrons pass. Two electrons make one H\u2082, giving 0.0187 mol and 0.0187 \u00d7 22,400 = 418 mL.",
+  "wrongAnswerExplanations": {
+   "A": "Taking the 30 minutes as 30 seconds reduces the charge, and so the volume, by a factor of sixty.",
+   "B": "Dividing by four electrons gives the oxygen volume; hydrogen needs two electrons per molecule, not four.",
+   "D": "Omitting the two electrons per hydrogen molecule doubles the volume, counting one electron for each H\u2082 formed."
+  },
+  "variant": true
+ },
+ {
+  "id": "a51f3596331f293be6abbe8c",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Electrodes in an electrolytic cell",
+  "family": "Electrodes in an electrolytic cell",
+  "difficulty": "medium",
+  "question_text": "A cell is driven by an external power supply rather than running spontaneously. Which statement about its electrodes is correct?",
+  "choice_a": "Oxidation still occurs at the anode, which the supply now holds at its positive terminal",
+  "choice_b": "Reduction now occurs at the anode, because the external supply reverses the usual definitions",
+  "choice_c": "The anode is the negative electrode, exactly as it is in a galvanic cell",
+  "choice_d": "Neither oxidation nor reduction occurs, because the supply delivers the electrons through the external wire",
+  "correct_answer": "A",
+  "explanation": "Anode and cathode are defined by the chemistry, not by the polarity: oxidation at the anode and reduction at the cathode, always. What reverses between a galvanic and an electrolytic cell is which of them the external circuit holds positive.",
+  "wrongAnswerExplanations": {
+   "B": "The definitions do not move: the anode is where oxidation happens in every cell, whether the cell drives a current or is driven.",
+   "C": "In an electrolytic cell the supply holds the anode positive in order to pull electrons out of it; the polarity is the reverse of the galvanic case.",
+   "D": "Charge can cross the electrolyte only as ions, so electrons must be removed from one electrode and delivered at the other by chemical change."
+  },
+  "variant": true
+ },
+ {
+  "id": "2ef9cd3cb1dc423ffd6390b2",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Equilibrium constant from cell potential",
+  "family": "Equilibrium constant from cell potential",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A cell measured at open circuit",
+   "content": "A group assembles a two-electrode cell and measures its potential with a high-impedance voltmeter that draws under a picoampere, so that no appreciable current flows and the composition does not drift during the reading. Both half-cells are prepared at 1 M in the active ion and are allowed to reach thermal equilibrium at 298 K in a water bath before the reading is taken. The cell reads +0.46 V, stable to 1 mV over ten minutes, and the balanced reaction transfers two electrons."
+  },
+  "question_text": "For the cell in the study, what is log K for the reaction as written? (F = 96,485 C/mol; R = 8.314 J mol\u207b\u00b9 K\u207b\u00b9)",
+  "choice_a": "35.8",
+  "choice_b": "15.6",
+  "choice_c": "7.8",
+  "choice_d": "\u221215.6",
+  "correct_answer": "B",
+  "explanation": "log K = nFE\u00b0/(2.303RT) = 2 \u00d7 96,485 \u00d7 0.46 / (2.303 \u00d7 8.314 \u00d7 298) = 88,766/5,705 = 15.6, which puts K itself near 4 \u00d7 10\u00b9\u2075.",
+  "wrongAnswerExplanations": {
+   "A": "Dropping the factor 2.303 that converts between natural and base-10 logarithms more than doubles the result.",
+   "C": "Using one electron where the cell transfers two halves the exponent and so takes the square root of the constant itself.",
+   "D": "Reversing the sign turns a strongly favourable reaction into an impossible one; a positive E\u00b0 requires log K above zero."
+  },
+  "variant": true
+ },
+ {
+  "id": "cbd22208f729e71f52219ad5",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Oxidation states",
+  "family": "Oxidation states",
+  "difficulty": "easy",
+  "question_text": "What is the oxidation state of chromium in the dichromate ion, Cr\u2082O\u2087\u00b2\u207b?",
+  "choice_a": "+6",
+  "choice_b": "+7",
+  "choice_c": "+12",
+  "choice_d": "+14",
+  "correct_answer": "A",
+  "explanation": "Seven oxygens at \u22122 give \u221214, and the ion carries an overall 2\u2212, so the two chromiums must supply +12 between them. Each is therefore +6.",
+  "wrongAnswerExplanations": {
+   "B": "+7 follows from ignoring the ion's 2\u2212 charge and balancing against the oxygens alone.",
+   "C": "+12 is the total for both chromium atoms together; an oxidation state is quoted per atom.",
+   "D": "+14 is the charge the seven oxygens must be balanced against; it still has to be shared between the two chromium atoms."
+  },
+  "variant": true
+ },
+ {
+  "id": "d23d91b566178325120f2e8d",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Charge available from a fuel",
+  "family": "Charge available from a fuel",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A direct methanol cell",
+   "content": "A prototype cell feeds dilute aqueous methanol past the anode of a membrane assembly and air past the cathode, oxidising the methanol all the way to carbon dioxide. The developers log fuel consumed by mass and charge delivered by integrating the load current, and report the ratio of the two as a measure of how completely the fuel is used. Crossover of unreacted methanol through the membrane is the chief loss, and the prototype's figures are quoted for the ideal case in which crossover is zero."
+  },
+  "question_text": "The cell in the study oxidises methanol completely, releasing six electrons per molecule. Taking the molar mass of methanol as 32.0 g/mol, how much charge can one gram deliver?",
+  "choice_a": "578,910 C/g",
+  "choice_b": "36,182 C/g",
+  "choice_c": "24,121 C/g",
+  "choice_d": "18,091 C/g",
+  "correct_answer": "D",
+  "explanation": "One gram is 1/32.0 mol, and each mole gives 6 \u00d7 96,485 = 578,910 C. Dividing by 32.0 gives 18,091 C per gram.",
+  "wrongAnswerExplanations": {
+   "A": "578,910 C is the charge from a whole mole; the question asks for one gram, which is a thirty-second of that.",
+   "B": "Twelve electrons would be needed to take methanol beyond carbon dioxide, which is the end of the oxidation.",
+   "C": "Eight electrons counts the hydrogen atoms in methanol rather than the change in oxidation state that the oxidation actually involves."
+  },
+  "variant": true
+ },
+ {
+  "id": "98e1f90f97b1e427b83296a7",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Cathodic protection",
+  "family": "Cathodic protection",
+  "difficulty": "medium",
+  "question_text": "Blocks of zinc are bolted to the steel hull of a boat and replaced every few seasons. What do they accomplish?",
+  "choice_a": "Zinc forms an impervious oxide film that spreads over the hull and seals it from seawater",
+  "choice_b": "Zinc is harder than steel and takes the mechanical wear that would otherwise scour the hull's protective layer",
+  "choice_c": "Zinc conducts the stray current in the water away from the hull and into the sea",
+  "choice_d": "Zinc is oxidised in preference to iron, so the hull is held as the cathode and spared",
+  "correct_answer": "D",
+  "explanation": "Zinc's standard reduction potential is well below iron's, so in a galvanic couple zinc is the anode. The steel receives the electrons zinc releases and is kept at a potential where iron will not oxidise, which is why the blocks waste away and the hull does not.",
+  "wrongAnswerExplanations": {
+   "A": "The protection is electrochemical rather than a coating; the blocks protect steel they do not touch, as long as both are in the same electrolyte.",
+   "B": "Zinc is softer than steel, and the blocks are consumed chemically rather than mechanically, which is why they dissolve away.",
+   "C": "The blocks work by supplying electrons to the steel from their own oxidation, not by diverting current around it."
+  },
+  "variant": true
+ },
+ {
+  "id": "b78b0c811b7475357111ddd2",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Rate of electron flow",
+  "family": "Rate of electron flow",
+  "difficulty": "easy",
+  "question_text": "A circuit carries a steady current of 0.50 A through an electrolytic cell. How many moles of electrons pass a point in the circuit each second? (F = 96,485 C/mol)",
+  "choice_a": "310.93 \u00b5mol/s",
+  "choice_b": "10.36 \u00b5mol/s",
+  "choice_c": "5.18 \u00b5mol/s",
+  "choice_d": "2.59 \u00b5mol/s",
+  "correct_answer": "C",
+  "explanation": "A current of 0.50 A is 0.50 C/s, and one mole of electrons carries 96,485 C, so 0.50/96,485 = 5.18 \u00d7 10\u207b\u2076 mol, or 5.18 \u00b5mol, of electrons pass each second.",
+  "wrongAnswerExplanations": {
+   "A": "This is the amount of electrons passing in a minute rather than in a second.",
+   "B": "Doubling assumes two electrons per unit of charge; one mole of electrons carries exactly one faraday.",
+   "D": "Halving the figure assumes a two-electron reduction, but the question asks how many moles of electrons flow, not how many moles of product they make."
+  },
+  "variant": true
+ },
+ {
+  "id": "95702e23688108d795fa8e94",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Thickness of a plated layer",
+  "family": "Thickness of a plated layer",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A nickel plating run",
+   "content": "A workshop plates flat steel panels in a nickel sulfamate bath, with a nickel anode and the panel as cathode, and holds the current with a regulated supply while a stirrer keeps the bath uniform. One panel presenting 50 cm\u00b2 of plated surface is run at 1.5 A for 20 minutes. Nickel enters the deposit as Ni\u00b2\u207a, the metal has a density of 8.9 g/cm\u00b3 and a molar mass of 58.69 g/mol, and the workshop takes the current efficiency as 100% and the coverage as even."
+  },
+  "question_text": "Using the plating run described, how thick is the nickel layer deposited on the 50 cm\u00b2 panel?",
+  "choice_a": "24.60 \u00b5m",
+  "choice_b": "12.30 \u00b5m",
+  "choice_c": "6.15 \u00b5m",
+  "choice_d": "1.23 \u00b5m",
+  "correct_answer": "B",
+  "explanation": "Q = 1.5 A \u00d7 1,200 s = 1,800 C gives 0.0187 mol of electrons and so 0.00933 mol of nickel, which is 0.548 g. At 8.9 g/cm\u00b3 that is 0.0615 cm\u00b3, and spread over 50 cm\u00b2 it stands 1.23 \u00d7 10\u207b\u00b3 cm, or 12.3 \u00b5m, deep.",
+  "wrongAnswerExplanations": {
+   "A": "Omitting the two electrons per nickel atom doubles the amount of metal the charge is credited with depositing.",
+   "C": "Four electrons per nickel atom halves the deposit; the plating bath supplies nickel as Ni\u00b2\u207a, which needs two.",
+   "D": "A factor of ten is lost in converting 1.23 \u00d7 10\u207b\u00b3 cm to micrometres; one centimetre is 10\u2074 \u00b5m."
+  },
+  "variant": true
+ },
+ {
+  "id": "ef4a3371603ab4da44c287e8",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "A pH-dependent electrode",
+  "family": "A pH-dependent electrode",
+  "difficulty": "hard",
+  "question_text": "A half-reaction consumes two protons for every two electrons and has E\u00b0 = +0.40 V. All other species are at unit activity. What is the electrode potential at pH 7.0 and 25 \u00b0C, where the Nernst factor 2.303RT/F is 0.0592 V?",
+  "choice_a": "\u22120.014 V",
+  "choice_b": "+0.193 V",
+  "choice_c": "+0.400 V",
+  "choice_d": "+0.814 V",
+  "correct_answer": "A",
+  "explanation": "With two protons and two electrons, E = E\u00b0 \u2212 (0.0592/2)log(1/[H\u207a]\u00b2) = E\u00b0 \u2212 0.0592 pH. At pH 7.0 that is 0.40 \u2212 0.414 = \u22120.014 V, just below zero.",
+  "wrongAnswerExplanations": {
+   "B": "Dividing by the two electrons but overlooking that the quotient carries [H\u207a] to the second power drops half of the pH correction.",
+   "C": "Leaving the potential at its standard value treats pH as irrelevant, though protons appear in the half-reaction and so in the reaction quotient.",
+   "D": "Adding the correction instead of subtracting it has the shortage of protons making the reduction easier rather than harder."
+  },
+  "variant": true
+ },
+ {
+  "id": "1cb7ef3df959957814071f99",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "A cell on charge",
+  "family": "A cell on charge",
+  "difficulty": "medium",
+  "question_text": "A rechargeable cell is connected to a charger. What becomes of the electrode that served as the cathode while the cell was discharging?",
+  "choice_a": "It becomes the anode, because the charger forces the reverse reaction and oxidation now occurs there",
+  "choice_b": "It remains the cathode, because an electrode's identity is fixed by the materials it is made from",
+  "choice_c": "It becomes the anode, and its polarity with respect to the other electrode reverses as well",
+  "choice_d": "It stops taking part, since charging drives reaction only at the electrode that was the anode",
+  "correct_answer": "A",
+  "explanation": "On discharge the cathode is where reduction occurs. Charging reverses every reaction in the cell, so oxidation now occurs at that same plate, which makes it the anode. Its sign relative to the other electrode is unchanged; what changes is the direction of current.",
+  "wrongAnswerExplanations": {
+   "B": "Electrode identity follows the direction of the reaction, not the material; the same plate is cathode on discharge and anode on charge.",
+   "C": "The reaction at that electrode reverses, but the plate stays at the same polarity; it is the charger that forces current against the cell's own tendency.",
+   "D": "Charge must enter and leave the electrolyte at both plates, so both electrodes react whichever way the current runs."
+  },
+  "variant": true
+ },
+ {
+  "id": "017eac967dad00eeaae5306b",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Identifying the oxidising agent",
+  "family": "Identifying the oxidising agent",
+  "difficulty": "easy",
+  "question_text": "Consider the spontaneous reaction Zn(s) + Cu\u00b2\u207a(aq) \u2192 Zn\u00b2\u207a(aq) + Cu(s), run as a galvanic cell with a zinc electrode and a copper electrode.  Which of the following are true?  I. Zinc is oxidised.  II. Copper(II) is the oxidising agent.  III. Electrons travel from the copper electrode to the zinc electrode through the external circuit.",
+  "choice_a": "I only",
+  "choice_b": "I and II only",
+  "choice_c": "I and III only",
+  "choice_d": "I, II and III",
+  "correct_answer": "B",
+  "explanation": "Zinc loses electrons and so is oxidised, which makes Cu\u00b2\u207a the oxidising agent. In the external circuit, electrons flow from the anode where they are released, the zinc, to the cathode where they are consumed.",
+  "wrongAnswerExplanations": {
+   "A": "Zinc is indeed oxidised, but statement II is also true: the species that is reduced is by definition the oxidising agent.",
+   "C": "Statement III has the current backwards; electrons leave the zinc, which is where oxidation releases them, and travel to the copper.",
+   "D": "Statements I and II are true but III is not; the external electrons run from the zinc anode to the copper cathode."
+  },
+  "variant": true
+ },
+ {
+  "id": "faaf3b48199b7d93f5fd9e96",
+  "section": "chem-phys",
+  "unit": "Electrochemistry",
+  "topic": "Changing a cell's potential",
+  "family": "Changing a cell's potential",
+  "difficulty": "medium",
+  "question_text": "For the cell Zn | Zn\u00b2\u207a (1.0 M) || Cu\u00b2\u207a (1.0 M) | Cu, each of the following would raise the measured cell potential EXCEPT",
+  "choice_a": "raising the copper(II) concentration from 1.0 M to 2.0 M",
+  "choice_b": "lowering the zinc(II) concentration from 1.0 M to 0.10 M",
+  "choice_c": "replacing the zinc electrode with magnesium, whose standard reduction potential is more negative",
+  "choice_d": "doubling the surface area of both electrodes at fixed concentrations",
+  "correct_answer": "D",
+  "explanation": "Cell potential is an intensive quantity set by the identity and activity of the species at each electrode. Larger electrodes let the cell deliver more current and run for longer, but the potential at open circuit is unchanged.",
+  "wrongAnswerExplanations": {
+   "A": "More of the species being reduced makes the reaction quotient smaller, which the Nernst equation turns into a higher potential.",
+   "B": "Less of the product of oxidation also lowers the reaction quotient and so raises the potential.",
+   "C": "A more easily oxidised anode metal widens the gap between the half-cells and raises the standard potential of the cell."
+  },
+  "variant": true
+ },
+ {
+  "id": "e5ba2a113c12bcf45ab75a01",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Projectile range",
+  "family": "Projectile range",
+  "difficulty": "easy",
+  "question_text": "A launcher on a bench 4.9 m above the floor fires a pellet horizontally at 6.0 m/s. Air resistance is negligible and g = 9.8 m/s\u00b2. How far from the base of the bench does the pellet land?",
+  "choice_a": "4.24 m",
+  "choice_b": "4.90 m",
+  "choice_c": "6.00 m",
+  "choice_d": "12.00 m",
+  "correct_answer": "C",
+  "explanation": "The fall takes t = \u221a(2h/g) = \u221a(2 \u00d7 4.9 / 9.8) = 1.0 s, during which the horizontal speed is unchanged, so the range is 6.0 \u00d7 1.0 = 6.0 m.",
+  "wrongAnswerExplanations": {
+   "A": "Dropping the factor of two inside the square root gives a fall time of 0.71 s rather than 1.0 s, so the range comes out short.",
+   "B": "4.9 m is the height the pellet falls, not the horizontal distance it travels while falling.",
+   "D": "Doubling the time is right for a projectile that rises and returns to its launch height; this one is launched horizontally and only falls."
+  },
+  "variant": true
+ },
+ {
+  "id": "c9a672e84d9dfeb5011860ca",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Acceleration on an incline",
+  "family": "Acceleration on an incline",
+  "difficulty": "medium",
+  "question_text": "A sealed specimen block is released on a ramp inclined at 30\u00b0 to the horizontal. The coefficient of kinetic friction between block and ramp is 0.20 and g = 9.8 m/s\u00b2. What is the block's acceleration down the ramp?",
+  "choice_a": "7.51 m/s\u00b2",
+  "choice_b": "4.90 m/s\u00b2",
+  "choice_c": "3.20 m/s\u00b2",
+  "choice_d": "2.94 m/s\u00b2",
+  "correct_answer": "C",
+  "explanation": "Along the slope, ma = mg sin 30\u00b0 \u2212 \u03bcmg cos 30\u00b0, so a = 9.8 \u00d7 (0.500 \u2212 0.20 \u00d7 0.866) = 9.8 \u00d7 0.327 = 3.20 m/s\u00b2.",
+  "wrongAnswerExplanations": {
+   "A": "Interchanging sine and cosine puts the larger component along the slope; the driving component of weight is mg sin \u03b8, which vanishes on level ground.",
+   "B": "4.90 m/s\u00b2 is the frictionless result; the problem supplies a coefficient of kinetic friction that must reduce it.",
+   "D": "Subtracting the coefficient itself treats the friction force as \u03bcmg; it is \u03bcmg cos 30\u00b0, because the normal force is smaller than the weight on a slope."
+  },
+  "variant": true
+ },
+ {
+  "id": "0f7aa308695fd323f62e29bc",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Torque and lever arm",
+  "family": "Torque and lever arm",
+  "difficulty": "easy",
+  "question_text": "A shut-off wheel on a gas line is 0.50 m across and turns about its centre. Opening it requires a torque of 15 N\u00b7m. What force applied tangentially at the rim will just open it?",
+  "choice_a": "0.60 N",
+  "choice_b": "3.75 N",
+  "choice_c": "30.00 N",
+  "choice_d": "60.00 N",
+  "correct_answer": "D",
+  "explanation": "Torque is force times lever arm, so F = \u03c4/r = 15 N\u00b7m / 0.25 m = 60 N.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing 15 N\u00b7m by 25 without converting the 25 cm radius to 0.25 m loses a factor of 100.",
+   "B": "Multiplying the torque by the lever arm instead of dividing by it gives a quantity with the wrong dimensions and a far too small number.",
+   "C": "0.50 m is the diameter; the lever arm from the axis to the rim is the 0.25 m radius, so this force is half what is needed."
+  },
+  "variant": true
+ },
+ {
+  "id": "5d8492ca3bee5bad5154aad2",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Spring launch speed",
+  "family": "Spring launch speed",
+  "difficulty": "medium",
+  "question_text": "A frictionless track carries a 0.20 kg glider. A spring of stiffness 800 N/m is compressed 5.0 cm against the glider and released. What speed does the glider reach once it leaves the spring?",
+  "choice_a": "2.24 m/s",
+  "choice_b": "3.16 m/s",
+  "choice_c": "4.47 m/s",
+  "choice_d": "14.14 m/s",
+  "correct_answer": "B",
+  "explanation": "All the stored energy becomes kinetic: \u00bdkx\u00b2 = \u00bdmv\u00b2, so v = x\u221a(k/m) = 0.050 \u00d7 \u221a(800/0.20) = 0.050 \u00d7 63.2 = 3.16 m/s.",
+  "wrongAnswerExplanations": {
+   "A": "Keeping the factor of \u00bd on the spring side but dropping it from \u00bdmv\u00b2 leaves the kinetic energy twice too large for the speed quoted.",
+   "C": "Dropping the \u00bd from the spring energy while keeping it in \u00bdmv\u00b2 doubles the energy stored in the spring.",
+   "D": "Using the compression rather than its square makes the stored energy proportional to x, so a 5.0 cm compression is credited with far too much energy."
+  },
+  "variant": true
+ },
+ {
+  "id": "31b87e25937bf3b277f7fca2",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Impulse and stopping time",
+  "family": "Impulse and stopping time",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Padding and landing forces",
+   "content": "A university safety group drops an instrumented 70 kg dummy from a fixed height onto two surfaces. In every trial the dummy reaches the surface at 5.0 m/s and is brought completely to rest. A force plate beneath the surface records the time taken to stop.\n\nSurface | Stopping time | \nBare floor | 0.050 s | \nPadded mat | 0.20 s | \n\nThe group reports mean net force over the stopping interval rather than peak force, and treats the dummy as a single mass."
+  },
+  "question_text": "In the trial described, what mean net force acts on the dummy as it lands on the padded mat?",
+  "choice_a": "7000 N",
+  "choice_b": "3500 N",
+  "choice_c": "1750 N",
+  "choice_d": "875 N",
+  "correct_answer": "C",
+  "explanation": "The impulse equals the momentum change: F\u0304 = m\u0394v/\u0394t = 70 \u00d7 5.0 / 0.20 = 1,750 N.",
+  "wrongAnswerExplanations": {
+   "A": "0.050 s is the bare-floor stopping time, which is the comparison case, not the padded one.",
+   "B": "Doubling the momentum change is right for a body that rebounds at its impact speed; the dummy is brought to rest and does not bounce back.",
+   "D": "Using the average of 5.0 m/s and zero halves the momentum change; impulse depends on the whole change in momentum, not on an average speed."
+  },
+  "variant": true
+ },
+ {
+  "id": "60c7c1839444a03ae88a07d2",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Centripetal acceleration",
+  "family": "Centripetal acceleration",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A rotating drum",
+   "content": "A fairground drum 5.0 m across spins about a vertical axis. Riders stand against the inside wall, and once the drum is at speed the floor is lowered. Engineers testing a prototype record the slowest rotation rate at which a rider of average build stays pinned to the wall, with the drum lining changed between runs. The prototype holds riders from 0.50 revolutions per second upward. The team treats each rider as a point mass at the wall and ignores any tilt of the body."
+  },
+  "question_text": "From the figures in the trial, what centripetal acceleration does a rider at the wall of the drum experience at 0.50 revolutions per second?",
+  "choice_a": "49.3 m/s\u00b2",
+  "choice_b": "24.7 m/s\u00b2",
+  "choice_c": "3.9 m/s\u00b2",
+  "choice_d": "0.6 m/s\u00b2",
+  "correct_answer": "B",
+  "explanation": "With \u03c9 = 2\u03c0f = 3.14 rad/s and r = 2.5 m, a = \u03c9\u00b2r = 9.87 \u00d7 2.5 = 24.7 m/s\u00b2.",
+  "wrongAnswerExplanations": {
+   "A": "5.0 m is the drum's width across; the radius of the circular path is half of that.",
+   "C": "Applying 2\u03c0 once rather than squaring the whole angular speed leaves a single factor of 2\u03c0 missing.",
+   "D": "Taking 0.50 rev/s as 0.50 rad/s omits the 2\u03c0 radians in a revolution and understates the acceleration about forty-fold."
+  },
+  "variant": true
+ },
+ {
+  "id": "405b4a3c79b3d1f631dafdc0",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Elastic potential energy",
+  "family": "Elastic potential energy",
+  "difficulty": "easy",
+  "question_text": "A tendon is modelled as an ideal spring of stiffness 2.0 \u00d7 10\u2074 N/m. How much elastic potential energy does it store when stretched 4.0 mm?",
+  "choice_a": "40 J",
+  "choice_b": "0.32 J",
+  "choice_c": "0.16 J",
+  "choice_d": "0.016 J",
+  "correct_answer": "C",
+  "explanation": "U = \u00bdkx\u00b2 = 0.5 \u00d7 2.0 \u00d7 10\u2074 \u00d7 (4.0 \u00d7 10\u207b\u00b3)\u00b2 = 0.5 \u00d7 2.0 \u00d7 10\u2074 \u00d7 1.6 \u00d7 10\u207b\u2075 = 0.16 J.",
+  "wrongAnswerExplanations": {
+   "A": "Using the extension itself instead of its square leaves a quantity in newtons, not joules, and overstates the energy enormously.",
+   "B": "Omitting the factor of \u00bd in \u00bdkx\u00b2 doubles the stored energy.",
+   "D": "Squaring 4.0 \u00d7 10\u207b\u00b3 m as 1.6 \u00d7 10\u207b\u2076 m\u00b2 rather than 1.6 \u00d7 10\u207b\u2075 m\u00b2 loses a factor of ten in the exponent."
+  },
+  "variant": true
+ },
+ {
+  "id": "3e6cd515329733ba4ea774f0",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Speed after a fall",
+  "family": "Speed after a fall",
+  "difficulty": "easy",
+  "question_text": "A sealed sample canister is dropped from rest and falls 20 m to the ground. Taking g = 9.8 m/s\u00b2 and neglecting air resistance, how fast is it moving on impact?",
+  "choice_a": "39.6 m/s",
+  "choice_b": "19.8 m/s",
+  "choice_c": "14.0 m/s",
+  "choice_d": "9.9 m/s",
+  "correct_answer": "B",
+  "explanation": "From v\u00b2 = 2gh, v = \u221a(2 \u00d7 9.8 \u00d7 20) = \u221a392 = 19.8 m/s.",
+  "wrongAnswerExplanations": {
+   "A": "Doubling the final speed would require four times the drop height, since v\u00b2 rather than v is proportional to h.",
+   "C": "Dropping the factor of two from v\u00b2 = 2gh gives 14.0 m/s.",
+   "D": "9.9 m/s is the canister's average speed over the fall; the question asks for the speed at the end, which is twice the average for uniform acceleration from rest."
+  },
+  "variant": true
+ },
+ {
+  "id": "bccd0f19341846496014cb26",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Connected masses",
+  "family": "Connected masses",
+  "difficulty": "medium",
+  "question_text": "Two blocks, 3.0 kg and 5.0 kg, hang from the ends of a light cord over a frictionless pulley and are released from rest. Taking g = 9.8 m/s\u00b2, what is the magnitude of each block's acceleration?",
+  "choice_a": "2.45 m/s\u00b2",
+  "choice_b": "3.92 m/s\u00b2",
+  "choice_c": "6.53 m/s\u00b2",
+  "choice_d": "9.80 m/s\u00b2",
+  "correct_answer": "A",
+  "explanation": "For the pair, a = (m\u2082 \u2212 m\u2081)g/(m\u2082 + m\u2081) = (5.0 \u2212 3.0) \u00d7 9.8 / 8.0 = 2.45 m/s\u00b2.",
+  "wrongAnswerExplanations": {
+   "B": "Dividing the net force by the heavier block alone ignores that the cord makes the pulley accelerate both masses together.",
+   "C": "Dividing by the lighter block alone makes the same error in the other direction; the inertia being accelerated is the sum of the two.",
+   "D": "Free fall applies only if nothing opposes the motion; the lighter block's weight resists through the cord, so the acceleration is well below g."
+  },
+  "variant": true
+ },
+ {
+  "id": "64b1e792d6187cf322e8a1da",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Angle of impending slip",
+  "family": "Angle of impending slip",
+  "difficulty": "easy",
+  "question_text": "A patient rests on a table that is slowly tilted. The coefficient of static friction between patient and table surface is 0.35. At what angle from the horizontal does the patient begin to slide?",
+  "choice_a": "69.5\u00b0",
+  "choice_b": "31.5\u00b0",
+  "choice_c": "20.5\u00b0",
+  "choice_d": "19.3\u00b0",
+  "correct_answer": "D",
+  "explanation": "Slipping begins when mg sin \u03b8 = \u03bcmg cos \u03b8, so tan \u03b8 = \u03bc and \u03b8 = arctan 0.35 = 19.3\u00b0.",
+  "wrongAnswerExplanations": {
+   "A": "Setting \u03bc equal to cos \u03b8 inverts the relation, predicting that a slippery surface holds a patient to a steeper tilt than a rough one.",
+   "B": "Treating the coefficient as a fraction of a right angle has no physical basis; \u03bc is a ratio of forces, not of angles.",
+   "C": "Setting \u03bc equal to sin \u03b8 omits the cosine in the normal force; slipping begins when tan \u03b8 equals \u03bc, not when sin \u03b8 does."
+  },
+  "variant": true
+ },
+ {
+  "id": "f4b253853591cebe7556a92d",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Centre of mass of a limb",
+  "family": "Centre of mass of a limb",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Segment masses in a gait model",
+   "content": "A gait laboratory models the leg as two rigid segments and measures each segment's mass and the position of its own centre of mass along the limb. All positions are quoted as distances from the hip joint, with the limb held straight.\n\nSegment | Mass | Centre of mass from hip | \nThigh | 8.0 kg | 20 cm | \nShank and foot | 4.0 kg | 55 cm | \n\nThe knee sits 40 cm from the hip. The model treats the limb as straight and ignores any shift of soft tissue during motion."
+  },
+  "question_text": "Using the segment figures in Table 1, how far from the hip is the centre of mass of the whole leg?",
+  "choice_a": "43.3 cm",
+  "choice_b": "37.5 cm",
+  "choice_c": "31.7 cm",
+  "choice_d": "18.3 cm",
+  "correct_answer": "C",
+  "explanation": "x\u0304 = \u03a3m\u1d62x\u1d62 / \u03a3m\u1d62 = (8.0 \u00d7 20 + 4.0 \u00d7 55) / 12.0 = 380/12.0 = 31.7 cm from the hip.",
+  "wrongAnswerExplanations": {
+   "A": "Pairing each position with the other segment's mass puts the combined centre further from the hip than the thigh's dominance allows.",
+   "B": "An unweighted midpoint ignores that the thigh is twice the mass of the shank and so pulls the combined centre toward the hip.",
+   "D": "18.3 cm follows from measuring the shank's centre as 15 cm beyond the knee; the table quotes every position from the hip, and the two must not be mixed."
+  },
+  "variant": true
+ },
+ {
+  "id": "1f6570aa84a03ac8dde3c47b",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Angular momentum conservation",
+  "family": "Angular momentum conservation",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A rotating stool",
+   "content": "A demonstration seats a volunteer on a stool that turns on a low-friction bearing. The volunteer holds a dumbbell in each hand and is set spinning at 1.5 rad/s with arms outstretched, then pulls the weights toward the chest. An optical encoder on the stool shaft records the rotation rate throughout. The combined moment of inertia of volunteer, weights and stool falls from 4.0 kg\u00b7m\u00b2 with arms out to 1.6 kg\u00b7m\u00b2 with arms in. No external torque is applied during the change."
+  },
+  "question_text": "What angular speed does the stool reach once the subject has pulled the weights in?",
+  "choice_a": "6.00 rad/s",
+  "choice_b": "3.75 rad/s",
+  "choice_c": "2.37 rad/s",
+  "choice_d": "0.60 rad/s",
+  "correct_answer": "B",
+  "explanation": "With no external torque, I\u03c9 is constant: \u03c9\u2082 = I\u2081\u03c9\u2081/I\u2082 = 4.0 \u00d7 1.5 / 1.6 = 3.75 rad/s.",
+  "wrongAnswerExplanations": {
+   "A": "Multiplying by the initial moment of inertia without dividing by the final one leaves the result with the wrong dimensions and too large.",
+   "C": "Holding rotational kinetic energy constant instead of angular momentum underestimates the speed-up; the subject's arms do work, so kinetic energy is not conserved here.",
+   "D": "Inverting the ratio of moments of inertia makes the subject slow down on pulling in, the opposite of what conservation of angular momentum requires."
+  },
+  "variant": true
+ },
+ {
+  "id": "00c05964c345f969f69fff17",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Power and efficiency",
+  "family": "Power and efficiency",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Cycling against resistance",
+   "content": "A sports clinic runs riders on a cycle ergometer fitted with a calibrated brake. The brake applies a known resisting force at the rim while the rim speed is held fixed, and expired gas analysis gives each rider's rate of energy use. For the trial of interest the brake holds 25 N at a rim speed of 8.0 m/s. From earlier calibration work the clinic treats the rider's gross mechanical efficiency as 22% at this workload. Drivetrain losses are folded into that figure."
+  },
+  "question_text": "On the ergometer settings in the trial, what metabolic power must the rider supply?",
+  "choice_a": "44 W",
+  "choice_b": "200 W",
+  "choice_c": "909 W",
+  "choice_d": "9091 W",
+  "correct_answer": "C",
+  "explanation": "Mechanical power is Fv = 25 \u00d7 8.0 = 200 W, and dividing by the efficiency gives 200/0.22 = 909 W of metabolic power.",
+  "wrongAnswerExplanations": {
+   "A": "Multiplying by the efficiency rather than dividing by it gives less metabolic power than mechanical power, which no engine can manage.",
+   "B": "200 W is the mechanical power delivered to the pedals; the metabolic cost is larger because most of the fuel energy becomes heat.",
+   "D": "Reading 22% as 0.022 rather than 0.22 inflates the metabolic power tenfold."
+  },
+  "variant": true
+ },
+ {
+  "id": "c23223c65e77d28395ef296d",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Simple harmonic motion",
+  "family": "Simple harmonic motion",
+  "difficulty": "medium",
+  "question_text": "A 0.50 kg mass hangs from a spring of stiffness 200 N/m and oscillates vertically with small amplitude. What is the period of the oscillation?",
+  "choice_a": "3.142 s",
+  "choice_b": "0.314 s",
+  "choice_c": "0.157 s",
+  "choice_d": "0.050 s",
+  "correct_answer": "B",
+  "explanation": "T = 2\u03c0\u221a(m/k) = 2\u03c0 \u00d7 \u221a(0.50/200) = 2\u03c0 \u00d7 0.050 = 0.314 s.",
+  "wrongAnswerExplanations": {
+   "A": "Writing 0.50/200 as 0.25 instead of 2.5 \u00d7 10\u207b\u00b3 is a hundredfold slip inside the square root.",
+   "C": "Using \u03c0 instead of 2\u03c0 halves the period; a full cycle spans 2\u03c0 radians of phase.",
+   "D": "Leaving out the factor of 2\u03c0 reports only \u221a(m/k), which is the reciprocal of the angular frequency, not the period."
+  },
+  "variant": true
+ },
+ {
+  "id": "b62fa5e065295825f119edbc",
+  "section": "chem-phys",
+  "unit": "Mechanics",
+  "topic": "Tension in two supporting cords",
+  "family": "Tension in two supporting cords",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A limb traction rig",
+   "content": "A rehabilitation workshop builds a frame that suspends an injured limb in a fabric sling. Two cords run from an overhead bar down to the sling, symmetrically placed so that each makes the same angle with the horizontal, and the workshop varies that angle between rigs. The sling and limb together weigh in at 12 kg and hang motionless once the cords are set. Cords and sling are treated as massless, and the frame is rigid. Engineers log cord tension with an in-line gauge on one side."
+  },
+  "question_text": "In the rig described, the two cords are each set at 30\u00b0 above the horizontal. What tension does each carry?",
+  "choice_a": "58.8 N",
+  "choice_b": "67.9 N",
+  "choice_c": "117.6 N",
+  "choice_d": "235.2 N",
+  "correct_answer": "C",
+  "explanation": "The two vertical components carry the weight: 2T sin 30\u00b0 = mg, so T = 12 \u00d7 9.8 / (2 \u00d7 0.500) = 117.6 N.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing the weight between two cords is correct, but each cord also runs at an angle, so only its vertical component bears the load.",
+   "B": "Resolving with cos 30\u00b0 uses the horizontal component; the two horizontal components cancel each other and carry none of the weight.",
+   "D": "Omitting the factor of two assigns the whole vertical load to a single cord when two share it."
+  },
+  "variant": true
+ },
+ {
+  "id": "d9c2cd5f7983269206031642",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Hydraulic multiplication",
+  "family": "Hydraulic multiplication",
+  "difficulty": "easy",
+  "question_text": "A hydraulic jack has an input piston 2.0 cm across and an output piston 10.0 cm across, connected by an incompressible fluid. A force of 150 N is applied to the input piston. What force does the output piston deliver?",
+  "choice_a": "93,750 N",
+  "choice_b": "3,750 N",
+  "choice_c": "750 N",
+  "choice_d": "30 N",
+  "correct_answer": "B",
+  "explanation": "Pascal's principle makes the pressure equal at both pistons, so F\u2082 = F\u2081(A\u2082/A\u2081) = F\u2081(d\u2082/d\u2081)\u00b2 = 150 \u00d7 25 = 3,750 N.",
+  "wrongAnswerExplanations": {
+   "A": "Squaring the area ratio a second time applies the fourth power of the diameter ratio, which belongs to viscous flow, not to pressure transmission.",
+   "C": "Scaling by the ratio of diameters rather than of areas leaves out one of the two factors of five.",
+   "D": "Dividing by the ratio rather than multiplying by it would make a jack that reduced the applied force, which is the opposite of its purpose."
+  },
+  "variant": true
+ },
+ {
+  "id": "6cb661ec172b42bcf4a7e6a3",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Continuity into a capillary bed",
+  "family": "Continuity into a capillary bed",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Speed through the capillary bed",
+   "content": "A physiology text builds a lumped model of the circulation in which the whole capillary bed is treated as one vessel of very large cross-section. The aorta is taken as a single tube of radius 1.0 cm carrying blood at a mean 40 cm/s, and the capillaries are taken to present 2,500 cm\u00b2 of total cross-sectional area measured perpendicular to flow. The model treats blood as incompressible and assumes that all of the flow leaving the aorta passes through the capillary bed, with none short-circuited through arteriovenous connections."
+  },
+  "question_text": "Using the figures in the model, what is the mean blood speed in the capillary bed?",
+  "choice_a": "0.013 cm/s",
+  "choice_b": "0.016 cm/s",
+  "choice_c": "0.050 cm/s",
+  "choice_d": "0.101 cm/s",
+  "correct_answer": "C",
+  "explanation": "Volume flow is conserved: A\u2081v\u2081 = A\u2082v\u2082. The aorta's area is \u03c0 \u00d7 1.0\u00b2 = 3.14 cm\u00b2, so the flow is 3.14 \u00d7 40 = 126 cm\u00b3/s, and dividing by 2,500 cm\u00b2 gives 0.050 cm/s.",
+  "wrongAnswerExplanations": {
+   "A": "Taking the stated 1.0 cm as a diameter halves the radius and so quarters the aortic area.",
+   "B": "Using 1.0 cm\u00b2 for the aorta's cross-section confuses the radius with the area; the area is \u03c0r\u00b2.",
+   "D": "2\u03c0r is the circumference of the aorta, not its cross-sectional area."
+  },
+  "variant": true
+ },
+ {
+  "id": "e4702a14426d3c0e22356cf9",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Efflux from a tank",
+  "family": "Efflux from a tank",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Draining a vented tank",
+   "content": "A teaching rig holds water in a wide cylindrical tank vented to the atmosphere at the top, with a small circular hole drilled in the side wall and plugged until the run begins. The hole is small enough that the free surface falls only slowly while the jet is timed, so the surface may be treated as stationary. For the run of interest the hole sits 1.8 m below the free surface, and the jet is photographed against a grid to recover its initial speed. Viscous losses through the thin wall are neglected."
+  },
+  "question_text": "In the tank described, what speed does the water reach as it leaves the hole 1.8 m below the free surface?",
+  "choice_a": "35.28 m/s",
+  "choice_b": "5.94 m/s",
+  "choice_c": "4.20 m/s",
+  "choice_d": "2.97 m/s",
+  "correct_answer": "B",
+  "explanation": "Torricelli's result follows from Bernoulli's equation between the free surface and the hole: v = \u221a(2gh) = \u221a(2 \u00d7 9.8 \u00d7 1.8) = \u221a35.3 = 5.94 m/s.",
+  "wrongAnswerExplanations": {
+   "A": "Leaving the square root off entirely gives 35.3, a quantity with the units of a squared speed.",
+   "C": "Dropping the factor of two inside the root gives 4.20 m/s; the energy released per unit mass is gh while the kinetic term is v\u00b2/2.",
+   "D": "Halving the result confuses the speed at the hole with a mean speed over the emptying of the tank."
+  },
+  "variant": true
+ },
+ {
+  "id": "741b48aa01ed398a4e11fcc1",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Capillary rise",
+  "family": "Capillary rise",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Water in four glass capillaries",
+   "content": "A laboratory stands four clean glass capillaries of different bore upright in a dish of distilled water and measures the height of the meniscus above the free surface in the dish with a travelling microscope.\n\nTube | Internal radius | \n1 | 0.10 mm | \n2 | 0.20 mm | \n3 | 0.50 mm | \n4 | 1.00 mm | \n\nThe water has a surface tension of 0.073 N/m and a density of 1,000 kg/m\u00b3 at the temperature of the run, and g is taken as 9.8 m/s\u00b2. The glass is cleaned in chromic acid so that the water wets it completely, which the laboratory treats as a contact angle of zero."
+  },
+  "question_text": "In the apparatus described, how far does the water rise in the tube of 0.20 mm radius?",
+  "choice_a": "0.74 cm",
+  "choice_b": "3.72 cm",
+  "choice_c": "7.45 cm",
+  "choice_d": "14.90 cm",
+  "correct_answer": "C",
+  "explanation": "For complete wetting, h = 2\u03b3/(\u03c1gr) = 2 \u00d7 0.073 / (1,000 \u00d7 9.8 \u00d7 2.0 \u00d7 10\u207b\u2074) = 0.146/1.96 = 0.0745 m, or 7.45 cm.",
+  "wrongAnswerExplanations": {
+   "A": "Reading 0.20 mm as 2.0 \u00d7 10\u207b\u00b3 m rather than 2.0 \u00d7 10\u207b\u2074 m loses a factor of ten in the radius and so in the rise.",
+   "B": "Omitting the factor of two halves the rise; that factor comes from the ratio of the wetted circumference to the cross-sectional area.",
+   "D": "Treating the stated 0.20 mm as a diameter halves the radius and so doubles the predicted rise."
+  },
+  "variant": true
+ },
+ {
+  "id": "b29bdf64565b3fa32322b4e3",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Reynolds number",
+  "family": "Reynolds number",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A flow loop for a vessel model",
+   "content": "A bioengineering group circulates a blood analogue through a straight rigid tube to test whether flow in a vessel of this calibre remains laminar.\n\nQuantity | Value | \nfluid density | 1,060 kg/m\u00b3 | \nfluid viscosity | 3.5 \u00d7 10\u207b\u00b3 Pa\u00b7s | \ntube diameter | 0.025 m | \nmean flow speed | 0.30 m/s | \n\nThe analogue is matched to whole blood for density and for viscosity at high shear. The group takes the tube as long enough for the velocity profile to be fully developed, and notes that transition to turbulence in a smooth tube is usually placed near a Reynolds number of 2,000."
+  },
+  "question_text": "From the figures in Table 1, what Reynolds number does flow in the model vessel have?",
+  "choice_a": "227,142.9",
+  "choice_b": "2,271.4",
+  "choice_c": "1,135.7",
+  "choice_d": "2.3",
+  "correct_answer": "B",
+  "explanation": "Re = \u03c1vD/\u03b7 = 1,060 \u00d7 0.30 \u00d7 0.025 / 3.5 \u00d7 10\u207b\u00b3 = 7.95/0.0035 = 2,271, which sits in the transitional range where laminar flow is beginning to break down.",
+  "wrongAnswerExplanations": {
+   "A": "Leaving the diameter in centimetres rather than metres multiplies the result a hundredfold.",
+   "C": "Using the radius where the Reynolds number calls for the diameter halves the result.",
+   "D": "Taking the viscosity as 3.5 Pa\u00b7s rather than 3.5 \u00d7 10\u207b\u00b3 Pa\u00b7s makes the flow look a thousand times more viscous than blood."
+  },
+  "variant": true
+ },
+ {
+  "id": "5d20d5d4c9681ad4e113b114",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Fundamental frequency of a string",
+  "family": "Fundamental frequency of a string",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A sonometer run",
+   "content": "A sonometer stretches a uniform wire between two fixed bridges 0.50 m apart, with the tension set by hanging calibrated weights over a pulley. The wire has a linear density of 1.5 \u00d7 10\u207b\u00b3 kg/m, found by weighing a two-metre length. A loudspeaker driven from a signal generator excites the wire, and the lowest frequency at which a single stationary loop appears between the bridges is recorded. The run of interest is at 60 N of tension, and the bridges are treated as perfect nodes."
+  },
+  "question_text": "For the wire in the apparatus, what is the fundamental frequency when it is held at 60 N of tension?",
+  "choice_a": "6.3 Hz",
+  "choice_b": "100.0 Hz",
+  "choice_c": "200.0 Hz",
+  "choice_d": "400.0 Hz",
+  "correct_answer": "C",
+  "explanation": "The wave speed is \u221a(T/\u03bc) = \u221a(60 / 1.5 \u00d7 10\u207b\u00b3) = 200 m/s. With \u03bb = 2L in the fundamental, f = v/2L = 200/1.00 = 200 Hz.",
+  "wrongAnswerExplanations": {
+   "A": "Taking the linear density as 1.5 kg/m rather than 1.5 \u00d7 10\u207b\u00b3 kg/m cuts the wave speed by a factor of about thirty.",
+   "B": "Dividing by four times the length applies the formula for a pipe closed at one end; a wire fixed at both ends fits half a wavelength in its fundamental.",
+   "D": "Dividing by the length alone fits a whole wavelength between the fixed ends, but the fundamental fits only half of one."
+  },
+  "variant": true
+ },
+ {
+  "id": "7027da2acfe47a94278147c0",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Beat frequency",
+  "family": "Beat frequency",
+  "difficulty": "easy",
+  "question_text": "Two tuning forks, one at 440 Hz and one at 436 Hz, are struck together. What beat frequency does a listener hear?",
+  "choice_a": "2 Hz",
+  "choice_b": "4 Hz",
+  "choice_c": "8 Hz",
+  "choice_d": "876 Hz",
+  "correct_answer": "B",
+  "explanation": "Beats occur at the difference of the two frequencies: 440 \u2212 436 = 4 Hz, so the loudness rises and falls four times a second.",
+  "wrongAnswerExplanations": {
+   "A": "Halving the difference would suit the mean of the two frequencies, not the rate at which their sum swells and fades.",
+   "C": "Doubling the difference counts each cycle of loudness twice; the beat rate is the difference itself.",
+   "D": "Adding the two frequencies gives a figure near the carrier tone the listener hears, not the slow throb superimposed on it."
+  },
+  "variant": true
+ },
+ {
+  "id": "f8418cedb66ba02cf08dc63c",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Image from a converging lens",
+  "family": "Image from a converging lens",
+  "difficulty": "medium",
+  "passage": {
+   "title": "An optical bench",
+   "content": "An optical bench carries an illuminated arrow as the object, a mounted thin lens, and a ground-glass screen that slides on the same rail, with positions read from a millimetre scale along the rail. The lens is marked as 20 cm in focal length, and the arrow is set 30 cm from it. The screen is moved until the image of the arrow is sharpest, and both its position and its orientation are recorded. Distances are measured from the centre of the lens, which is thin enough for the usual approximation to hold."
+  },
+  "question_text": "In the bench setup described, where along the rail does the sharp image of the arrow appear?",
+  "choice_a": "+60 cm",
+  "choice_b": "+12 cm",
+  "choice_c": "+10 cm",
+  "choice_d": "\u221260 cm",
+  "correct_answer": "A",
+  "explanation": "The thin-lens equation gives 1/v = 1/f \u2212 1/u = 1/20 \u2212 1/30 = 1/60, so v = +60 cm: a real, inverted image 60 cm beyond the lens.",
+  "wrongAnswerExplanations": {
+   "B": "Adding the reciprocals instead of subtracting puts the image inside the focal length, where a real image cannot form.",
+   "C": "Subtracting the focal length from the object distance is not the thin-lens relation, which adds reciprocals rather than distances.",
+   "D": "A negative image distance would place the image on the same side as the object, which a converging lens does only for an object inside its focal length."
+  },
+  "variant": true
+ },
+ {
+  "id": "dcef4a0d717b7cbe416d54b6",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Image in a concave mirror",
+  "family": "Image in a concave mirror",
+  "difficulty": "medium",
+  "question_text": "An object is placed 10 cm in front of a concave mirror whose radius of curvature is 40 cm. Where is the image formed?",
+  "choice_a": "+20.0 cm",
+  "choice_b": "+6.7 cm",
+  "choice_c": "\u221220.0 cm",
+  "choice_d": "\u221240.0 cm",
+  "correct_answer": "C",
+  "explanation": "The focal length is R/2 = 20 cm, so 1/v = 1/20 \u2212 1/10 = \u22121/20 and v = \u221220 cm. The negative sign marks a virtual, upright, magnified image behind the mirror.",
+  "wrongAnswerExplanations": {
+   "A": "A positive image distance would make the image real and in front of the mirror, but an object inside the focal length gives a virtual image behind it.",
+   "B": "Adding the reciprocals rather than subtracting gives a real image 6.7 cm away, which the geometry does not allow for an object this close.",
+   "D": "Using the 40 cm radius of curvature as the focal length is the error; a mirror's focal length is half its radius."
+  },
+  "variant": true
+ },
+ {
+  "id": "a413419cf7deb045cc82caac",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Refraction at a boundary",
+  "family": "Refraction at a boundary",
+  "difficulty": "medium",
+  "question_text": "A ray inside water of refractive index 1.33 meets the flat water-air surface at 30\u00b0 to the normal. At what angle to the normal does the refracted ray leave into the air?",
+  "choice_a": "22.1\u00b0",
+  "choice_b": "30.0\u00b0",
+  "choice_c": "39.9\u00b0",
+  "choice_d": "41.7\u00b0",
+  "correct_answer": "D",
+  "explanation": "Snell's law gives 1.33 sin 30\u00b0 = 1.00 sin \u03b8\u2082, so sin \u03b8\u2082 = 0.665 and \u03b8\u2082 = 41.7\u00b0, further from the normal than the incident ray.",
+  "wrongAnswerExplanations": {
+   "A": "Inverting the ratio bends the ray toward the normal; light leaving a dense medium for a rarer one bends away from it.",
+   "B": "An unchanged angle would require the two media to have the same refractive index, which is not the case here.",
+   "C": "Multiplying the angle itself by the refractive index is not Snell's law, which relates the sines of the angles rather than the angles."
+  },
+  "variant": true
+ },
+ {
+  "id": "1aba9ddad354a81d85c1ada7",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Wavelength in a dense medium",
+  "family": "Wavelength in a dense medium",
+  "difficulty": "medium",
+  "question_text": "Light of wavelength 589 nm in air passes into glass of refractive index 1.52. What is its wavelength inside the glass?",
+  "choice_a": "255 nm",
+  "choice_b": "388 nm",
+  "choice_c": "589 nm",
+  "choice_d": "895 nm",
+  "correct_answer": "B",
+  "explanation": "The frequency is unchanged while the speed falls to c/n, so the wavelength falls in the same proportion: 589/1.52 = 388 nm.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing by the refractive index twice applies the correction to the frequency as well, but the frequency is what stays fixed across the boundary.",
+   "C": "The wavelength does change on entering the glass; it is the frequency that is unchanged, because the oscillation is driven across the boundary at the same rate.",
+   "D": "Multiplying by the refractive index lengthens the wave in the denser medium, where in fact the light slows and the wave shortens."
+  },
+  "variant": true
+ },
+ {
+  "id": "d0789d1973fb1d3a34b1892e",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Double-slit fringe spacing",
+  "family": "Double-slit fringe spacing",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two slits and a screen",
+   "content": "A laboratory illuminates a pair of narrow parallel slits with an expanded laser beam and photographs the pattern on a screen placed well beyond them, measuring fringe positions from the photograph against a scale in the same plane.\n\nQuantity | Value | \nwavelength | 600 nm | \nslit separation | 0.25 mm | \nslit-to-screen distance | 2.0 m | \n\nThe slits are narrow enough that the single-slit envelope is broad, so a dozen fringes of similar brightness are visible either side of the centre. The screen distance is far larger than the slit separation, so the small-angle form of the fringe condition applies."
+  },
+  "question_text": "From the geometry in the experiment, how far apart are adjacent bright fringes on the screen?",
+  "choice_a": "0.48 mm",
+  "choice_b": "2.40 mm",
+  "choice_c": "4.80 mm",
+  "choice_d": "9.60 mm",
+  "correct_answer": "C",
+  "explanation": "Adjacent maxima are separated by \u0394y = \u03bbL/d = 600 \u00d7 10\u207b\u2079 \u00d7 2.0 / 2.5 \u00d7 10\u207b\u2074 = 4.8 \u00d7 10\u207b\u00b3 m, or 4.8 mm.",
+  "wrongAnswerExplanations": {
+   "A": "Reading the slit separation as 2.5 mm rather than 0.25 mm shrinks the fringe spacing tenfold.",
+   "B": "Halving the spacing gives the distance from a bright fringe to the next dark one, not to the next bright one.",
+   "D": "Doubling the spacing counts two fringe intervals; adjacent maxima are one interval apart."
+  },
+  "variant": true
+ },
+ {
+  "id": "a52bb02aefa0b32ac00094a6",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Inverse square law",
+  "family": "Inverse square law",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Mapping a small loudspeaker",
+   "content": "A group checks whether a small loudspeaker behaves as a point source by walking a calibrated sound level meter away from it along a line in an anechoic room, so that reflected sound does not reach the meter. The loudspeaker is driven with steady broadband noise at a fixed amplifier setting throughout, and the meter reads 800 \u00b5W/m\u00b2 at 2.0 m from the cone. The group treats the loudspeaker as radiating equally in all directions, which it notes is a fair approximation only at wavelengths much larger than the cone."
+  },
+  "question_text": "Using the reading reported in the study, what intensity would the meter record at 6.0 m from the source?",
+  "choice_a": "22.2 \u00b5W/m\u00b2",
+  "choice_b": "88.9 \u00b5W/m\u00b2",
+  "choice_c": "266.7 \u00b5W/m\u00b2",
+  "choice_d": "7,200.0 \u00b5W/m\u00b2",
+  "correct_answer": "B",
+  "explanation": "For a point source radiating freely, intensity falls as 1/r\u00b2: I\u2082 = I\u2081(r\u2081/r\u2082)\u00b2 = 800 \u00d7 (2.0/6.0)\u00b2 = 800/9 = 88.9 \u00b5W/m\u00b2.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing by the square of the new distance alone, rather than by the square of the ratio of distances, ignores where the first reading was taken.",
+   "C": "Dividing by the ratio of distances rather than its square is an inverse-first-power law, which suits a line source, not a point source.",
+   "D": "Inverting the ratio makes the intensity grow with distance, which no spreading wave does."
+  },
+  "variant": true
+ },
+ {
+  "id": "d15fdeea3fb23ac01ad24c0c",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Floating fraction",
+  "family": "Floating fraction",
+  "difficulty": "medium",
+  "question_text": "A uniform block of density 0.72 g/cm\u00b3 floats at rest in fresh water of density 1.00 g/cm\u00b3. What percentage of the block's volume stands above the waterline?",
+  "choice_a": "28%",
+  "choice_b": "36%",
+  "choice_c": "72%",
+  "choice_d": "139%",
+  "correct_answer": "A",
+  "explanation": "Floating requires the displaced water to weigh as much as the block, so the submerged fraction equals the density ratio, 0.72. That leaves 1 \u2212 0.72 = 0.28, or 28%, above the surface.",
+  "wrongAnswerExplanations": {
+   "B": "Halving the density ratio has no basis; the submerged fraction equals the ratio itself, and the exposed fraction is what is left of the whole.",
+   "C": "72% is the fraction below the waterline, which is what the density ratio gives directly.",
+   "D": "Inverting the ratio gives a figure above 100%, which cannot be a fraction of the block's volume."
+  },
+  "variant": true
+ },
+ {
+  "id": "70b5fce0ffcc8f482c7225af",
+  "section": "chem-phys",
+  "unit": "Fluids, Waves & Optics",
+  "topic": "Assumptions behind Bernoulli's equation",
+  "family": "Assumptions behind Bernoulli's equation",
+  "difficulty": "easy",
+  "question_text": "Bernoulli's equation as it is usually written assumes which of the following?  I. The flow is steady.  II. Viscosity is negligible.  III. The density of the fluid is constant.",
+  "choice_a": "I only",
+  "choice_b": "I and II only",
+  "choice_c": "I and III only",
+  "choice_d": "I, II and III",
+  "correct_answer": "D",
+  "explanation": "The usual form holds along a streamline in steady, incompressible, inviscid flow. Each assumption matters in practice: a real vessel is viscous, which is why pressure falls along a uniform tube where Bernoulli's equation alone would predict no change.",
+  "wrongAnswerExplanations": {
+   "A": "Steady flow is required, but so are the other two; the derivation follows a streamline in a fluid of fixed density with no viscous losses.",
+   "B": "Steady and inviscid flow are both needed, and so is constant density, which is what lets the pressure and kinetic terms be written per unit volume.",
+   "C": "Constant density is needed, but so is negligible viscosity; a viscous fluid dissipates energy along the streamline and the sum of the three terms falls."
+  },
+  "variant": true
+ },
+ {
+  "id": "c5649439f882fecd9d98d362",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Coulomb's law",
+  "family": "Coulomb's law",
+  "difficulty": "easy",
+  "question_text": "A charge of +2.0 \u00b5C and a charge of \u22123.0 \u00b5C are held 5.0 cm apart in air. Taking k as 8.99 \u00d7 10\u2079 N m\u00b2 C\u207b\u00b2, what is the magnitude of the force between them?",
+  "choice_a": "0.00216 N",
+  "choice_b": "1.08 N",
+  "choice_c": "21.6 N",
+  "choice_d": "43.2 N",
+  "correct_answer": "C",
+  "explanation": "F = kq\u2081q\u2082/r\u00b2 = 8.99 \u00d7 10\u2079 \u00d7 2.0 \u00d7 10\u207b\u2076 \u00d7 3.0 \u00d7 10\u207b\u2076 / (0.050)\u00b2 = 0.0539/0.0025 = 21.6 N, attractive because the charges are opposite.",
+  "wrongAnswerExplanations": {
+   "A": "Leaving the separation in centimetres rather than metres shrinks the force by a factor of ten thousand.",
+   "B": "Dividing by the separation rather than its square turns an inverse-square law into an inverse-first-power one.",
+   "D": "Doubling counts the interaction once for each charge; the two charges share one interaction, felt as equal and opposite forces."
+  },
+  "variant": true
+ },
+ {
+  "id": "186eadd8e267da5cfd1d5870",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Field of a point charge",
+  "family": "Field of a point charge",
+  "difficulty": "easy",
+  "question_text": "What is the magnitude of the electric field 2.0 cm from an isolated point charge of +4.0 nC? (k = 8.99 \u00d7 10\u2079 N m\u00b2 C\u207b\u00b2)",
+  "choice_a": "359,600.00 V/m",
+  "choice_b": "89,900.00 V/m",
+  "choice_c": "1,798.00 V/m",
+  "choice_d": "8.99 V/m",
+  "correct_answer": "B",
+  "explanation": "E = kq/r\u00b2 = 8.99 \u00d7 10\u2079 \u00d7 4.0 \u00d7 10\u207b\u2079 / (0.020)\u00b2 = 35.96/4.0 \u00d7 10\u207b\u2074 = 8.99 \u00d7 10\u2074 V/m.",
+  "wrongAnswerExplanations": {
+   "A": "Halving the distance to 1.0 cm quadruples the field; the question places the point at 2.0 cm.",
+   "C": "Dividing by the distance rather than its square gives a quantity in volts, not volts per metre.",
+   "D": "Leaving the distance in centimetres rather than metres reduces the field ten thousand fold."
+  },
+  "variant": true
+ },
+ {
+  "id": "f7b7d308f4e4f0f8fd5c5648",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Work on a charge",
+  "family": "Work on a charge",
+  "difficulty": "easy",
+  "question_text": "An electron is accelerated from rest through a potential difference of 150 V. How much work is done on it? (the elementary charge is 1.602 \u00d7 10\u207b\u00b9\u2079 C)",
+  "choice_a": "2.40 \u00d7 10\u207b\u00b2\u2070 J",
+  "choice_b": "1.60 \u00d7 10\u207b\u00b9\u2079 J",
+  "choice_c": "2.40 \u00d7 10\u207b\u00b9\u2077 J",
+  "choice_d": "2.40 \u00d7 10\u207b\u00b9\u2074 J",
+  "correct_answer": "C",
+  "explanation": "The work is qV = 1.602 \u00d7 10\u207b\u00b9\u2079 \u00d7 150 = 2.40 \u00d7 10\u207b\u00b9\u2077 J, which is the same thing as 150 electronvolts.",
+  "wrongAnswerExplanations": {
+   "A": "A thousandfold slip in the charge, using 1.602 \u00d7 10\u207b\u00b2\u00b2 C, carries straight through to the work.",
+   "B": "1.6 \u00d7 10\u207b\u00b9\u2079 J is the work done by a one-volt accelerating potential; the question specifies 150 V.",
+   "D": "Reading 150 V as 150 kV inflates the work a thousandfold."
+  },
+  "variant": true
+ },
+ {
+  "id": "a39a0d224fe9fd7ff4d60c8c",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Resistance of a wire",
+  "family": "Resistance of a wire",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Four wires on a reel rack",
+   "content": "A workshop keeps reels of bare wire and records the figures needed to work out the resistance of any length cut from them.\n\nWire | Material | Resistivity | Diameter | \nA | copper | 1.68 \u00d7 10\u207b\u2078 \u03a9\u00b7m | 1.0 mm | \nB | aluminium | 2.65 \u00d7 10\u207b\u2078 \u03a9\u00b7m | 1.0 mm | \nC | copper | 1.68 \u00d7 10\u207b\u2078 \u03a9\u00b7m | 2.0 mm | \nD | nichrome | 1.10 \u00d7 10\u207b\u2076 \u03a9\u00b7m | 1.0 mm | \n\nAll figures are quoted at 20 \u00b0C, and the workshop notes that resistivity rises with temperature for the metals and barely changes for nichrome, which is why nichrome is used for heating elements."
+  },
+  "question_text": "Using the figures in Table 1, what is the resistance of a 20 m length of Wire A?",
+  "choice_a": "42.8 \u03a9",
+  "choice_b": "0.428 \u03a9",
+  "choice_c": "0.107 \u03a9",
+  "choice_d": "0.0428 \u03a9",
+  "correct_answer": "B",
+  "explanation": "The cross-section is \u03c0r\u00b2 = \u03c0 \u00d7 (0.50 \u00d7 10\u207b\u00b3)\u00b2 = 7.85 \u00d7 10\u207b\u2077 m\u00b2, so R = \u03c1L/A = 1.68 \u00d7 10\u207b\u2078 \u00d7 20 / 7.85 \u00d7 10\u207b\u2077 = 0.428 \u03a9.",
+  "wrongAnswerExplanations": {
+   "A": "Taking the radius as 0.050 mm is a tenfold slip in the conversion, and the area depends on its square.",
+   "C": "Using the 1.0 mm diameter as the radius quadruples the cross-sectional area and so quarters the resistance.",
+   "D": "Taking the resistivity as 1.68 \u00d7 10\u207b\u2079 \u03a9\u00b7m rather than 1.68 \u00d7 10\u207b\u2078 \u03a9\u00b7m divides the answer by ten."
+  },
+  "variant": true
+ },
+ {
+  "id": "e956833188952628a6a3b38c",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Power in a resistor",
+  "family": "Power in a resistor",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Testing a heating element",
+   "content": "A workshop tests resistive heating elements by connecting each across a bench supply and measuring the temperature rise of a fixed mass of oil stirred around it. The supply is held at a steady 12 V, checked against a digital meter at the element's own terminals so that lead resistance does not enter, and each element's resistance is measured cold with a four-terminal ohmmeter before the run. The element of interest measures 48 \u03a9. Its resistance changes little over the modest temperature range of the test, so the workshop treats it as constant."
+  },
+  "question_text": "At the setting described, what power does the 48 \u03a9 element dissipate?",
+  "choice_a": "6,912.00 W",
+  "choice_b": "144.00 W",
+  "choice_c": "3.00 W",
+  "choice_d": "0.25 W",
+  "correct_answer": "C",
+  "explanation": "At fixed voltage, P = V\u00b2/R = 144/48 = 3.00 W. The same figure follows from VI with I = V/R = 0.25 A.",
+  "wrongAnswerExplanations": {
+   "A": "Multiplying V\u00b2 by the resistance instead of dividing makes a larger resistor dissipate more at fixed voltage, which is the wrong way round.",
+   "B": "V\u00b2 alone is not a power; the expression V\u00b2/R requires the division by resistance to carry the right dimensions.",
+   "D": "0.25 is the current in amperes; multiplying it by the 12 V supply is the step that turns it into a power."
+  },
+  "variant": true
+ },
+ {
+  "id": "5796c3422421bdcd310a170f",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "A mixed resistor network",
+  "family": "A mixed resistor network",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A three-resistor network",
+   "content": "A laboratory exercise has students build a small network on a breadboard and compare a measured resistance with a calculated one. A 6.0 \u03a9 resistor runs from the positive supply terminal to a junction. From that junction, a 12 \u03a9 resistor and a 4.0 \u03a9 resistor each run separately to the negative terminal, so the current arriving at the junction divides between them. All three resistors are 1% metal film parts, the connecting leads have negligible resistance, and the measurement is made with a four-terminal ohmmeter across the supply terminals."
+  },
+  "question_text": "In the network described, what is the equivalent resistance between the supply terminals?",
+  "choice_a": "2.0 \u03a9",
+  "choice_b": "9.0 \u03a9",
+  "choice_c": "14.0 \u03a9",
+  "choice_d": "22.0 \u03a9",
+  "correct_answer": "B",
+  "explanation": "The parallel pair combines to 1/(1/12 + 1/4) = 3.0 \u03a9, which is less than either arm, and that sits in series with the 6.0 \u03a9 resistor: 6.0 + 3.0 = 9.0 \u03a9.",
+  "wrongAnswerExplanations": {
+   "A": "Treating all three as parallel ignores that the 6.0 \u03a9 resistor carries the whole current and so adds in series.",
+   "C": "Averaging the parallel pair is not how parallel resistors combine; the combination is always smaller than the smaller of the two.",
+   "D": "Adding all three in series ignores the branch point at which the current divides between the 12 \u03a9 and 4.0 \u03a9 arms."
+  },
+  "variant": true
+ },
+ {
+  "id": "8038dd0fdc1579cdaea2d4c3",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Capacitors in series",
+  "family": "Capacitors in series",
+  "difficulty": "medium",
+  "question_text": "A 6.0 \u00b5F capacitor and a 3.0 \u00b5F capacitor are connected in series. What is the capacitance of the combination?",
+  "choice_a": "2.0 \u00b5F",
+  "choice_b": "4.5 \u00b5F",
+  "choice_c": "9.0 \u00b5F",
+  "choice_d": "18.0 \u00b5F",
+  "correct_answer": "A",
+  "explanation": "In series the reciprocals add: 1/C = 1/6.0 + 1/3.0 = 1/2.0, so C = 2.0 \u00b5F, smaller than either capacitor because the same charge now sits across a larger total gap.",
+  "wrongAnswerExplanations": {
+   "B": "Averaging the two values is not how either series or parallel capacitors combine.",
+   "C": "Adding the capacitances is the rule for capacitors in parallel; in series the reciprocals add instead.",
+   "D": "Multiplying the two values has no basis and gives a combination larger than either capacitor, which series connection never does."
+  },
+  "variant": true
+ },
+ {
+  "id": "c048537af44b2a2ab19fb3b1",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "A parallel-plate capacitor",
+  "family": "A parallel-plate capacitor",
+  "difficulty": "hard",
+  "question_text": "Two parallel plates each present 20 cm\u00b2 of area and are separated by 0.10 mm of vacuum. Taking \u03b5\u2080 as 8.85 \u00d7 10\u207b\u00b9\u00b2 F/m, what is the capacitance?",
+  "choice_a": "17.7 pF",
+  "choice_b": "88.5 pF",
+  "choice_c": "177.0 pF",
+  "choice_d": "1,770.0 pF",
+  "correct_answer": "C",
+  "explanation": "C = \u03b5\u2080A/d = 8.85 \u00d7 10\u207b\u00b9\u00b2 \u00d7 2.0 \u00d7 10\u207b\u00b3 / 1.0 \u00d7 10\u207b\u2074 = 1.77 \u00d7 10\u207b\u00b9\u2070 F, or 177 pF.",
+  "wrongAnswerExplanations": {
+   "A": "Reading 0.10 mm as 1.0 \u00d7 10\u207b\u00b3 m rather than 1.0 \u00d7 10\u207b\u2074 m divides the capacitance by ten.",
+   "B": "Halving the area treats the stated 20 cm\u00b2 as the two plates taken together; it is the area each plate presents.",
+   "D": "Taking 0.10 mm as 1.0 \u00d7 10\u207b\u2075 m makes the gap ten times too narrow and the capacitance ten times too large."
+  },
+  "variant": true
+ },
+ {
+  "id": "e9af0c41d316ceebb419a6b6",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Force on a moving charge",
+  "family": "Force on a moving charge",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A beam across a field region",
+   "content": "A vacuum chamber sends a collimated electron beam through the gap of a permanent magnet, with the beam entering at an angle set by rotating the whole magnet assembly on a graduated mount. The field in the gap is uniform at 0.50 T over the few centimetres the beam crosses, and the electrons arrive at 2.0 \u00d7 10\u2076 m/s after acceleration through an earlier stage. For the run of interest the beam crosses the field at 30\u00b0 to the field direction. Space charge within the beam is negligible at these currents."
+  },
+  "question_text": "In the apparatus described, what magnetic force acts on a single electron crossing the field region?",
+  "choice_a": "0.040 pN",
+  "choice_b": "0.080 pN",
+  "choice_c": "0.139 pN",
+  "choice_d": "0.160 pN",
+  "correct_answer": "B",
+  "explanation": "F = qvB sin \u03b8 = 1.602 \u00d7 10\u207b\u00b9\u2079 \u00d7 2.0 \u00d7 10\u2076 \u00d7 0.50 \u00d7 sin 30\u00b0 = 1.602 \u00d7 10\u207b\u00b9\u00b3 \u00d7 0.50 = 8.01 \u00d7 10\u207b\u00b9\u2074 N, or 0.080 pN.",
+  "wrongAnswerExplanations": {
+   "A": "Halving again applies the 30\u00b0 twice, once through sin 30\u00b0 and once as a further factor of two.",
+   "C": "Using cos 30\u00b0 measures the component along the field, which contributes no force; the force depends on the component across it.",
+   "D": "Omitting the angle altogether is right only for a charge crossing the field at 90\u00b0, not at the 30\u00b0 stated."
+  },
+  "variant": true
+ },
+ {
+  "id": "1d2b8224824111227c22d6cb",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Force on a current-carrying wire",
+  "family": "Force on a current-carrying wire",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A current balance",
+   "content": "A current balance hangs a stiff rectangular loop of wire from a knife edge so that one straight segment of it, 0.25 m long, lies horizontally in the gap of a magnet while the rest of the loop stands outside the field. The field in the gap is uniform at 0.80 T and runs horizontally, at right angles to that segment. A regulated supply drives 3.0 A around the loop, and the deflection of the beam is nulled by adding rider weights to the far arm. Only the segment inside the gap experiences any appreciable force."
+  },
+  "question_text": "In the current balance described, what force acts on the 0.25 m segment of wire lying in the field?",
+  "choice_a": "2.40 N",
+  "choice_b": "1.20 N",
+  "choice_c": "0.60 N",
+  "choice_d": "0.06 N",
+  "correct_answer": "C",
+  "explanation": "F = BIL sin \u03b8 with \u03b8 = 90\u00b0, so F = 0.80 \u00d7 3.0 \u00d7 0.25 = 0.60 N, directed perpendicular to both the wire and the field.",
+  "wrongAnswerExplanations": {
+   "A": "Omitting the length treats the force as though it acted on the whole current regardless of how much wire lies in the field.",
+   "B": "Doubling the force would count a return conductor as well; the question concerns one straight segment.",
+   "D": "Reading the length as 0.025 m rather than 0.25 m divides the force by ten."
+  },
+  "variant": true
+ },
+ {
+  "id": "83fa6fba7dc393f19ff8455a",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Field inside a solenoid",
+  "family": "Field inside a solenoid",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A hand-wound solenoid",
+   "content": "A student winds enamelled copper wire in a single close-packed layer along a 0.25 m plastic former and counts 500 turns, then measures the axial field with a Hall probe inserted through one end. The former is long compared with its 2.0 cm diameter, so the field near the middle is close to uniform and the end corrections are small. The supply is set to 1.5 A and held there while the probe is traversed. The student compares the reading at the midpoint with the value the standard solenoid result predicts."
+  },
+  "question_text": "From the winding described, what is the magnetic field along the axis inside the solenoid at 1.5 A? (\u00b5\u2080 = 4\u03c0 \u00d7 10\u207b\u2077 T m/A)",
+  "choice_a": "7.540 mT",
+  "choice_b": "3.770 mT",
+  "choice_c": "0.942 mT",
+  "choice_d": "0.236 mT",
+  "correct_answer": "B",
+  "explanation": "The turn density is n = 500/0.25 = 2,000 turns per metre, so B = \u00b5\u2080nI = 4\u03c0 \u00d7 10\u207b\u2077 \u00d7 2,000 \u00d7 1.5 = 3.77 \u00d7 10\u207b\u00b3 T, or 3.77 mT.",
+  "wrongAnswerExplanations": {
+   "A": "The factor of two belongs to no part of the solenoid result; it appears in the field at the centre of a single circular loop instead.",
+   "C": "Using the 500 total turns in place of the turns per metre leaves out the division by the 0.25 m length.",
+   "D": "Multiplying by the length rather than dividing by it inverts the geometry; the field depends on how closely the turns are packed."
+  },
+  "variant": true
+ },
+ {
+  "id": "1dc91cf63035bbdbe19c817b",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Induced electromotive force",
+  "family": "Induced electromotive force",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A coil in a changing field",
+   "content": "A search coil of 200 turns, each enclosing 25 cm\u00b2, is laid with its plane perpendicular to the field of a large electromagnet and connected to a storage oscilloscope through a known load.\n\nQuantity | Value | \nfield before the step | 0.20 T | \nfield after the step | 0.60 T | \nduration of the step | 0.10 s | \n\nThe magnet's supply is ramped between two settings, and the oscilloscope records the voltage across the coil throughout. The coil stays still, so the whole of the flux change comes from the field rather than from any movement or rotation."
+  },
+  "question_text": "Using the figures from the run, what average electromotive force is induced in the coil while the field is changing?",
+  "choice_a": "0.01 V",
+  "choice_b": "0.20 V",
+  "choice_c": "2.00 V",
+  "choice_d": "3.00 V",
+  "correct_answer": "C",
+  "explanation": "Faraday's law gives emf = N A (\u0394B/\u0394t) = 200 \u00d7 2.5 \u00d7 10\u207b\u00b3 m\u00b2 \u00d7 (0.40 T / 0.10 s) = 0.50 \u00d7 4.0 = 2.00 V.",
+  "wrongAnswerExplanations": {
+   "A": "Leaving out the 200 turns gives the emf of a single loop; the turns are in series and their contributions add.",
+   "B": "Dividing by 1.0 s rather than the 0.10 s over which the field changes understates the rate of change tenfold.",
+   "D": "Using the final field of 0.60 T rather than the 0.40 T change credits the coil with flux it already had at the start."
+  },
+  "variant": true
+ },
+ {
+  "id": "4b651b6fc5aaeeb9c2d6b8ba",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Potential energy of two charges",
+  "family": "Potential energy of two charges",
+  "difficulty": "medium",
+  "question_text": "Two charges of +3.0 \u00b5C each are held 0.20 m apart. Taking k as 8.99 \u00d7 10\u2079 N m\u00b2 C\u207b\u00b2, what is the electric potential energy of the pair?",
+  "choice_a": "2.023 J",
+  "choice_b": "0.405 J",
+  "choice_c": "0.202 J",
+  "choice_d": "0.081 J",
+  "correct_answer": "B",
+  "explanation": "U = kq\u2081q\u2082/r = 8.99 \u00d7 10\u2079 \u00d7 (3.0 \u00d7 10\u207b\u2076)\u00b2 / 0.20 = 0.0809/0.20 = 0.405 J, positive because the charges repel.",
+  "wrongAnswerExplanations": {
+   "A": "Dividing by the square of the separation gives the force between the charges, in newtons, not their potential energy.",
+   "C": "The factor of \u00bd belongs to the energy stored in a capacitor, not to the interaction energy of a pair of point charges.",
+   "D": "Omitting the division by the separation leaves a quantity that does not depend on how far apart the charges are, which cannot be a potential energy."
+  },
+  "variant": true
+ },
+ {
+  "id": "b290abdbb7cc59a63e77e9b1",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "Two batteries in one loop",
+  "family": "Two batteries in one loop",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two cells head to head",
+   "content": "A demonstration circuit places a 12 V battery and a 6.0 V battery in a single loop with their positive terminals facing each other, so that each drives current in the opposite sense to the other, together with a switch and a set of resistors in series. The resistors and the internal resistances of the two batteries sum to 9.0 \u03a9 around the loop, measured with the batteries removed and replaced by links. An ammeter in the loop records the steady current once the switch is closed, and the batteries are fresh enough that their terminal voltages hold over the short run."
+  },
+  "question_text": "In the loop described, what current flows once the switch is closed?",
+  "choice_a": "2.00 A",
+  "choice_b": "1.33 A",
+  "choice_c": "0.67 A",
+  "choice_d": "0.33 A",
+  "correct_answer": "C",
+  "explanation": "The two batteries oppose, so the net electromotive force around the loop is 12 \u2212 6 = 6.0 V. Dividing by the 9.0 \u03a9 total gives I = 0.67 A.",
+  "wrongAnswerExplanations": {
+   "A": "Adding the two electromotive forces would be right for batteries that drive in the same sense; these are connected in opposition.",
+   "B": "Using the 12 V battery alone ignores the second battery, which opposes it and cancels half of its electromotive force.",
+   "D": "Doubling the resistance double-counts it; the 9.0 \u03a9 given is already the total around the loop."
+  },
+  "variant": true
+ },
+ {
+  "id": "1dbc1eeec734315d6887c67e",
+  "section": "chem-phys",
+  "unit": "Electricity & Magnetism",
+  "topic": "A dielectric in a connected capacitor",
+  "family": "A dielectric in a connected capacitor",
+  "difficulty": "medium",
+  "question_text": "A parallel-plate capacitor stays connected to its battery while a slab of dielectric constant 3.0 is slid between the plates. Which of the following are true?  I. The capacitance rises.  II. The charge on the plates is unchanged.  III. The potential difference across the plates falls.",
+  "choice_a": "I only",
+  "choice_b": "I and II only",
+  "choice_c": "I and III only",
+  "choice_d": "I, II and III",
+  "correct_answer": "A",
+  "explanation": "A dielectric always raises the capacitance, here threefold. With the battery still connected, the voltage is held fixed, so Q = CV rises in step with C. Had the capacitor been disconnected first, Q would have been fixed and V would have fallen instead.",
+  "wrongAnswerExplanations": {
+   "B": "The charge does not stay the same: with the battery still attached and the capacitance tripled, the plates draw three times the charge.",
+   "C": "The potential difference does not fall; the battery holds it fixed, which is exactly what distinguishes this case from a disconnected capacitor.",
+   "D": "Only the first statement holds. Both of the others describe a capacitor that has been disconnected from its supply before the slab is inserted."
+  },
+  "variant": true
+ }
+]

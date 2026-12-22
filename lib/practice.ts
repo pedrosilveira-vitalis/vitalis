@@ -11,7 +11,17 @@ export type Question = {
    */
   unit?: string; unitId?: number | null;
   passage?: { title: string; content: string };
-  wrongAnswerExplanations: Record<string, string>;
+  /**
+   * Why each wrong choice is wrong, keyed by letter.
+   *
+   * The key letter is absent, not empty, because a correct answer has nothing
+   * to explain. That makes the value optional and the type has to say so.
+   * Declaring it Record<string, string> is what broke the build the first time
+   * a bank carrying real notes was wired in: TypeScript widens the imported
+   * JSON to a union whose members each mark one letter `?: undefined`, and
+   * undefined is not a string. The app already guards every read.
+   */
+  wrongAnswerExplanations: Record<string, string | undefined>;
 };
 export function sessionSettings(input: Record<string, unknown>) {
   const section = input.section;
