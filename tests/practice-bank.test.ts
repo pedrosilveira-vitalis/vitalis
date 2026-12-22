@@ -173,9 +173,28 @@ test("a new batch spreads its keys and never runs three the same", () => {
 });
 
 test("numeric choice sets run in order", () => {
+  /**
+   * Reads the whole value, exponent included.
+   *
+   * The first version of this took the leading mantissa and threw the
+   * exponent away, so 1.2 x 10^-8 parsed as 1.2 and compared as smaller than
+   * 5.3 x 10^-12. It called a correctly descending set of solubility products
+   * out of order, and its author rewrote working chemistry to satisfy it —
+   * including a mantissa above ten, which is not standard form. A check that
+   * makes authors distort content to pass is worse than no check.
+   */
   const numeric = (value: string) => {
-    const match = value.trim().match(/^-?\d[\d,]*\.?\d*/);
-    return match ? Number(match[0].replace(/,/g, "")) : null;
+    const text = value.trim().replace(/,/g, "").replace(/[\u2212\u2013]/g, "-");
+    // 1.2 x 10^-8, 1.2 × 10⁻⁸, 1.2e-8, or a plain decimal.
+    const superscripts = "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079";
+    const sup = (digits: string) =>
+      Number([...digits].map(char => (char === "\u207b" ? "-" : String(superscripts.indexOf(char)))).join(""));
+    const sci = text.match(/^(-?\d+\.?\d*)\s*[x\u00d7*]\s*10\s*(?:\^\s*\(?(-?\d+)\)?|([\u207b\u2070\u00b9\u00b2\u00b3\u2074-\u2079]+))/);
+    if (sci) return Number(sci[1]) * 10 ** (sci[2] !== undefined ? Number(sci[2]) : sup(sci[3]));
+    const exp = text.match(/^-?\d+\.?\d*[eE][-+]?\d+/);
+    if (exp) return Number(exp[0]);
+    const plain = text.match(/^-?\d+\.?\d*/);
+    return plain ? Number(plain[0]) : null;
   };
   for (const question of ALL.filter(item => item.file !== "foundation.json")) {
     const values = LETTERS.map(letter => numeric(choiceOf(question, letter)));
