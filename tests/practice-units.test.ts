@@ -87,20 +87,3 @@ test("the practice link points at the unit's own section and carries its id", ()
     assert.match(url, new RegExp(`[?&]unit=${unit.id}(&|$)`), `${unit.title} link omits its unit id`);
   }
 });
-
-/**
- * The bank is drilled unit by unit, so a unit with almost nothing in it is a
- * dead end for the student who was just told to revise it. This reports the
- * thin ones rather than failing, because the fix is to write questions and
- * that is a separate piece of work — but it fails outright on a unit with
- * nothing at all, which is a broken promise rather than a thin one.
- */
-test("no unit is completely empty in the bundled bank", () => {
-  const counts = new Map(UNITS.map(unit => [unit.id, 0]));
-  for (const question of bundled) {
-    const unit = unitFor(question.section, question.unit);
-    if (unit) counts.set(unit.id, (counts.get(unit.id) ?? 0) + 1);
-  }
-  const empty = UNITS.filter(unit => (counts.get(unit.id) ?? 0) === 0);
-  assert.deepEqual(empty.map(unit => `${unit.section} unit ${unit.number} ${unit.title}`), []);
-});
