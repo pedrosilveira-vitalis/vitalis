@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "77e3ba2fd56a0c857b830684",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Fixed-interval scalloping",
+  "family": "Fixed-interval scalloping",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Two clocks on the same lever",
+   "content": "A laboratory trains forty rats to press a lever for a food pellet. In the fixed-interval condition the first press after sixty seconds have elapsed delivers a pellet, and presses before that have no programmed consequence. In the variable-interval condition a pellet becomes available after an unpredictable delay averaging sixty seconds, so the time since the last pellet carries no information about when the next one is due. Both conditions therefore deliver about one pellet a minute.\n\nAfter twenty sessions the investigators divide each sixty-second interval into four quarters and record the mean number of presses in each quarter.\n\nTable 1  Mean presses per fifteen-second quarter of the interval\nFixed interval:     quarter 1, 2;  quarter 2, 5;  quarter 3, 11;  quarter 4, 26\nVariable interval:  quarter 1, 11; quarter 2, 10; quarter 3, 12;  quarter 4, 11"
+  },
+  "question_text": "Which feature of the two schedules best accounts for the difference in the shape of responding across the interval?",
+  "choice_a": "Elapsed time predicts when a pellet is available under the fixed interval alone.",
+  "choice_b": "The fixed interval delivers more reinforcers per session than the variable interval does.",
+  "choice_c": "Only the fixed interval requires a response, so only it can shape a pattern over time.",
+  "choice_d": "The variable interval reinforces a fixed number of presses, which spreads responding evenly.",
+  "correct_answer": "A",
+  "explanation": "Under a fixed interval the time since the last pellet tells the animal how close the next one is, so pressing accelerates toward the end of each interval and produces the scallop in Table 1. Under a variable interval elapsed time carries no such information, and responding stays flat.",
+  "wrongAnswerExplanations": {
+   "B": "Both schedules deliver about one pellet a minute, so reinforcement rate is held constant and cannot be the source of the difference.",
+   "C": "Both are interval schedules that require a press to collect the pellet; the difference lies in whether the delay is predictable.",
+   "D": "That describes a ratio schedule; a variable interval sets a time requirement, not a press count."
+  },
+  "variant": true
+ },
+ {
+  "id": "0b25c9ce64d72a03ffd17148",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Variable-ratio versus variable-interval responding",
+  "family": "Variable-ratio versus variable-interval responding",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two clocks on the same lever",
+   "content": "A laboratory trains forty rats to press a lever for a food pellet. In the fixed-interval condition the first press after sixty seconds have elapsed delivers a pellet, and presses before that have no programmed consequence. In the variable-interval condition a pellet becomes available after an unpredictable delay averaging sixty seconds, so the time since the last pellet carries no information about when the next one is due. Both conditions therefore deliver about one pellet a minute.\n\nAfter twenty sessions the investigators divide each sixty-second interval into four quarters and record the mean number of presses in each quarter.\n\nTable 1  Mean presses per fifteen-second quarter of the interval\nFixed interval:     quarter 1, 2;  quarter 2, 5;  quarter 3, 11;  quarter 4, 26\nVariable interval:  quarter 1, 11; quarter 2, 10; quarter 3, 12;  quarter 4, 11"
+  },
+  "question_text": "A third condition reinforces an unpredictable number of presses averaging thirty. Compared with the variable-interval condition, what should this schedule produce?",
+  "choice_a": "A higher overall rate, because unpredictable reinforcement produces a scalloped pattern.",
+  "choice_b": "A lower overall rate, because ratio schedules reinforce pauses after each reinforcer.",
+  "choice_c": "The same overall rate, because both schedules deliver reinforcement unpredictably.",
+  "choice_d": "A higher overall rate, because each press raises the chance of reinforcement.",
+  "correct_answer": "D",
+  "explanation": "On a ratio schedule the reinforcer depends on the number of presses, so faster pressing earns pellets sooner and the rate climbs. On an interval schedule extra presses during the waiting period cannot bring the pellet forward, which caps the useful rate.",
+  "wrongAnswerExplanations": {
+   "A": "Unpredictable requirements eliminate the scallop rather than create it; scalloping belongs to the fixed interval.",
+   "B": "The post-reinforcement pause of a ratio schedule is brief and does not lower the overall rate below an interval schedule's.",
+   "C": "Unpredictability is shared, but what the schedule counts differs: presses on a ratio schedule, time on an interval schedule."
+  },
+  "variant": true
+ },
+ {
+  "id": "4eb38a52d3347320ec47cdc6",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Negative reinforcement versus positive punishment",
+  "family": "Negative reinforcement versus positive punishment",
+  "difficulty": "easy",
+  "question_text": "A car sounds a chime until the driver fastens the seat belt, and buckling becomes faster over the following weeks. The chime's role in this change is best described as:",
+  "choice_a": "negative reinforcement, because removing the chime strengthens buckling.",
+  "choice_b": "positive punishment, because the chime is an unpleasant stimulus the driver receives.",
+  "choice_c": "positive reinforcement, because the driver gains quiet after buckling.",
+  "choice_d": "negative punishment, because the chime takes away the driver's comfort.",
+  "correct_answer": "A",
+  "explanation": "The chime is an aversive stimulus already present, and buckling terminates it. A contingency that removes a stimulus and raises the rate of the behaviour that removed it is negative reinforcement.",
+  "wrongAnswerExplanations": {
+   "B": "Punishment is defined by a fall in the behaviour it follows; buckling becomes more frequent, so the contingency is reinforcement.",
+   "C": "Labelling the quiet a gain inverts the contingency: the procedure subtracts an ongoing stimulus rather than presenting a new one.",
+   "D": "Negative punishment removes a desirable stimulus and weakens a behaviour; here a stimulus is removed and the behaviour strengthens."
+  },
+  "variant": true
+ },
+ {
+  "id": "0f68c5e6abb93947969d1480",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Escape versus avoidance learning",
+  "family": "Escape versus avoidance learning",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A light before the floor",
+   "content": "Forty rats are placed in a chamber divided by a low barrier. On each trial a light comes on for ten seconds, after which a mild current is delivered to the floor until the animal crosses to the other side. Crossing during the light prevents the current entirely, and crossing afterwards terminates it.\n\nSessions of twenty trials are run daily for five days, and the investigators record the percentage of trials on which the animal crossed before the current began.\n\nTable 1  Mean percentage of trials with a crossing during the light\nDay 1, 4;  day 2, 21;  day 3, 55;  day 4, 78;  day 5, 86"
+  },
+  "question_text": "The change across the five days in Table 1 is best described as:",
+  "choice_a": "a shift from avoidance to escape, as the rat learns to tolerate the shock.",
+  "choice_b": "a shift from classical to operant control, since the light was never paired with shock.",
+  "choice_c": "extinction of the crossing response, since the rat no longer receives shock.",
+  "choice_d": "a shift from escape to avoidance, with the light now signalling the shock.",
+  "correct_answer": "D",
+  "explanation": "Terminating an aversive stimulus that has already begun is escape. Responding to a warning so that the aversive stimulus never arrives is avoidance, and it depends on the signal having become a predictor.",
+  "wrongAnswerExplanations": {
+   "A": "This reverses the order: responding after shock onset is escape, and responding to a warning signal is avoidance.",
+   "B": "The light is paired with shock throughout; both phases already involve an operant response, so the control does not change kind.",
+   "C": "The response is occurring more readily, not less, which is the opposite of what extinction produces."
+  },
+  "variant": true
+ },
+ {
+  "id": "00cc772a7a38e1b0fbcda7cd",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Conditioned taste aversion and preparedness",
+  "family": "Conditioned taste aversion and preparedness",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A flavour, a tone and an illness",
+   "content": "Eighty rats drink a novel sweet solution while a distinctive tone plays. Twenty minutes later half the animals receive an injection that induces transient nausea and half receive saline. Two days later each animal is offered the sweet solution alone in one session and plain water with the tone playing in another, in counterbalanced order.\n\nIntake is expressed as a percentage of the animal's baseline intake of the same fluid before training. No animal lost weight over the study, and the nausea had resolved within two hours of injection.\n\nTable 1  Mean intake at test, as a percentage of baseline\nNausea group: sweet solution 19;  water with tone 94\nSaline group: sweet solution 97;  water with tone 96"
+  },
+  "question_text": "Which feature of associative learning does the pattern in Table 1 illustrate most directly?",
+  "choice_a": "Biological preparedness, which favours flavour-illness pairings over tone-illness pairings.",
+  "choice_b": "Temporal contiguity, since the tone and the flavour were equally close in time to the nausea.",
+  "choice_c": "Stimulus generalization, since the solution resembles other sweet fluids the animals drink.",
+  "choice_d": "Latent inhibition, since the chamber and the tone had been encountered before training.",
+  "correct_answer": "A",
+  "explanation": "The nausea group drank almost none of the solution and nearly all of the water that the tone accompanied, although the tone and the flavour were equally well placed in time. The selectivity reflects a prepared association rather than timing alone.",
+  "wrongAnswerExplanations": {
+   "B": "The tone accompanied the solution and so stood in the same temporal relation to the nausea, yet acquired almost no control.",
+   "C": "Generalization would spread the aversion to similar flavours; it does not explain why the tone failed to acquire any aversion.",
+   "D": "Latent inhibition slows learning about familiar cues, and the solution was novel rather than familiar."
+  },
+  "variant": true
+ },
+ {
+  "id": "b62a8d34f3bd8f2910c96355",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Generalization gradient",
+  "family": "Generalization gradient",
+  "difficulty": "hard",
+  "passage": {
+   "title": "How far a signal carries",
+   "content": "A training apparatus reinforces key pecking in pigeons whenever a 1000 Hz tone is sounding and never in silence. After thirty sessions each bird is given a test in which four tones are presented in a random order, with no reinforcement available for any of them. The test measures how far the trained control extends to tones the bird has never heard.\n\nA second group is trained with the same 1000 Hz tone reinforced but also receives unreinforced presentations of a 1400 Hz tone throughout training. This group is tested in exactly the same way.\n\nTable 1  Mean pecks per minute during the unreinforced test, group 1\n1000 Hz, 48;  1200 Hz, 36;  1400 Hz, 18;  1600 Hz, 6"
+  },
+  "question_text": "By what percentage does responding at 1400 Hz fall below responding at the trained frequency in group 1?",
+  "choice_a": "25 %",
+  "choice_b": "30 %",
+  "choice_c": "62 %",
+  "choice_d": "167 %",
+  "correct_answer": "C",
+  "explanation": "The trained frequency supports 48 pecks per minute and 1400 Hz supports 18. The fall is 30 of 48, or 62 percent of the trained rate.",
+  "wrongAnswerExplanations": {
+   "A": "This is the fall at 1200 Hz rather than at 1400 Hz, taken one step too early along the gradient.",
+   "B": "This is the difference in pecks per minute reported as a percentage, with no division by the trained rate.",
+   "D": "This divides the difference by the 1400 Hz rate instead of the trained rate, which inflates the figure above 100 percent."
+  },
+  "variant": true
+ },
+ {
+  "id": "819d26ef83955aa6252d3702",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Peak shift after discrimination training",
+  "family": "Peak shift after discrimination training",
+  "difficulty": "hard",
+  "passage": {
+   "title": "How far a signal carries",
+   "content": "A training apparatus reinforces key pecking in pigeons whenever a 1000 Hz tone is sounding and never in silence. After thirty sessions each bird is given a test in which four tones are presented in a random order, with no reinforcement available for any of them. The test measures how far the trained control extends to tones the bird has never heard.\n\nA second group is trained with the same 1000 Hz tone reinforced but also receives unreinforced presentations of a 1400 Hz tone throughout training. This group is tested in exactly the same way.\n\nTable 1  Mean pecks per minute during the unreinforced test, group 1\n1000 Hz, 48;  1200 Hz, 36;  1400 Hz, 18;  1600 Hz, 6"
+  },
+  "question_text": "Compared with group 1, where should the highest test rate in the second group fall?",
+  "choice_a": "At 1000 Hz, since that is the frequency actually reinforced during training.",
+  "choice_b": "Above 1000 Hz, part way toward the unreinforced 1400 Hz tone.",
+  "choice_c": "At 1600 Hz, the frequency furthest from the unreinforced tone.",
+  "choice_d": "Below 1000 Hz, shifted away from the unreinforced 1400 Hz tone.",
+  "correct_answer": "D",
+  "explanation": "Training a nearby unreinforced value pushes the top of the gradient away from it, so the peak lands on a frequency slightly lower than the one that was reinforced. The effect depends on the two tones having been trained in opposition.",
+  "wrongAnswerExplanations": {
+   "A": "Training both a reinforced and an unreinforced tone moves the peak off the reinforced value, which is what distinguishes this group from group 1.",
+   "B": "This moves the peak toward the tone that was never reinforced, the opposite direction from the one discrimination training produces.",
+   "C": "The peak shifts a modest distance beyond the trained value, not to the far end of the tested range where the bird responded least."
+  },
+  "variant": true
+ },
+ {
+  "id": "31dafe75d0d5a06d6a7101e3",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Blocking",
+  "family": "Blocking",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A light added to a tone",
+   "content": "Sixty rats are divided into two groups of thirty. In phase 1 the pretrained group receives twenty trials on which a tone is followed by a mild shock, while the control group spends the same time in the chamber with no tone and no shock. In phase 2 both groups receive twenty trials on which the tone and a light are presented together and followed by the same shock.\n\nIn phase 3 every rat is tested with the light alone, and the investigators record the percentage of the test period the animal spends frozen. No shock is delivered in phase 3.\n\nTable 1  Mean percentage of the test period spent frozen\nPretrained group: tone alone, 71;  light alone, 9\nControl group:    tone alone, 40;  light alone, 38"
+  },
+  "question_text": "Which conclusion about phase 2 does the pretrained group's light-alone score most strongly support?",
+  "choice_a": "The light acquired little control because the tone already predicted the shock.",
+  "choice_b": "The light was too brief a stimulus for this species to detect.",
+  "choice_c": "The light became a conditioned inhibitor during phase 2 because it was never reinforced.",
+  "choice_d": "The tone and light overshadowed one another equally, leaving both weak.",
+  "correct_answer": "A",
+  "explanation": "Both groups experienced the same tone-light compound followed by shock, and the groups differ only in whether the tone already predicted shock. When it did, the added light gained almost nothing, which is what blocking describes.",
+  "wrongAnswerExplanations": {
+   "B": "The control group received the same light and froze to it, so detectability cannot explain the pretrained group's result.",
+   "C": "The light was followed by shock on every phase 2 trial, so it was reinforced rather than placed in opposition to the shock.",
+   "D": "Overshadowing would weaken both cues in both groups, yet the pretrained group's tone score is the highest in the table."
+  },
+  "variant": true
+ },
+ {
+  "id": "88fc9a3c8f528c32abf652e7",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Conditioned inhibition",
+  "family": "Conditioned inhibition",
+  "difficulty": "hard",
+  "question_text": "A tone is followed by food on trials when it appears alone and is never followed by food on trials when a flashing light accompanies it. Which test result would best establish that the light has become a conditioned inhibitor?",
+  "choice_a": "Presenting the light alone produces no salivation.",
+  "choice_b": "Pairing the light with food later produces rapid conditioning.",
+  "choice_c": "Presenting the light after extinction of the tone restores responding.",
+  "choice_d": "Adding the light to a separately trained clicker reduces responding to it.",
+  "correct_answer": "D",
+  "explanation": "An inhibitor is identified by a summation test: it must be able to reduce responding to a different excitor that was trained independently. Its own failure to elicit a response says nothing, because untrained stimuli behave the same way.",
+  "wrongAnswerExplanations": {
+   "A": "A stimulus with no training at all would also produce nothing, so this cannot distinguish an inhibitor from a neutral cue.",
+   "B": "Slow rather than rapid acquisition is the expected mark of an inhibitor, so this result would argue against inhibition.",
+   "C": "Restoring a response is what spontaneous recovery or renewal does; an inhibitor is defined by its power to suppress."
+  },
+  "variant": true
+ },
+ {
+  "id": "49ec3c1d68dbe1e57d831ee6",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Differential reinforcement of other behavior",
+  "family": "Differential reinforcement of other behavior",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Five quiet minutes",
+   "content": "A classroom consultant records shouting-out by one pupil across three consecutive two-week phases. In the baseline phase the teacher responds to each shout as usual. In the second phase the teacher withholds attention from shouts and praises the pupil at the end of every five-minute period that has contained none. In the third phase the teacher returns to the baseline procedure.\n\nAn observer who was not told which phase was in effect counted shouts from the back of the room during the same forty-minute lesson each day.\n\nTable 1  Mean shouts per lesson\nBaseline, 23;  praise for quiet intervals, 6;  return to baseline, 19"
+  },
+  "question_text": "The procedure the teacher used in the second phase is best classified as:",
+  "choice_a": "differential reinforcement of other behavior, which reinforces quiet intervals.",
+  "choice_b": "response cost, which removes a reinforcer the pupil has already earned.",
+  "choice_c": "positive punishment, which adds an aversive consequence after shouting.",
+  "choice_d": "shaping, which reinforces successive approximations to a new response.",
+  "correct_answer": "A",
+  "explanation": "Reinforcement is delivered for any behaviour other than shouting, contingent on five minutes elapsing without it, and the return to baseline restores the original rate. That is what differential reinforcement of other behavior arranges.",
+  "wrongAnswerExplanations": {
+   "B": "Nothing earned is taken away in the second phase; the procedure withholds attention and then delivers praise for quiet intervals.",
+   "C": "No aversive stimulus follows shouting; the plan works by what it delivers in the absence of shouting.",
+   "D": "Shaping builds a behaviour the pupil cannot yet perform, whereas this plan targets the absence of one the pupil performs too often."
+  },
+  "variant": true
+ },
+ {
+  "id": "f83afe48665f01c7559982dc",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Second-order conditioning",
+  "family": "Second-order conditioning",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A square after a bell",
+   "content": "In phase 1 a bell is paired with food for thirty trials until it reliably elicits salivation. In phase 2 a square is presented and followed by the bell on twenty trials, and no food is delivered at any point in phase 2. A control group receives the same number of square and bell presentations in phase 2, but unpaired and in a random order.\n\nBoth groups are then tested with the square alone. Salivation is recorded in drops over a one-minute test, and no food is available during testing.\n\nTable 1  Mean drops of saliva during the test\nSquare paired with bell, 11;  square unpaired, 2;  bell alone (both groups), 18"
+  },
+  "question_text": "Why does the square elicit salivation in the paired group, given that food never followed it?",
+  "choice_a": "the square has been paired directly with food at some point in training.",
+  "choice_b": "the bell has become a conditioned stimulus that can itself support new learning.",
+  "choice_c": "the square has been paired with the unconditioned response rather than a stimulus.",
+  "choice_d": "the square has become a discriminative stimulus for an operant response.",
+  "correct_answer": "B",
+  "explanation": "Once a neutral stimulus has become a conditioned stimulus, pairing a second neutral stimulus with it transfers some of that power. The unpaired control shows that mere exposure to both stimuli is not enough.",
+  "wrongAnswerExplanations": {
+   "A": "No food was delivered at any point in phase 2, so the square has no direct relation to the unconditioned stimulus.",
+   "C": "A response is not a stimulus that can be paired; what the square is paired with is the bell.",
+   "D": "Salivation here is elicited rather than emitted for a consequence, so the square is not setting the occasion for an operant."
+  },
+  "variant": true
+ },
+ {
+  "id": "ff8a93f483317c2854e8dd06",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Instinctive drift",
+  "family": "Instinctive drift",
+  "difficulty": "medium",
+  "question_text": "Raccoons trained with food to drop coins into a slot begin instead to rub the coins together at length before releasing them, and the rubbing grows more persistent over sessions. This pattern most directly illustrates:",
+  "choice_a": "extinction, since the trained response is becoming less frequent over sessions.",
+  "choice_b": "superstitious behaviour, since the rubbing was accidentally followed by food.",
+  "choice_c": "learned helplessness, since the animal no longer controls the outcome.",
+  "choice_d": "instinctive drift, as a food-handling pattern displaces the trained response.",
+  "correct_answer": "D",
+  "explanation": "The intruding behaviour is the species' own way of handling food, and it emerges even though it delays reinforcement. Trained responses that compete with such patterns tend to give way to them.",
+  "wrongAnswerExplanations": {
+   "A": "Reinforcement continues to be available for dropping the coins, which is the condition extinction removes.",
+   "B": "The rubbing delays the reinforcer rather than preceding it, and it appears in the form of a natural foraging action rather than an arbitrary one.",
+   "C": "The animal retains control and is actively working for food, which is what the helplessness effect removes."
+  },
+  "variant": true
+ },
+ {
+  "id": "78c565869d5a977a5b0c9586",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "Habituation versus sensitization",
+  "family": "Habituation versus sensitization",
+  "difficulty": "easy",
+  "passage": {
+   "title": "A tone repeated twice over",
+   "content": "A laboratory measures the startle response of thirty-two rats to a brief loud tone, expressing each animal's amplitude as a percentage of its own first response. Half the animals hear the tone every thirty seconds in an otherwise quiet chamber. The other half hear the same tone on the same timetable, but each presentation follows a brief mild footshock delivered two seconds earlier.\n\nBoth groups receive four presentations. No tone differs in intensity between groups, and the shock is never delivered during the tone itself.\n\nTable 1  Mean startle amplitude on presentations 1 to 4, as a percentage of the first response\nQuiet chamber:     100, 62, 41, 28\nAfter footshock:   100, 138, 171, 196"
+  },
+  "question_text": "Which pair of terms best describes the change in the quiet-chamber group and the change in the footshock group?",
+  "choice_a": "Habituation in the quiet group and sensitization in the footshock group.",
+  "choice_b": "Sensitization in the quiet group and habituation in the footshock group.",
+  "choice_c": "Extinction in the quiet group and conditioning in the footshock group.",
+  "choice_d": "Adaptation in the quiet group and fatigue in the footshock group.",
+  "correct_answer": "A",
+  "explanation": "Repeating a stimulus with nothing of consequence attached reduces the unlearned response, which is habituation. An intervening aversive event raises responding to the same stimulus, which is sensitization.",
+  "wrongAnswerExplanations": {
+   "B": "This assigns each label to the wrong group: the quiet group's responses fall, which is the direction habituation describes.",
+   "C": "Both terms require a learned association, but the startle to a loud tone is unlearned and no stimulus is paired with the tone.",
+   "D": "Adaptation and fatigue are losses at the receptor or the muscle, and neither accounts for responses growing to nearly twice their starting size."
+  },
+  "variant": true
+ },
+ {
+  "id": "7b2305fe960acfe49a2ca0ed",
+  "section": "psych-soc",
+  "unit": "Learning & Conditioning",
+  "topic": "The Premack principle",
+  "family": "The Premack principle",
+  "difficulty": "easy",
+  "question_text": "A child who reads rarely and draws constantly is allowed to draw for ten minutes after each completed page of reading, and reading increases. The arrangement works because:",
+  "choice_a": "drawing and reading are both pleasurable, so pairing them creates an association.",
+  "choice_b": "access to the more frequent activity reinforces the less frequent one.",
+  "choice_c": "drawing removes the unpleasantness of reading, which strengthens reading.",
+  "choice_d": "limiting drawing to ten minutes makes drawing itself more desirable.",
+  "correct_answer": "B",
+  "explanation": "The Premack principle holds that a high-frequency activity will reinforce a low-frequency one when access to it is made contingent on performing the low-frequency behaviour.",
+  "wrongAnswerExplanations": {
+   "A": "Mere pairing produces no change in rate; the plan depends on one activity being contingent on the other.",
+   "C": "That describes a removal contingency, but drawing is presented after reading rather than subtracted during it.",
+   "D": "Any increase in the appeal of drawing would not by itself explain why reading, the behaviour that earns it, rose."
+  },
+  "variant": true
+ },
+ {
+  "id": "90f0558ac28ad421899d2e31",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Chunking and memory span",
+  "family": "Chunking and memory span",
+  "difficulty": "easy",
+  "question_text": "A volunteer who can repeat back seven unrelated digits repeats back a twelve-digit string without error once it is read to her as four familiar years. The improvement is best explained by:",
+  "choice_a": "an increase in the number of slots available in short-term storage.",
+  "choice_b": "transfer of the digits to long-term storage before recall is attempted.",
+  "choice_c": "recoding the digits into fewer units, each holding more information.",
+  "choice_d": "rehearsal becoming faster, which allows more digits through the phonological loop.",
+  "correct_answer": "C",
+  "explanation": "Familiar years let twelve digits be grouped into four meaningful units. Span is limited by the number of units rather than by the number of elements inside them.",
+  "wrongAnswerExplanations": {
+   "A": "The capacity in units is unchanged; what changes is how much each unit carries, which is why the digit count can rise.",
+   "B": "Long-term knowledge is used to form the units, but the string is still held and reported from the limited short-term store.",
+   "D": "Rehearsal speed sets how much can be refreshed, and nothing in the procedure changed how quickly the digits were spoken."
+  },
+  "variant": true
+ },
+ {
+  "id": "ec59d866cf3949ed9eac7455",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Levels of processing",
+  "family": "Levels of processing",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Three ways to read the same list",
+   "content": "Ninety undergraduates each study the same list of forty common nouns, presented one at a time for three seconds. Participants are assigned at random to one of three tasks performed on every word. The case group reports whether the word is printed in capitals. The rhyme group reports whether the word rhymes with a probe word spoken aloud. The fit group reports whether the word fits sensibly into a sentence frame read beforehand.\n\nNo group is told that memory will be tested. Twenty minutes after study, all participants attempt free recall of the list for five minutes, and are then given a recognition test containing the forty studied words mixed with forty new ones.\n\nTable 1  Mean words recalled out of 40, and mean recognition hits out of 40\nCase group:   recall 7,  recognition 19\nRhyme group:  recall 11, recognition 25\nFit group:    recall 21, recognition 33"
+  },
+  "question_text": "Which account of the ordering in Table 1 is best supported by the design?",
+  "choice_a": "The fit group rehearsed the words more times than the other groups did.",
+  "choice_b": "The fit group expected a memory test and so studied deliberately.",
+  "choice_c": "The sentence frames served as retrieval cues at test, unlike the rhyme probes.",
+  "choice_d": "Deeper, meaning-based processing at study produced a more durable trace.",
+  "correct_answer": "D",
+  "explanation": "The three tasks differ in how far they require the word's meaning to be processed, and the recall and recognition scores follow that ordering. Exposure time and intention to learn were equated across groups.",
+  "wrongAnswerExplanations": {
+   "A": "Each word appeared for three seconds in every group, so the amount of time available for rehearsal was held constant.",
+   "B": "No group was told a test was coming, which removes intention to learn as a difference between the groups.",
+   "C": "No frames or probes were present at test, so the advantage cannot rest on cues available during retrieval."
+  },
+  "variant": true
+ },
+ {
+  "id": "fc795712c0155727cdde957e",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Recognition versus recall",
+  "family": "Recognition versus recall",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Three ways to read the same list",
+   "content": "Ninety undergraduates each study the same list of forty common nouns, presented one at a time for three seconds. Participants are assigned at random to one of three tasks performed on every word. The case group reports whether the word is printed in capitals. The rhyme group reports whether the word rhymes with a probe word spoken aloud. The fit group reports whether the word fits sensibly into a sentence frame read beforehand.\n\nNo group is told that memory will be tested. Twenty minutes after study, all participants attempt free recall of the list for five minutes, and are then given a recognition test containing the forty studied words mixed with forty new ones.\n\nTable 1  Mean words recalled out of 40, and mean recognition hits out of 40\nCase group:   recall 7,  recognition 19\nRhyme group:  recall 11, recognition 25\nFit group:    recall 21, recognition 33"
+  },
+  "question_text": "In every group the recognition score exceeds the free recall score. What does this difference most directly show?",
+  "choice_a": "Some words were stored but could not be produced without a cue.",
+  "choice_b": "Recognition tests are easier because participants may guess among the alternatives.",
+  "choice_c": "The recognition test was given later, allowing further consolidation of the list.",
+  "choice_d": "Free recall measures short-term storage while recognition measures long-term storage.",
+  "correct_answer": "A",
+  "explanation": "A word identified as studied but never produced in free recall was available in storage and unavailable to unaided retrieval. The gap locates the difficulty at retrieval rather than at encoding.",
+  "wrongAnswerExplanations": {
+   "B": "Guessing would inflate scores on new words as well, and the figures reported are hits on studied words.",
+   "C": "Additional time after study does not create memories for words that were never encoded, and recall came first in every group.",
+   "D": "Both tests follow a twenty-minute delay, so both are reading out the same long-term trace."
+  },
+  "variant": true
+ },
+ {
+  "id": "c7540cda2812d650d0bdbd27",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Spacing effect",
+  "family": "Spacing effect",
+  "difficulty": "medium",
+  "passage": {
+   "title": "When the second session falls",
+   "content": "A study skills centre randomly assigns one hundred twenty students to three groups of forty. Every student studies the same list of forty vocabulary items twice, for fifteen minutes each session. The massed group completes both sessions back to back on one afternoon. The second group's sessions fall one day apart, and the third group's fall seven days apart.\n\nAll three groups are tested thirty days after their second session, under the same conditions, and total study time is identical across groups.\n\nTable 1  Mean items recalled at the thirty-day test, out of 40\nMassed:          14\nOne day apart:   22\nSeven days apart: 26"
+  },
+  "question_text": "By how many percentage points does the seven-day group's recall exceed the massed group's?",
+  "choice_a": "10 percentage points",
+  "choice_b": "12 percentage points",
+  "choice_c": "30 percentage points",
+  "choice_d": "86 percentage points",
+  "correct_answer": "C",
+  "explanation": "Converting to percentages gives 35 percent for the massed group and 65 percent for the seven-day group, a difference of 30 percentage points. Total study time was the same in both groups.",
+  "wrongAnswerExplanations": {
+   "A": "This compares the seven-day group with the one-day group rather than with the massed group named in the question.",
+   "B": "This is the difference in items recalled, reported as if items out of forty were already percentage points.",
+   "D": "This is the relative increase over the massed group's own score, which answers a different question than a difference in percentages."
+  },
+  "variant": true
+ },
+ {
+  "id": "59c586dd7c304da1bb2cecf4",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Retroactive interference",
+  "family": "Retroactive interference",
+  "difficulty": "medium",
+  "question_text": "A nurse who learns a new drug-dosing protocol on Monday finds by Friday that she can no longer recall the old protocol she used for years. The best explanation is:",
+  "choice_a": "proactive interference, with the older protocol obstructing the newer one.",
+  "choice_b": "retroactive interference, with later learning obstructing the earlier material.",
+  "choice_c": "decay, since the old protocol has simply gone unused for several days running.",
+  "choice_d": "encoding failure, since the old protocol was never learned thoroughly.",
+  "correct_answer": "B",
+  "explanation": "New material resembling the old competes with it at retrieval. When the newer learning is what interferes with the older memory, the effect runs backwards in time and is called retroactive.",
+  "wrongAnswerExplanations": {
+   "A": "This names the opposite direction: the material being lost here is the old protocol, not the new one.",
+   "C": "A few days of disuse would not erase a protocol practised for years, and the loss followed a specific competing episode.",
+   "D": "The old protocol was used reliably for years, which establishes that it had been encoded well."
+  },
+  "variant": true
+ },
+ {
+  "id": "fec9eb3adc68ba6f8fe000bd",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "State-dependent retrieval",
+  "family": "State-dependent retrieval",
+  "difficulty": "medium",
+  "question_text": "Volunteers who study a list while mildly caffeinated recall it better when tested caffeinated than when tested after abstaining, and the reverse holds for those who studied while abstaining. This result shows that:",
+  "choice_a": "caffeine improves the encoding of verbal material.",
+  "choice_b": "the external testing environment determines what can be retrieved.",
+  "choice_c": "internal bodily state at study can act as a retrieval cue.",
+  "choice_d": "stimulants narrow attention and so deepen processing of the list.",
+  "correct_answer": "C",
+  "explanation": "The crossover is the signature of state-dependent retrieval: performance depends on the match between the state at study and the state at test rather than on either state by itself.",
+  "wrongAnswerExplanations": {
+   "A": "Caffeine at study helped only when it was also present at test, so the benefit cannot lie in encoding alone.",
+   "B": "The environment was held constant across the conditions; what varied was the participant's internal state.",
+   "D": "Deeper processing would help at any test, whereas the advantage here reversed when the state at test reversed."
+  },
+  "variant": true
+ },
+ {
+  "id": "60b6e9b7788c7bc12470e3b0",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Tip-of-the-tongue states",
+  "family": "Tip-of-the-tongue states",
+  "difficulty": "easy",
+  "question_text": "A student trying to name a familiar structure can report its first letter and the number of syllables but cannot produce the word. This state is best characterized as a failure of:",
+  "choice_a": "encoding, since the word was never stored in sufficient detail.",
+  "choice_b": "storage, since the trace has decayed below the threshold for recall.",
+  "choice_c": "attention, since the student is distracted while searching.",
+  "choice_d": "retrieval of a word whose form is partly accessible.",
+  "correct_answer": "D",
+  "explanation": "The information is present and partly reportable, so the fault lies in getting it out. Tip-of-the-tongue states are the clearest everyday demonstration that availability and accessibility come apart.",
+  "wrongAnswerExplanations": {
+   "A": "Partial information about the word's letters and length shows that a detailed representation is stored.",
+   "B": "A decayed trace would not supply the first letter and syllable count the student can report.",
+   "C": "The student is attending closely to the search, and the missing element is the word form rather than the focus of attention."
+  },
+  "variant": true
+ },
+ {
+  "id": "7dc3cacce49da124f1f21d9c",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Availability heuristic",
+  "family": "Availability heuristic",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Estimating two causes of death",
+   "content": "A survey asks 300 adults to estimate how many deaths a year in their country are caused by each of two conditions. Half the respondents are asked immediately after reading a news item describing a single death from the first condition; the other half read a news item on an unrelated subject of the same length.\n\nOfficial registers record the second condition as causing about eleven times as many deaths as the first. Respondents were not told either official figure.\n\nTable 1  Median estimated annual deaths\nAfter the news item:    first condition 9,000;  second condition 4,000\nAfter the unrelated item: first condition 2,000;  second condition 5,000"
+  },
+  "question_text": "Which account best explains the estimates given after the news item?",
+  "choice_a": "ease of bringing an instance to mind standing in for how often it occurs.",
+  "choice_b": "judging each condition by how closely it matches a prototype of a dangerous illness.",
+  "choice_c": "adjusting insufficiently from a numerical figure supplied with the question.",
+  "choice_d": "searching only for evidence that confirms an existing belief about the first condition.",
+  "correct_answer": "A",
+  "explanation": "After the news item the first condition is estimated to kill more than twice as many people as the second, although the registers record the reverse by a wide margin. A single vivid case is easy to bring to mind, and that ease is read as frequency.",
+  "wrongAnswerExplanations": {
+   "B": "That is a similarity judgement, and the two groups were shown identical descriptions of the conditions themselves.",
+   "C": "Neither group was given any figure to adjust from, which is what an anchoring account requires.",
+   "D": "Respondents were assigned to the two news items at random, so the groups cannot differ in the beliefs they held beforehand."
+  },
+  "variant": true
+ },
+ {
+  "id": "2ace66d06e61b4056c01d11d",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Anchoring and adjustment",
+  "family": "Anchoring and adjustment",
+  "difficulty": "medium",
+  "passage": {
+   "title": "More or less than the figure named",
+   "content": "Two hundred shoppers are shown the same unbranded jacket and asked whether its price is above or below a figure read aloud by the assistant, then asked to write down what they think it actually costs. The figure is assigned at random, and shoppers watch the assistant draw it from a bag of numbered tokens.\n\nThe jacket, its display and the script are identical in the two conditions, and no shopper is shown another shopper's answer.\n\nTable 1  Mean written estimate of the price, in currency units\nFigure named 40, estimate 94;  figure named 400, estimate 221"
+  },
+  "question_text": "The difference between the two conditions in Table 1 is best explained by:",
+  "choice_a": "the higher figure being easier to retrieve from memory than the lower one.",
+  "choice_b": "estimates being adjusted insufficiently from the value in the question.",
+  "choice_c": "shoppers framing the jacket as a gain rather than as a loss.",
+  "choice_d": "shoppers treating the stated figure as the seller's own valuation.",
+  "correct_answer": "B",
+  "explanation": "The number in the question serves as a starting point, and estimates move too little away from it. The direction of the error follows the anchor rather than any property of the jacket.",
+  "wrongAnswerExplanations": {
+   "A": "Ease of retrieval would not depend on which arbitrary figure the experimenter happened to name first.",
+   "C": "Framing effects turn on whether an outcome is described as a gain or a loss, and both questions describe the same purchase.",
+   "D": "The effect appears even when the figure is openly generated at random, which rules out treating it as informative."
+  },
+  "variant": true
+ },
+ {
+  "id": "7eb01142b46d55d942e746cf",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Functional fixedness",
+  "family": "Functional fixedness",
+  "difficulty": "easy",
+  "question_text": "Asked to mount a candle on a wall using a box of tacks, most participants empty the box only after a long delay, having first tried to tack the candle directly. The difficulty arises because:",
+  "choice_a": "participants persist with a strategy that worked on earlier problems.",
+  "choice_b": "participants cannot hold all the objects in working memory at once.",
+  "choice_c": "the box is represented in terms of its usual function as a container.",
+  "choice_d": "participants are anchored to the first solution that occurs to them.",
+  "correct_answer": "C",
+  "explanation": "The box is seen as what holds the tacks rather than as a platform. Fixedness on an object's customary use is what delays the solution, and it lifts once the box is seen as a surface.",
+  "wrongAnswerExplanations": {
+   "A": "Persisting with a previously successful routine is a mental set, and no earlier problems were solved in this task.",
+   "B": "Every object is in view throughout, so nothing has to be held in mind to be considered.",
+   "D": "An anchoring account would predict adjustment around a number, whereas the obstacle here is how an object is categorized."
+  },
+  "variant": true
+ },
+ {
+  "id": "adc82f30acaae20dac585ff2",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Mental set",
+  "family": "Mental set",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Six problems and then a seventh",
+   "content": "Volunteers solve a series of water-measuring problems, each of which can be solved by the same three-jar subtraction. The practised group works through six such problems before receiving a seventh that can also be solved by a single pouring. A comparison group receives the seventh problem first, with no preceding series.\n\nSolutions are scored as the three-step method, the one-step method, or no solution within four minutes.\n\nTable 1  Percentage of volunteers using each solution on the seventh problem\nPractised group:  three-step 74;  one-step 19;  no solution 7\nComparison group: three-step 11;  one-step 86;  no solution 3"
+  },
+  "question_text": "The practised group's performance on the seventh problem is best described as:",
+  "choice_a": "functional fixedness about the jars used in the task.",
+  "choice_b": "the availability of three-step solutions in long-term memory generally.",
+  "choice_c": "confirmation bias, since the students test only the hypothesis they favour.",
+  "choice_d": "a mental set carried over from the problems solved before it.",
+  "correct_answer": "D",
+  "explanation": "Repeated success with one procedure establishes a readiness to use it again, which blocks the simpler route. The set is built by the preceding problems, not by any feature of the seventh.",
+  "wrongAnswerExplanations": {
+   "A": "Fixedness concerns an object's customary use; here the jars are used normally and it is the procedure that persists.",
+   "B": "The set is produced by this session's practice rather than by any general store of three-step methods.",
+   "C": "The students are applying a solution rather than testing a hypothesis about which the evidence could speak."
+  },
+  "variant": true
+ },
+ {
+  "id": "74e73931ea7895781b63b126",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Linguistic relativity",
+  "family": "Linguistic relativity",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two vocabularies for one range of hues",
+   "content": "Speakers of two languages sort colour chips spanning the range English divides into blue and green. One language marks that range with two basic terms and the other with one. Each participant is timed deciding whether two chips shown side by side are the same or different.\n\nHalf the participants in each language group then complete twenty minutes of practice with feedback on the chips before being retested. The chips, lighting and viewing distance are identical throughout.\n\nTable 1  Mean decision time in milliseconds for chips that straddle the two-term boundary\nTwo-term language: before practice 610;  after practice 598\nOne-term language: before practice 742;  after practice 605"
+  },
+  "question_text": "Which interpretation do the results in Table 1 best support?",
+  "choice_a": "Language influences habitual categorization without fixing the limits of perception.",
+  "choice_b": "Language determines which colour differences a speaker is able to perceive at all.",
+  "choice_c": "Colour perception is wholly independent of the vocabulary a speaker uses.",
+  "choice_d": "The difference reflects unequal familiarity with the testing apparatus between groups.",
+  "correct_answer": "A",
+  "explanation": "A difference that appears without training and disappears with it points to habitual use rather than perceptual capacity. That is the weak form of linguistic relativity.",
+  "wrongAnswerExplanations": {
+   "B": "The strong version is contradicted by the training result, which restored discrimination without changing the language.",
+   "C": "This ignores the untrained difference, which shows vocabulary exerting some influence on performance.",
+   "D": "Apparatus familiarity would not be remedied by training specifically on the colour shades in question."
+  },
+  "variant": true
+ },
+ {
+  "id": "e8695481d25f5b37a1a89ae1",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Prospective memory",
+  "family": "Prospective memory",
+  "difficulty": "medium",
+  "question_text": "A patient who can describe her medication schedule in full detail still forgets to take the evening dose on most days. Her difficulty lies in:",
+  "choice_a": "semantic memory, the store of facts about the world.",
+  "choice_b": "prospective memory, remembering an intention at the right moment.",
+  "choice_c": "procedural memory, the acquisition of skills through practice.",
+  "choice_d": "working memory, the brief holding of information during a task.",
+  "correct_answer": "B",
+  "explanation": "Knowing what to do and remembering to do it at the appointed time are different functions. The second is prospective memory, and it can fail while declarative knowledge is perfect.",
+  "wrongAnswerExplanations": {
+   "A": "Her complete account of the schedule shows that the relevant facts are intact.",
+   "C": "Taking a tablet requires no skill she lacks, and she performs the action correctly when she remembers.",
+   "D": "The interval between forming the intention and acting on it is hours, far beyond what working memory maintains."
+  },
+  "variant": true
+ },
+ {
+  "id": "6b122f4c33951a4c6372f057",
+  "section": "psych-soc",
+  "unit": "Cognition & Memory",
+  "topic": "Hindsight bias",
+  "family": "Hindsight bias",
+  "difficulty": "hard",
+  "question_text": "Asked beforehand, staff put the chance of a policy succeeding at about half; told afterwards that it failed, the same staff recall having given it little chance. The most precise description of this shift is:",
+  "choice_a": "confirmation bias, with staff seeking evidence for a belief they already held.",
+  "choice_b": "the self-serving bias, with staff protecting their own competence.",
+  "choice_c": "hindsight bias, with knowledge of the outcome reshaping the remembered forecast.",
+  "choice_d": "the availability heuristic, with the failure easy to bring to mind.",
+  "correct_answer": "C",
+  "explanation": "Learning an outcome alters the memory of what was predicted before it was known. The staff are not lying about their forecast; the recalled forecast has moved toward the known result.",
+  "wrongAnswerExplanations": {
+   "A": "No search for evidence is involved, and the belief being reported is one the staff did not hold beforehand.",
+   "B": "The shift appears for outcomes the staff had no stake in, which a motive to look competent cannot explain.",
+   "D": "Ease of recall affects estimates of frequency, whereas what is misremembered here is the respondent's own earlier judgement."
+  },
+  "variant": true
+ },
+ {
+  "id": "2233163d6dc8d9ce7d4cf01f",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Weber's law",
+  "family": "Weber's law",
+  "difficulty": "medium",
+  "passage": {
+   "title": "How much heavier before it feels heavier",
+   "content": "A psychophysics class asks blindfolded volunteers to lift a standard weight and then a comparison weight and to say which is heavier. For each standard the class finds the smallest increase that volunteers detect on three quarters of trials, and records it as the difference threshold for that standard.\n\nThe weights are lifted with the same hand and in the same posture throughout, and each standard is tested in a separate session so that no volunteer compares two standards against one another.\n\nTable 1  Difference threshold by standard weight\n100 g standard, 5 g;  200 g standard, 10 g"
+  },
+  "question_text": "On the basis of Table 1, what difference threshold should the class expect for a 500 g standard?",
+  "choice_a": "5 g",
+  "choice_b": "15 g",
+  "choice_c": "25 g",
+  "choice_d": "50 g",
+  "correct_answer": "C",
+  "explanation": "Both rows give the same ratio of threshold to standard, 5/100 and 10/200, which is 0.05. Applying that proportion to 500 g gives 25 g.",
+  "wrongAnswerExplanations": {
+   "A": "This carries the 100 g standard's threshold across unchanged, treating the difference threshold as a fixed amount rather than a fixed proportion.",
+   "B": "This adds the two thresholds already measured, which has no basis in the relationship between them.",
+   "D": "This forms the fraction by dividing the 10 g threshold by the 100 g standard instead of by the 200 g standard it belongs to."
+  },
+  "variant": true
+ },
+ {
+  "id": "29d1f8b4ce859b758e6d7269",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Absolute threshold versus difference threshold",
+  "family": "Absolute threshold versus difference threshold",
+  "difficulty": "easy",
+  "passage": {
+   "title": "How much heavier before it feels heavier",
+   "content": "A psychophysics class asks blindfolded volunteers to lift a standard weight and then a comparison weight and to say which is heavier. For each standard the class finds the smallest increase that volunteers detect on three quarters of trials, and records it as the difference threshold for that standard.\n\nThe weights are lifted with the same hand and in the same posture throughout, and each standard is tested in a separate session so that no volunteer compares two standards against one another.\n\nTable 1  Difference threshold by standard weight\n100 g standard, 5 g;  200 g standard, 10 g"
+  },
+  "question_text": "Which additional measurement would give the class an absolute threshold rather than a difference threshold?",
+  "choice_a": "The smallest increase detected on half of trials from a 50 g standard.",
+  "choice_b": "The heaviest weight volunteers can lift without reporting discomfort.",
+  "choice_c": "The proportion of trials on which volunteers correctly order two equal weights.",
+  "choice_d": "The lightest weight volunteers can detect when nothing else is lifted.",
+  "correct_answer": "D",
+  "explanation": "An absolute threshold is the least stimulation detectable against no stimulus at all. A difference threshold always requires a comparison against something already present.",
+  "wrongAnswerExplanations": {
+   "A": "Any judgement made against a standard yields a difference threshold, however light the standard happens to be.",
+   "B": "This measures a tolerance limit at the upper end rather than the minimum stimulus that can be detected.",
+   "C": "Two equal weights have no difference to detect, so this records a response bias rather than any threshold."
+  },
+  "variant": true
+ },
+ {
+  "id": "75fad1126a0336b54475d442",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Computing d prime",
+  "family": "Computing d prime",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two listeners and one faint tone",
+   "content": "A hearing laboratory presents a faint tone on a randomly chosen half of 400 trials and asks the listener to report after each trial whether a tone was present. The tone's physical intensity is held constant throughout, and no feedback is given. Listener P is told only to report what she hears. Listener Q is told that each missed tone forfeits a small bonus and that false reports cost nothing.\n\nAcross the 200 signal trials listener P records 168 hits, and across the 200 silent trials she records 32 false alarms. Listener Q, tested on the same recordings, records 194 hits and 106 false alarms.\n\nTable 1  Standard normal deviate for selected proportions\n0.84, +0.99;  0.69, +0.50;  0.31, -0.50;  0.16, -0.99"
+  },
+  "question_text": "What is listener P's sensitivity, d prime, from the values in Table 1?",
+  "choice_a": "0.68",
+  "choice_b": "0.99",
+  "choice_c": "1.49",
+  "choice_d": "1.98",
+  "correct_answer": "D",
+  "explanation": "Listener P's hit rate is 168/200 = 0.84 and her false-alarm rate is 32/200 = 0.16. Subtracting their deviates, +0.99 minus -0.99, gives 1.98.",
+  "wrongAnswerExplanations": {
+   "A": "This subtracts the raw proportions rather than their standard normal deviates, which is not what d prime measures.",
+   "B": "This uses the hit rate's deviate alone and omits the false-alarm term, so it confuses sensitivity with hit rate.",
+   "C": "This reads the 0.31 row of Table 1 for the false-alarm rate, which is 0.16."
+  },
+  "variant": true
+ },
+ {
+  "id": "c0e8334c5285bb4568e7a6fd",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Response criterion",
+  "family": "Response criterion",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Two listeners and one faint tone",
+   "content": "A hearing laboratory presents a faint tone on a randomly chosen half of 400 trials and asks the listener to report after each trial whether a tone was present. The tone's physical intensity is held constant throughout, and no feedback is given. Listener P is told only to report what she hears. Listener Q is told that each missed tone forfeits a small bonus and that false reports cost nothing.\n\nAcross the 200 signal trials listener P records 168 hits, and across the 200 silent trials she records 32 false alarms. Listener Q, tested on the same recordings, records 194 hits and 106 false alarms.\n\nTable 1  Standard normal deviate for selected proportions\n0.84, +0.99;  0.69, +0.50;  0.31, -0.50;  0.16, -0.99"
+  },
+  "question_text": "Listener Q's hit rate and false-alarm rate are both far higher than listener P's. What does the comparison indicate?",
+  "choice_a": "Q adopted a more liberal criterion for reporting a tone.",
+  "choice_b": "Q's auditory sensitivity is greater than P's at this intensity.",
+  "choice_c": "Q heard a physically louder tone than P did.",
+  "choice_d": "Q was less attentive to the silent trials than P was.",
+  "correct_answer": "A",
+  "explanation": "A shift in willingness to say yes moves hits and false alarms in the same direction. Only a change in sensitivity separates them, and the penalty for misses gave Q a reason to say yes more readily.",
+  "wrongAnswerExplanations": {
+   "B": "Greater sensitivity would raise hits while lowering false alarms, whereas both of Q's rates rose together.",
+   "C": "Both listeners were tested on the same recordings at a constant intensity, so the stimulus cannot differ.",
+   "D": "Inattention would scatter responses rather than produce a consistent rise in reports on both kinds of trial."
+  },
+  "variant": true
+ },
+ {
+  "id": "876ada329ca466375cace91b",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Rod and cone duplicity",
+  "family": "Rod and cone duplicity",
+  "difficulty": "easy",
+  "question_text": "A hiker notices that a dim star disappears when she looks straight at it but reappears when she looks slightly to one side. The best explanation is that:",
+  "choice_a": "cones are absent from the peripheral retina, so only the periphery responds at night.",
+  "choice_b": "rods, which are absent from the fovea, are more sensitive to dim light than cones.",
+  "choice_c": "the optic disc lies at the fovea, creating a blind spot for direct viewing.",
+  "choice_d": "rods respond to short wavelengths only, and starlight is predominantly blue.",
+  "correct_answer": "B",
+  "explanation": "Direct viewing places the image on the rod-free fovea, where only cones are available and the light is too faint for them. A small eccentricity puts the image on rod-rich retina.",
+  "wrongAnswerExplanations": {
+   "A": "Cones are sparse in the periphery rather than absent, and their scarcity is not what makes peripheral viewing work here.",
+   "C": "The optic disc sits nasal to the fovea, and the fovea is the region of sharpest vision rather than a blind spot.",
+   "D": "Rods are broadly tuned rather than restricted to short wavelengths, and the effect holds for stars of any colour."
+  },
+  "variant": true
+ },
+ {
+  "id": "e0f5281b25e187e4e4ec9933",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Dark adaptation",
+  "family": "Dark adaptation",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Thirty minutes in the dark",
+   "content": "An observer enters a dark room after two minutes of bright light and reports, every two minutes, the dimmest test flash she can detect. Thresholds are expressed in arbitrary units, with lower numbers meaning greater sensitivity, and the test flash is presented 15 degrees from the point of fixation.\n\nA second run uses a deep red test flash of the same size at the same location, which the rod system responds to poorly.\n\nTable 1  Detection threshold by minute in the dark\nWhite flash: minute 2, 400;  minute 6, 120;  minute 10, 95;  minute 20, 22;  minute 30, 14\nRed flash:   minute 2, 410;  minute 6, 130;  minute 10, 101;  minute 20, 98;  minute 30, 97"
+  },
+  "question_text": "The continued fall in the white-flash threshold after minute 10, absent for the red flash, reflects:",
+  "choice_a": "continued dilation of the pupil, which admits progressively more light.",
+  "choice_b": "the gradual recruitment of additional cones in the peripheral retina.",
+  "choice_c": "the slower regeneration of rod photopigment after the cones have finished adapting.",
+  "choice_d": "a steady fall in the firing threshold of ganglion cells independent of the receptors.",
+  "correct_answer": "C",
+  "explanation": "The break in the curve separates two receptor systems. Cones adapt first and reach their limit, after which the slower rod pigment continues to regenerate and sensitivity improves further.",
+  "wrongAnswerExplanations": {
+   "A": "Pupillary dilation is largely complete within the first minute and cannot account for a change lasting twenty more.",
+   "B": "Cone adaptation is what the first limb reflects, and it is complete by the plateau rather than continuing after it.",
+   "D": "The time course follows pigment regeneration in the receptors, and the break in the curve marks a change of receptor class."
+  },
+  "variant": true
+ },
+ {
+  "id": "c8716666d895eadb8cd9f454",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Opponent-process theory and afterimages",
+  "family": "Opponent-process theory and afterimages",
+  "difficulty": "medium",
+  "question_text": "After staring at a green square for a minute, a viewer who looks at a white page sees a red square. Opponent-process theory explains this by holding that:",
+  "choice_a": "the green-sensitive cone type fatigues, leaving the other two cone signals unopposed.",
+  "choice_b": "green and red lights sum to white, so removing green leaves red behind.",
+  "choice_c": "green-sensitive cones in the fovea are destroyed by prolonged stimulation.",
+  "choice_d": "a channel signalling red against green fatigues toward green and rebounds toward red.",
+  "correct_answer": "D",
+  "explanation": "Opponent channels code hue as one colour against its opposite. Prolonged stimulation on one side of a channel leaves it biased toward the other when neutral light is viewed.",
+  "wrongAnswerExplanations": {
+   "A": "Cone fatigue alone predicts a loss of green sensation rather than the positive red hue that is actually seen.",
+   "B": "A white page supplies all wavelengths, so nothing has been removed from the stimulus the viewer is looking at.",
+   "C": "The afterimage fades within seconds, which no account resting on destroyed receptors would predict."
+  },
+  "variant": true
+ },
+ {
+  "id": "610f262801bd40478681e2a6",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Gestalt grouping principles",
+  "family": "Gestalt grouping principles",
+  "difficulty": "easy",
+  "question_text": "A logo made of three arcs that leave visible gaps is nonetheless seen as a single circle. The principle most directly at work is:",
+  "choice_a": "closure, in which a nearly complete figure is perceived as whole.",
+  "choice_b": "proximity, in which nearby elements are grouped together.",
+  "choice_c": "similarity, in which like elements are grouped together.",
+  "choice_d": "figure and ground, in which an object is separated from its background.",
+  "correct_answer": "A",
+  "explanation": "Closure describes the completion of a contour across a gap, which is what turns three arcs into one circle. The other principles govern which elements group, not how a boundary is filled in.",
+  "wrongAnswerExplanations": {
+   "B": "Proximity would explain grouping the arcs as a cluster, but not why the gaps between them are filled in as contour.",
+   "C": "The arcs would group by similarity whatever their arrangement, which does not yield the specific shape of a circle.",
+   "D": "Separating the logo from the page is a different step and does not account for the perceived completion of the outline."
+  },
+  "variant": true
+ },
+ {
+  "id": "103ebc5413fdaf9571ca3e8c",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Feature detectors",
+  "family": "Feature detectors",
+  "difficulty": "medium",
+  "question_text": "Recordings from early visual cortex show cells that respond vigorously to a bar at one orientation and weakly to the same bar rotated ninety degrees. These cells are best described as:",
+  "choice_a": "photoreceptors specialized for contour rather than for light.",
+  "choice_b": "feature detectors tuned to a specific property of the stimulus.",
+  "choice_c": "cells performing parallel processing of colour and motion together.",
+  "choice_d": "cells showing perceptual constancy for orientation.",
+  "correct_answer": "B",
+  "explanation": "Selective firing to one orientation and not another is the defining property of a feature detector. Such cells analyse specific attributes of an image before the whole form is assembled.",
+  "wrongAnswerExplanations": {
+   "A": "Photoreceptors lie in the retina and respond to light falling on them, not to the orientation of a form.",
+   "C": "Parallel processing describes separate streams handling different attributes at once, not selectivity within one attribute.",
+   "D": "Constancy means the percept holds steady as the stimulus changes, which is the opposite of orientation-selective firing."
+  },
+  "variant": true
+ },
+ {
+  "id": "2a5cb68dd2481cb162eb1321",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Vestibular transduction",
+  "family": "Vestibular transduction",
+  "difficulty": "medium",
+  "question_text": "A patient reports vertigo only when turning his head quickly and has no difficulty judging whether he is sitting upright. The lesion most likely involves:",
+  "choice_a": "the otolith organs, which signal the head's orientation to gravity.",
+  "choice_b": "the cochlea, which transduces the frequency of airborne sound.",
+  "choice_c": "the semicircular canals, which signal angular acceleration.",
+  "choice_d": "the optic nerve, which carries visual information about self-motion.",
+  "correct_answer": "C",
+  "explanation": "The canals respond to rotation of the head, so damage there produces symptoms that depend on turning. Judgements of static orientation rest on the otolith organs, which are intact here.",
+  "wrongAnswerExplanations": {
+   "A": "The otoliths report static tilt, and the patient judges upright without difficulty.",
+   "B": "The cochlea serves hearing, and no hearing complaint accompanies the vertigo.",
+   "D": "Visual motion cues can contribute to vertigo, but a lesion there would produce a visual field defect rather than isolated rotational symptoms."
+  },
+  "variant": true
+ },
+ {
+  "id": "635abbd8a66b7973c7b7580d",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Sound localization",
+  "family": "Sound localization",
+  "difficulty": "hard",
+  "question_text": "A listener locates a 400 Hz tone well in the horizontal plane but cannot tell whether it comes from directly in front or directly behind. The front-back confusion arises because:",
+  "choice_a": "low frequencies produce no interaural intensity difference at any angle.",
+  "choice_b": "the cochlea cannot resolve frequencies below about 500 Hz.",
+  "choice_c": "both ears lie in the same horizontal plane, so no horizontal cue exists.",
+  "choice_d": "a front and a rear source give the same interaural time difference.",
+  "correct_answer": "D",
+  "explanation": "Points in front and behind that are equally far from each ear generate identical interaural time differences. The ambiguity is geometric, which is why head movement or pinna cues are needed to resolve it.",
+  "wrongAnswerExplanations": {
+   "A": "The absence of an intensity difference at low frequencies is true but applies equally to left and right, where localization succeeded.",
+   "B": "The listener hears and localizes the tone laterally, which would be impossible if it were unresolvable.",
+   "C": "Lying in the same plane is precisely what makes horizontal cues available; it is the front-back axis that is ambiguous."
+  },
+  "variant": true
+ },
+ {
+  "id": "fd1c36df0d1993cfaf291e17",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Place theory of pitch",
+  "family": "Place theory of pitch",
+  "difficulty": "hard",
+  "question_text": "An implant stimulating only the apical end of the cochlea produces sensations of low pitch regardless of the stimulation rate. This result supports which account of pitch?",
+  "choice_a": "Place coding, in which pitch depends on which part of the basilar membrane is active.",
+  "choice_b": "Frequency coding, in which pitch depends on the rate of neural firing.",
+  "choice_c": "Volley coding, in which groups of neurons alternate to follow high frequencies.",
+  "choice_d": "Opponent coding, in which high and low pitch are signalled by one channel.",
+  "correct_answer": "A",
+  "explanation": "Pitch tracked the cochlear location stimulated and ignored the rate, which is what place coding predicts. Apical regions respond to low frequencies in normal hearing.",
+  "wrongAnswerExplanations": {
+   "B": "Rate was varied and pitch did not follow it, which is the observation a rate account would need.",
+   "C": "Volleying is a way of extending rate coding, so it makes the same prediction that the result contradicts.",
+   "D": "Pitch is not organized into opposing pairs the way hue is, and no such channel is implied by the finding."
+  },
+  "variant": true
+ },
+ {
+  "id": "06d39deeefd93036d685c732",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Size constancy",
+  "family": "Size constancy",
+  "difficulty": "medium",
+  "question_text": "A person walking away halves the size of the image she casts on the retina, yet an observer reports no change in her height. The observer's judgement depends most directly on:",
+  "choice_a": "adapting to the retinal image over the seconds the person is walking.",
+  "choice_b": "scaling retinal size by perceived distance.",
+  "choice_c": "the retinal image remaining constant because the lens accommodates.",
+  "choice_d": "grouping the person with other objects of known height nearby.",
+  "correct_answer": "B",
+  "explanation": "Perceived size is the retinal size interpreted in the light of how far away the object appears. When distance information grows in step with the shrinking image, the perceived height holds steady.",
+  "wrongAnswerExplanations": {
+   "A": "Adaptation reduces responsiveness to an unchanging stimulus and does not supply a judgement of physical size.",
+   "C": "Accommodation keeps the image in focus; it does not hold the image's size fixed as distance changes.",
+   "D": "Comparison objects can help, but constancy persists on a bare surface where no such objects are available."
+  },
+  "variant": true
+ },
+ {
+  "id": "c82f62d82df11d3ab6588ae8",
+  "section": "psych-soc",
+  "unit": "Sensation & Perception",
+  "topic": "Apparent motion",
+  "family": "Apparent motion",
+  "difficulty": "easy",
+  "passage": {
+   "title": "Two lamps and an interval",
+   "content": "Two small lamps 3 cm apart are flashed in alternation inside a darkened booth, and observers report what they see. The interval between the offset of one lamp and the onset of the other is varied across blocks, and observers fixate a central mark throughout, monitored by an eye tracker that discards trials containing eye movements.\n\nObservers choose among three descriptions after each block: two lamps flashing together, one lamp moving between two positions, or two lamps flashing in turn.\n\nTable 1  Percentage of observers reporting movement\nInterval 10 ms, 6;  interval 60 ms, 88;  interval 200 ms, 9"
+  },
+  "question_text": "The reports at the 60 ms interval show that:",
+  "choice_a": "the retina integrates light over time, so the two lamps fuse into one steady image.",
+  "choice_b": "the lamps are grouped by similarity because they are identical in brightness.",
+  "choice_c": "motion can be perceived where no object has moved across the retina.",
+  "choice_d": "the observer's eyes track between the lamps, which displaces the retinal image.",
+  "correct_answer": "C",
+  "explanation": "Nothing traverses the space between the lamps, yet movement is seen. The percept is constructed from the timing and spacing of two discrete events rather than read off from the stimulus.",
+  "wrongAnswerExplanations": {
+   "A": "Temporal integration would yield a single stationary blur, not movement between two positions.",
+   "B": "Grouping by similarity would make the lamps a pair, which does not produce the impression of travel between them.",
+   "D": "The illusion persists under steady fixation, so eye movements cannot be what creates it."
+  },
+  "variant": true
+ },
+ {
+  "id": "55480c0ef9580cfe8a8f8931",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "James-Lange theory",
+  "family": "James-Lange theory",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A blocked heart and a frightening film",
+   "content": "An investigator recruits ninety adults and assigns them at random to three groups of thirty. Forty minutes before testing, one group receives a drug that blunts peripheral sympathetic responses, a second receives an inert capsule, and a third receives the same drug together with a written explanation that it will make the heart feel calm. All three groups then watch the same four-minute film of a near-collision on a mountain road.\n\nHeart rate is recorded continuously and participants rate their fear on a 0 to 100 scale immediately after the film. Groups did not differ in resting heart rate or in reported fear of heights before the session.\n\nTable 1  Mean peak heart rate (beats per minute) and mean fear rating\nInert capsule:          heart rate 98, fear 62\nDrug, no explanation:   heart rate 74, fear 44\nDrug plus explanation:  heart rate 73, fear 58"
+  },
+  "question_text": "The comparison between the inert capsule group and the drug group with no explanation is most consistent with which claim?",
+  "choice_a": "Bodily arousal and the emotion arise independently from a single thalamic relay.",
+  "choice_b": "Emotion requires only a cognitive appraisal of the situation as dangerous.",
+  "choice_c": "The bodily response follows the emotion and plays no part in producing it.",
+  "choice_d": "Perceiving bodily arousal contributes to the intensity of the emotion felt.",
+  "correct_answer": "D",
+  "explanation": "The two groups saw the same film and differed only in peripheral arousal, and the group with the lower heart rate reported less fear. That the felt intensity tracks the bodily response is the core of the James-Lange position.",
+  "wrongAnswerExplanations": {
+   "A": "An independent-channels account predicts that blunting the body leaves the feeling untouched, yet fear ratings fell with heart rate.",
+   "B": "Appraisal of the film was the same in both groups, so appraisal alone cannot explain the difference in reported fear.",
+   "C": "This reverses the order the data support, since the manipulation acted on the body and the feeling changed with it."
+  },
+  "variant": true
+ },
+ {
+  "id": "0d575edd5ab5f4c35c545dc8",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Two-factor theory of emotion",
+  "family": "Two-factor theory of emotion",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A blocked heart and a frightening film",
+   "content": "An investigator recruits ninety adults and assigns them at random to three groups of thirty. Forty minutes before testing, one group receives a drug that blunts peripheral sympathetic responses, a second receives an inert capsule, and a third receives the same drug together with a written explanation that it will make the heart feel calm. All three groups then watch the same four-minute film of a near-collision on a mountain road.\n\nHeart rate is recorded continuously and participants rate their fear on a 0 to 100 scale immediately after the film. Groups did not differ in resting heart rate or in reported fear of heights before the session.\n\nTable 1  Mean peak heart rate (beats per minute) and mean fear rating\nInert capsule:          heart rate 98, fear 62\nDrug, no explanation:   heart rate 74, fear 44\nDrug plus explanation:  heart rate 73, fear 58"
+  },
+  "question_text": "The two drug groups had nearly identical heart rates but differed by fourteen points in reported fear. Which theory best accommodates that result?",
+  "choice_a": "Two-factor theory, in which arousal is interpreted in light of available explanations.",
+  "choice_b": "James-Lange theory, in which the pattern of bodily change specifies the emotion.",
+  "choice_c": "Cannon-Bard theory, in which bodily and emotional responses occur simultaneously and separately.",
+  "choice_d": "Drive reduction theory, in which arousal motivates behaviour that restores balance.",
+  "correct_answer": "A",
+  "explanation": "With arousal held nearly constant, the group that could attribute its calm body to the capsule did not read that calm as evidence of being unafraid, and rated fear close to the control group. What separates the two drug groups is the explanation available for the bodily state, not the state itself.",
+  "wrongAnswerExplanations": {
+   "B": "The two groups' bodily change was nearly identical, so a theory keyed to the body alone predicts the same feeling in both.",
+   "C": "Simultaneous independent responses offer no mechanism by which an explanation given beforehand could alter the feeling.",
+   "D": "Drive reduction concerns what an organism does to relieve a need state rather than how an emotion is labelled."
+  },
+  "variant": true
+ },
+ {
+  "id": "6217b92a09b33ac7016b2c0f",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Drive reduction and homeostasis",
+  "family": "Drive reduction and homeostasis",
+  "difficulty": "easy",
+  "question_text": "A rat deprived of water drinks until its body fluid returns to its usual concentration and then stops. Drive reduction theory explains the drinking by holding that:",
+  "choice_a": "the taste of water is rewarding, which draws the animal toward it.",
+  "choice_b": "a departure from the body's set point creates a state that behaviour acts to relieve.",
+  "choice_c": "drinking has been paired with the relief of thirst and is now a conditioned response.",
+  "choice_d": "arousal rises until it reaches the animal's preferred level of stimulation.",
+  "correct_answer": "B",
+  "explanation": "A need produces a drive, and the behaviour that lowers the drive is maintained. Stopping at the set point is what makes this a homeostatic account rather than an incentive one.",
+  "wrongAnswerExplanations": {
+   "A": "That is an incentive account, which locates the pull in the stimulus rather than in an internal deficit.",
+   "C": "Drinking is an operant performed to relieve the state, and a thirsty animal with no such history still drinks.",
+   "D": "Optimal arousal theory concerns stimulation for its own sake and does not require any physiological deficit."
+  },
+  "variant": true
+ },
+ {
+  "id": "029e7144372254e405e6ee85",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Maslow's hierarchy of needs",
+  "family": "Maslow's hierarchy of needs",
+  "difficulty": "easy",
+  "question_text": "A displaced family living in temporary shelter postpones plans for education and career until housing is secured. Maslow's hierarchy would describe this as:",
+  "choice_a": "physiological needs being satisfied before any safety need can be felt.",
+  "choice_b": "belongingness needs being abandoned once safety is threatened.",
+  "choice_c": "lower needs taking precedence over needs for esteem and self-actualization.",
+  "choice_d": "the hierarchy being inverted under conditions of deprivation.",
+  "correct_answer": "C",
+  "explanation": "Maslow held that needs are pursued roughly in order, with the more basic satisfied before attention turns upward. Deferring education while housing is unsettled is the ordering working as described.",
+  "wrongAnswerExplanations": {
+   "A": "Housing is a safety need rather than a physiological one, and safety sits above the physiological level in the hierarchy.",
+   "B": "Belongingness is not abandoned in the account; it is deferred along with the levels above it, and the family remains together.",
+   "D": "The family's behaviour follows the ordinary ordering rather than reversing it, since the more basic need is pursued first."
+  },
+  "variant": true
+ },
+ {
+  "id": "03d5e8ded6d4b55c07e6d889",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Self-determination theory",
+  "family": "Self-determination theory",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Three things residents were asked about",
+   "content": "A teaching hospital surveys 240 residents twice a year apart. The survey measures, on separate scales, how far residents choose their own clinical work, how capable they feel at it, and how close they feel to colleagues, alongside a measure of engagement with the work itself.\n\nScales run from 0 to 50, and the engagement measure was completed before the other three in every administration. Response rates were above 90 percent in both years.\n\nTable 1  Mean scores by department\nDepartment with highest engagement (41): choice 38;  capability 40;  closeness 37\nDepartment with lowest engagement (22):  choice 14;  capability 33;  closeness 19"
+  },
+  "question_text": "The three scales other than engagement correspond most closely to which set of needs?",
+  "choice_a": "autonomy, achievement and affiliation.",
+  "choice_b": "safety, esteem and belongingness.",
+  "choice_c": "expectancy, instrumentality and valence.",
+  "choice_d": "autonomy, competence and relatedness.",
+  "correct_answer": "D",
+  "explanation": "The theory proposes three basic psychological needs whose satisfaction supports intrinsic motivation: acting from one's own choices, feeling effective, and being connected to others.",
+  "wrongAnswerExplanations": {
+   "A": "Achievement and affiliation belong to a needs taxonomy built around motives for accomplishment and company, not to this theory.",
+   "B": "These are levels of Maslow's hierarchy, which orders needs by priority rather than naming conditions for intrinsic motivation.",
+   "C": "These are the components of an expectancy account of work motivation, which concerns the calculation behind effort."
+  },
+  "variant": true
+ },
+ {
+  "id": "b0b9537e3ee42363ffbd969c",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Opponent-process theory of acquired motivation",
+  "family": "Opponent-process theory of acquired motivation",
+  "difficulty": "hard",
+  "question_text": "A novice skydiver reports terror during the jump and mild relief afterwards; an experienced jumper reports little fear during the jump and intense elation afterwards. Opponent-process theory accounts for this by holding that:",
+  "choice_a": "the after-reaction strengthens with repetition while the initial reaction weakens.",
+  "choice_b": "the initial reaction strengthens with repetition while the after-reaction weakens.",
+  "choice_c": "repeated exposure extinguishes the fear because no harm follows the jump.",
+  "choice_d": "arousal is relabelled as excitement once the jumper learns the activity is safe.",
+  "correct_answer": "A",
+  "explanation": "Each emotional state is said to trigger an opposing process that is slower to begin and slower to end. With repetition the opponent process grows and the original reaction shrinks, which inverts the overall experience.",
+  "wrongAnswerExplanations": {
+   "B": "This reverses both halves of the account and cannot explain an experienced jumper's growing elation.",
+   "C": "Extinction would leave the jump emotionally neutral rather than producing an intensified positive state afterwards.",
+   "D": "Relabelling would alter the feeling during the jump rather than produce a reaction that outlasts it and grows over years."
+  },
+  "variant": true
+ },
+ {
+  "id": "7f87e994d3fe2bdb2f2cdb63",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Approach-avoidance conflict",
+  "family": "Approach-avoidance conflict",
+  "difficulty": "medium",
+  "question_text": "A student offered a competitive fellowship abroad both wants the position and dreads leaving home, and her indecision grows as the deadline nears. This situation is best classified as:",
+  "choice_a": "an approach-approach conflict between two attractive options.",
+  "choice_b": "an approach-avoidance conflict over a single goal.",
+  "choice_c": "an avoidance-avoidance conflict between two unwelcome options.",
+  "choice_d": "a double approach-avoidance conflict between two mixed options.",
+  "correct_answer": "B",
+  "explanation": "A single goal carries both attraction and aversion, which is the defining structure of approach-avoidance. The sharpening of conflict as the moment nears reflects the steeper gradient of avoidance.",
+  "wrongAnswerExplanations": {
+   "A": "There is one option here, and part of what she feels about it is aversive rather than attractive.",
+   "C": "Staying home is not described as unwelcome, and the fellowship carries a strong attraction.",
+   "D": "A double conflict requires two distinct options each with its own good and bad features, and only one offer is on the table."
+  },
+  "variant": true
+ },
+ {
+  "id": "fc6fb80e521a9846d7e8af6f",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Defense mechanisms",
+  "family": "Defense mechanisms",
+  "difficulty": "medium",
+  "question_text": "A man who resents his supervisor becomes conspicuously deferential and praises him at every opportunity. In psychoanalytic terms this is best described as:",
+  "choice_a": "projection, attributing the unacceptable impulse to another person.",
+  "choice_b": "displacement, redirecting the impulse toward a safer target.",
+  "choice_c": "reaction formation, expressing the opposite of an unacceptable impulse.",
+  "choice_d": "rationalization, supplying an acceptable reason for the impulse.",
+  "correct_answer": "C",
+  "explanation": "The impulse is replaced in behaviour by its opposite, and the replacement is overdone. That exaggeration is the mark of reaction formation rather than a redirection or a reattribution.",
+  "wrongAnswerExplanations": {
+   "A": "Projection would show as a conviction that the supervisor resents him, not as exaggerated praise of the supervisor.",
+   "B": "Displacement would move the resentment onto someone else, whereas the behaviour here is aimed at its original object.",
+   "D": "Rationalization offers a justification rather than a behavioural reversal, and no explanation is being advanced."
+  },
+  "variant": true
+ },
+ {
+  "id": "1a2e182df10e55cb09727542",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Freud's structural model",
+  "family": "Freud's structural model",
+  "difficulty": "easy",
+  "question_text": "A dieter reaches for a cake, pauses on recalling her resolution, and finally eats a small portion at the end of the meal. In Freud's structural model, the compromise is attributed to:",
+  "choice_a": "the id overcoming the restraints imposed by the superego.",
+  "choice_b": "the superego suppressing the impulse by means of guilt.",
+  "choice_c": "the preconscious bringing the resolution into awareness.",
+  "choice_d": "the ego mediating between the demands of the id and the superego.",
+  "correct_answer": "D",
+  "explanation": "The ego is the structure charged with finding a workable path between impulse and prohibition. A partial satisfaction delayed to a more acceptable moment is exactly that kind of settlement.",
+  "wrongAnswerExplanations": {
+   "A": "An unopposed impulse would predict eating the cake at once, not a negotiated portion at the end of the meal.",
+   "B": "A superego victory would be shown by refusing the cake, and some of it was eaten.",
+   "C": "The preconscious names where material is stored before recall rather than a structure that resolves competing demands."
+  },
+  "variant": true
+ },
+ {
+  "id": "5b8ebec366efc8c7efbea314",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Unconditional positive regard",
+  "family": "Unconditional positive regard",
+  "difficulty": "easy",
+  "question_text": "A counsellor who disagrees with a client's decision continues to convey acceptance of the client as a person. In humanistic terms this stance is:",
+  "choice_a": "unconditional positive regard, which separates acceptance from approval of conduct.",
+  "choice_b": "empathy, which is the accurate understanding of the client's own perspective.",
+  "choice_c": "congruence, which is the counsellor's genuineness in the relationship.",
+  "choice_d": "conditional regard, in which acceptance depends on meeting the counsellor's standards.",
+  "correct_answer": "A",
+  "explanation": "Acceptance of the person is maintained independently of agreement with what the person does. Keeping those apart is what makes the regard unconditional.",
+  "wrongAnswerExplanations": {
+   "B": "Empathy concerns grasping the client's viewpoint, which is a distinct condition from accepting the client regardless of conduct.",
+   "C": "Congruence refers to the counsellor being authentic rather than to how the client is valued.",
+   "D": "This names the opposite stance, and the counsellor's acceptance here survives disagreement."
+  },
+  "variant": true
+ },
+ {
+  "id": "c40cdc12422469cb6141562d",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Reciprocal determinism",
+  "family": "Reciprocal determinism",
+  "difficulty": "medium",
+  "question_text": "A sociable student seeks out noisy study groups, the groups keep her talking, and talking makes her more confident in company. The social-cognitive account of personality describes this cycle as:",
+  "choice_a": "the situation overriding dispositions, as a strict situationist account holds.",
+  "choice_b": "reciprocal determinism among the person, her behaviour and her environment.",
+  "choice_c": "a trait expressing itself consistently across unrelated situations.",
+  "choice_d": "self-actualization expressed through a growing sense of competence.",
+  "correct_answer": "B",
+  "explanation": "Person, behaviour and environment each influence the other two, so a disposition can create the very conditions that strengthen it. That three-way influence is what the term designates.",
+  "wrongAnswerExplanations": {
+   "A": "A situationist account denies a causal role to the person, and here her disposition selects the environment in the first place.",
+   "C": "A trait account treats the environment as a passive setting rather than as something the person shapes and is shaped by.",
+   "D": "Self-actualization is a humanistic growth motive, and it names no mutual influence among behaviour and surroundings."
+  },
+  "variant": true
+ },
+ {
+  "id": "006fe8a8c2fa722139e132e8",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Locus of control",
+  "family": "Locus of control",
+  "difficulty": "medium",
+  "question_text": "A patient who attributes her recovery to following the regimen closely, and a relapse to not following it, is best described as holding:",
+  "choice_a": "an external locus of control, since outcomes are credited to the regimen.",
+  "choice_b": "high self-efficacy for adherence, which concerns confidence in her capability.",
+  "choice_c": "an internal locus of control for her health outcomes.",
+  "choice_d": "a self-serving bias, since she takes credit for the good outcome.",
+  "correct_answer": "C",
+  "explanation": "Outcomes are explained by her own conduct in both the favourable and the unfavourable case. Consistent internal attribution of both is the defining pattern.",
+  "wrongAnswerExplanations": {
+   "A": "The regimen is something she carries out herself, so crediting it places control within her own action rather than outside it.",
+   "B": "Self-efficacy is a belief about whether she can perform the behaviour, which is a different belief from where outcomes come from.",
+   "D": "A self-serving bias requires crediting success inwardly and failure outwardly, and she accepts responsibility for both."
+  },
+  "variant": true
+ },
+ {
+  "id": "64f155b0c178b27ed131fcf1",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Behavioral inhibition as temperament",
+  "family": "Behavioral inhibition as temperament",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Shy at two, anxious at fifteen",
+   "content": "Four hundred toddlers are observed at twenty-two months in a standard laboratory session containing unfamiliar toys, an unfamiliar adult and a brief separation. Children in the highest fifth of the withdrawal distribution are classified as inhibited, and the remainder as not inhibited.\n\nAt fifteen years, a clinician who had no access to the toddler classification interviewed every participant who could be traced. Of the original sample, 362 were traced and interviewed.\n\nTable 1  Adolescents meeting criteria for social anxiety disorder\nInhibited at 22 months:     19 of 71\nNot inhibited at 22 months: 17 of 291"
+  },
+  "question_text": "Which inference does Table 1 best support?",
+  "choice_a": "Behavioral inhibition in toddlers is an early form of social anxiety disorder.",
+  "choice_b": "Social anxiety in adolescence is caused by the avoidance the toddlers practised.",
+  "choice_c": "Temperament in the second year is unrelated to later adjustment.",
+  "choice_d": "An early temperament raises the risk of a later disorder without determining it.",
+  "correct_answer": "D",
+  "explanation": "Nineteen of 71 inhibited toddlers met criteria against 17 of 291 of the rest: a raised but far from universal risk, which is what a predisposing temperament looks like.",
+  "wrongAnswerExplanations": {
+   "A": "Fewer than a third of the inhibited toddlers met criteria at fifteen, which is incompatible with treating the temperament as the same condition.",
+   "B": "A learning account cannot be separated from the temperament by this design, which did not manipulate avoidance.",
+   "C": "The raised rate among inhibited toddlers is a relation, even though it falls well short of a certainty."
+  },
+  "variant": true
+ },
+ {
+  "id": "5c4f67cee60e629359697cfe",
+  "section": "psych-soc",
+  "unit": "Emotion, Motivation, Personality",
+  "topic": "Display rules",
+  "family": "Display rules",
+  "difficulty": "medium",
+  "passage": {
+   "title": "The same faces in two countries",
+   "content": "Two hundred adults in each of two countries view the same photographs of posed facial expressions and name the emotion each shows. Each participant then watches a mildly disgusting film twice: once alone, and once seated beside an older confederate introduced as a senior member of staff.\n\nFacial movement is scored from video by coders in a third country who do not know which viewing condition a clip comes from, and who were trained to a common standard.\n\nTable 1  Recognition accuracy for anger, and expressive movement during the film\nCountry 1: recognition 83 percent;  alone 46;  with senior staff 39\nCountry 2: recognition 81 percent;  alone 44;  with senior staff 11"
+  },
+  "question_text": "Taken together, the two measures in Table 1 suggest that:",
+  "choice_a": "recognition of expressions is shared while their display is culturally regulated.",
+  "choice_b": "recognition and display are both learned from the conventions of the surrounding culture.",
+  "choice_c": "recognition and display are both biologically fixed within the species.",
+  "choice_d": "the two countries differ in which emotions their members actually experience.",
+  "correct_answer": "A",
+  "explanation": "Recognition accuracy is close to equal while expression before senior staff differs by a factor of three. Display rules operate on what is shown without altering how well an expression is read.",
+  "wrongAnswerExplanations": {
+   "B": "Similar recognition rates across the two countries argue against recognition being locally learned.",
+   "C": "A fixed account cannot accommodate the large difference in expressive movement before a senior colleague.",
+   "D": "Nothing in the design measures experience; what differs is how much expression appears in the presence of a senior colleague."
+  },
+  "variant": true
+ },
+ {
+  "id": "006b7b8d5745e6602fe8529b",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Major depressive versus persistent depressive disorder",
+  "family": "Major depressive versus persistent depressive disorder",
+  "difficulty": "medium",
+  "question_text": "A man describes three years of continuously low mood with poor appetite and low energy, never severe enough to stop him working and never fully remitting. The diagnosis that best fits is:",
+  "choice_a": "major depressive disorder, given the duration of the low mood.",
+  "choice_b": "persistent depressive disorder, given the chronic course at a lower intensity.",
+  "choice_c": "bipolar II disorder, given the long period of altered mood.",
+  "choice_d": "adjustment disorder with depressed mood, given the functional preservation.",
+  "correct_answer": "B",
+  "explanation": "A depressed mood present on most days for at least two years, with associated symptoms but without the severity of a full episode, is the chronic presentation the diagnosis of persistent depressive disorder was created to capture.",
+  "wrongAnswerExplanations": {
+   "A": "A major depressive episode is defined by a two-week period of marked severity, and the picture here is chronic rather than episodic.",
+   "C": "Bipolar II requires at least one hypomanic episode, and no period of elevated mood is described.",
+   "D": "An adjustment disorder follows an identified stressor and resolves within months, neither of which fits a three-year course."
+  },
+  "variant": true
+ },
+ {
+  "id": "53adec5c9ff579677791e3dc",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Bipolar I versus bipolar II",
+  "family": "Bipolar I versus bipolar II",
+  "difficulty": "medium",
+  "question_text": "A woman reports four-day periods of reduced sleep, rapid speech and unusual productivity noticed by colleagues, which have never required admission or caused serious impairment, alternating with major depressive episodes. The best diagnosis is:",
+  "choice_a": "bipolar I disorder, since episodes of elevated mood have occurred.",
+  "choice_b": "cyclothymic disorder, since mood has fluctuated over an extended period.",
+  "choice_c": "bipolar II disorder, with hypomanic and major depressive episodes.",
+  "choice_d": "major depressive disorder with mixed features, since the depression predominates.",
+  "correct_answer": "C",
+  "explanation": "Hypomania is distinguished from mania by the absence of marked impairment, psychosis or admission, while still being an observable change. Hypomania together with full depressive episodes defines bipolar II.",
+  "wrongAnswerExplanations": {
+   "A": "Bipolar I requires a manic episode marked by severe impairment, psychosis or hospitalization, none of which is present.",
+   "B": "Cyclothymia requires that the depressive periods fall short of a full major depressive episode, which hers do not.",
+   "D": "Mixed features occur within a depressive episode, whereas these elevated periods are discrete and separate from the depressions."
+  },
+  "variant": true
+ },
+ {
+  "id": "2ca64dc657fe1df81799aef9",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Generalized anxiety versus specific phobia",
+  "family": "Generalized anxiety versus specific phobia",
+  "difficulty": "easy",
+  "question_text": "One patient worries most days about finances, health and work and finds the worry hard to control; another is calm except when a dog is near. The clearest difference between these presentations is:",
+  "choice_a": "whether the anxiety is accompanied by physical symptoms of arousal.",
+  "choice_b": "whether the person recognizes the anxiety as excessive.",
+  "choice_c": "whether the anxiety arrives in discrete attacks reaching a peak within minutes.",
+  "choice_d": "whether the anxiety attaches to a particular object or ranges across domains.",
+  "correct_answer": "D",
+  "explanation": "Generalized anxiety is defined by worry spread across several domains and difficult to control. A specific phobia is circumscribed, with anxiety confined to one object or situation.",
+  "wrongAnswerExplanations": {
+   "A": "Both presentations involve autonomic arousal, so its presence does not separate them.",
+   "B": "Insight into the anxiety being out of proportion is common to both and is not the distinguishing feature.",
+   "C": "Discrete surges peaking within minutes describe panic attacks, which neither patient is reported to have."
+  },
+  "variant": true
+ },
+ {
+  "id": "c358746f865df69e98b02d06",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "PTSD symptom clusters",
+  "family": "PTSD symptom clusters",
+  "difficulty": "medium",
+  "question_text": "Six months after a serious crash, a driver reports nightmares of the event, avoids the motorway, startles at horns and feels detached from her family. Which cluster does the detachment belong to?",
+  "choice_a": "Negative alterations in mood and cognition.",
+  "choice_b": "Intrusion, which covers the unwanted re-experiencing of the event.",
+  "choice_c": "Avoidance, which covers the effortful evasion of reminders.",
+  "choice_d": "Arousal and reactivity, which covers startle and hypervigilance.",
+  "correct_answer": "A",
+  "explanation": "Feeling estranged from others sits in the cluster covering persistent negative beliefs and emotional states. The other three symptoms described map onto intrusion, avoidance and arousal respectively.",
+  "wrongAnswerExplanations": {
+   "B": "Intrusion is represented here by the nightmares; detachment involves no re-experiencing of the crash.",
+   "C": "Avoidance is represented by staying off the motorway, and detachment is not an effortful evasion of a reminder.",
+   "D": "Arousal is represented by the startle to horns, which is a reactive symptom rather than a change in emotional range."
+  },
+  "variant": true
+ },
+ {
+  "id": "baebe94c30e5870d84f7dd71",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Positive and negative symptoms of schizophrenia",
+  "family": "Positive and negative symptoms of schizophrenia",
+  "difficulty": "easy",
+  "question_text": "Which pair of features of schizophrenia are both classified as negative symptoms?",
+  "choice_a": "Auditory hallucinations and flattened affect.",
+  "choice_b": "Flattened affect and poverty of speech.",
+  "choice_c": "Disorganized speech and poverty of speech.",
+  "choice_d": "Delusions of reference and social withdrawal.",
+  "correct_answer": "B",
+  "explanation": "Negative symptoms are deficits in normal functioning, such as reduced emotional expression and reduced speech output. Positive symptoms are additions such as hallucinations, delusions and disorganization.",
+  "wrongAnswerExplanations": {
+   "A": "Hallucinations are an addition to normal experience and so count as positive, which mixes the two classes.",
+   "C": "Disorganized speech is an excess and a distortion of normal function, placing it among the positive symptoms.",
+   "D": "Delusions are positive symptoms, so this pair also crosses the boundary between the two classes."
+  },
+  "variant": true
+ },
+ {
+  "id": "24992f78d2702abc0d366443",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Diathesis-stress model",
+  "family": "Diathesis-stress model",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Two kinds of twin and one diagnosis",
+   "content": "A national register identifies twin pairs in which at least one member has received a diagnosis of a severe psychotic illness. Investigators follow 100 monozygotic pairs and 100 dizygotic same-sex pairs, all reared together, and record whether the second twin has also received the diagnosis by age forty. Diagnoses were made by clinicians who were not told whether a co-twin was affected.\n\nThe investigators also interview every pair about adversity before age sixteen, scored from a standard checklist, and divide pairs into higher and lower adversity halves.\n\nTable 1  Pairs in which both twins received the diagnosis, out of 100\nMonozygotic: 44\nDizygotic:   12\nTable 2  Concordant monozygotic pairs by childhood adversity, out of 50 pairs in each half\nHigher adversity, 29;  lower adversity, 15"
+  },
+  "question_text": "Taken together, Table 1 and Table 2 best support which model of the illness?",
+  "choice_a": "A purely genetic model, since monozygotic concordance far exceeds dizygotic concordance.",
+  "choice_b": "A purely environmental model, since adversity divides the concordant pairs.",
+  "choice_c": "A diathesis-stress model, in which inherited liability and adversity both contribute.",
+  "choice_d": "A single-gene dominant model, since about half the monozygotic pairs are concordant.",
+  "correct_answer": "C",
+  "explanation": "The zygosity difference in Table 1 points to inherited liability, while the adversity difference in Table 2 shows that liability alone does not settle the outcome. Both contributions together are what the diathesis-stress model asserts.",
+  "wrongAnswerExplanations": {
+   "A": "A purely genetic model cannot accommodate the difference between the higher and lower adversity halves within identical pairs.",
+   "B": "A purely environmental model cannot accommodate concordance being several times higher in monozygotic than in dizygotic pairs.",
+   "D": "A dominant single gene would make identical pairs essentially fully concordant, rather than leaving most of them discordant."
+  },
+  "variant": true
+ },
+ {
+  "id": "2b9e3ecb0593c7147c9122c1",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Twin concordance ratio",
+  "family": "Twin concordance ratio",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two kinds of twin and one diagnosis",
+   "content": "A national register identifies twin pairs in which at least one member has received a diagnosis of a severe psychotic illness. Investigators follow 100 monozygotic pairs and 100 dizygotic same-sex pairs, all reared together, and record whether the second twin has also received the diagnosis by age forty. Diagnoses were made by clinicians who were not told whether a co-twin was affected.\n\nThe investigators also interview every pair about adversity before age sixteen, scored from a standard checklist, and divide pairs into higher and lower adversity halves.\n\nTable 1  Pairs in which both twins received the diagnosis, out of 100\nMonozygotic: 44\nDizygotic:   12\nTable 2  Concordant monozygotic pairs by childhood adversity, out of 50 pairs in each half\nHigher adversity, 29;  lower adversity, 15"
+  },
+  "question_text": "By what factor does monozygotic concordance in Table 1 exceed dizygotic concordance?",
+  "choice_a": "0.3",
+  "choice_b": "1.4",
+  "choice_c": "3.7",
+  "choice_d": "32",
+  "correct_answer": "C",
+  "explanation": "Both groups contain 100 pairs, so the concordance figures can be compared directly: 44 divided by 12 is 3.7. A difference of 32 pairs is not a factor.",
+  "wrongAnswerExplanations": {
+   "A": "This divides the dizygotic figure by the monozygotic figure, inverting the comparison the question asks for.",
+   "B": "This divides the monozygotic figure by the difference between the two groups, 32, rather than by the dizygotic figure.",
+   "D": "This is the difference between the two concordance figures in pairs, which answers how much larger rather than how many times larger."
+  },
+  "variant": true
+ },
+ {
+  "id": "57f87e9dd0b1bff31efe83f1",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Dissociative identity versus depersonalization",
+  "family": "Dissociative identity versus depersonalization",
+  "difficulty": "medium",
+  "question_text": "A patient describes watching herself from outside her body during stressful meetings while knowing the experience is not real, with no gaps in her memory. The best diagnosis is:",
+  "choice_a": "dissociative identity disorder, given the sense of being outside herself.",
+  "choice_b": "dissociative amnesia, given the dissociative quality of the episodes.",
+  "choice_c": "a brief psychotic episode, given the unusual quality of the experience.",
+  "choice_d": "depersonalization-derealization disorder, with intact reality testing.",
+  "correct_answer": "D",
+  "explanation": "Detachment from one's own body or surroundings, with the person aware that the experience is a distortion, defines depersonalization-derealization. No identity alteration or memory loss is present.",
+  "wrongAnswerExplanations": {
+   "A": "That diagnosis requires two or more distinct identity states with associated memory gaps, and her memory is continuous.",
+   "B": "Dissociative amnesia is defined by an inability to recall important personal information, which she does not report.",
+   "C": "She knows the experience is not real, and preserved reality testing is what separates dissociation from psychosis here."
+  },
+  "variant": true
+ },
+ {
+  "id": "51d18d148cf35c1610d344f0",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Somatic symptom versus illness anxiety disorder",
+  "family": "Somatic symptom versus illness anxiety disorder",
+  "difficulty": "medium",
+  "question_text": "A man with no significant physical symptoms spends hours each week checking for signs of cancer and seeking reassurance after a normal scan. The diagnosis that fits best is:",
+  "choice_a": "illness anxiety disorder, in which the fear is present without substantial symptoms.",
+  "choice_b": "somatic symptom disorder, given the disproportionate preoccupation with health.",
+  "choice_c": "functional neurological symptom disorder, given the absence of organic findings.",
+  "choice_d": "generalized anxiety disorder, given the time spent worrying.",
+  "correct_answer": "A",
+  "explanation": "Illness anxiety disorder covers preoccupation with having or acquiring a serious illness when somatic symptoms are absent or mild. The presence of distressing symptoms is what moves a case to somatic symptom disorder.",
+  "wrongAnswerExplanations": {
+   "B": "Somatic symptom disorder requires distressing bodily symptoms, and he reports essentially none.",
+   "C": "That diagnosis requires neurological symptoms such as weakness or non-epileptic seizures, which are absent.",
+   "D": "His worry is confined to illness rather than spread across several domains, which generalized anxiety requires."
+  },
+  "variant": true
+ },
+ {
+  "id": "845f01d64b0db6b20e169b4b",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Anorexia nervosa versus bulimia nervosa",
+  "family": "Anorexia nervosa versus bulimia nervosa",
+  "difficulty": "easy",
+  "question_text": "Which feature most reliably distinguishes anorexia nervosa from bulimia nervosa?",
+  "choice_a": "The presence of recurrent episodes of binge eating.",
+  "choice_b": "Body weight significantly below what is expected for the person.",
+  "choice_c": "The use of vomiting or laxatives to compensate after eating.",
+  "choice_d": "Distress about body shape and weight.",
+  "correct_answer": "B",
+  "explanation": "Significantly low body weight is required for anorexia nervosa and is not a feature of bulimia nervosa, in which weight is typically within or above the normal range. Bingeing and purging appear in both.",
+  "wrongAnswerExplanations": {
+   "A": "Binge eating occurs in one subtype of anorexia nervosa as well, so it does not separate the two diagnoses.",
+   "C": "Purging also occurs in anorexia nervosa, where it defines a recognized subtype.",
+   "D": "Overvaluation of shape and weight is central to both diagnoses rather than specific to either."
+  },
+  "variant": true
+ },
+ {
+  "id": "8edb6cf80dcbc4e25b049e53",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Borderline versus antisocial personality disorder",
+  "family": "Borderline versus antisocial personality disorder",
+  "difficulty": "medium",
+  "question_text": "Two patients both act impulsively and damage relationships. One fears abandonment and alternates between idealizing and devaluing those close to her; the other exploits others without remorse. The best pair of diagnoses is:",
+  "choice_a": "antisocial personality disorder for the first and borderline personality disorder for the second.",
+  "choice_b": "histrionic personality disorder for the first and narcissistic personality disorder for the second.",
+  "choice_c": "borderline personality disorder for the first and antisocial personality disorder for the second.",
+  "choice_d": "borderline personality disorder for both, given the shared impulsivity.",
+  "correct_answer": "C",
+  "explanation": "Instability of relationships and self-image driven by fear of abandonment characterizes borderline personality disorder. A persistent disregard for others' rights without remorse characterizes antisocial personality disorder.",
+  "wrongAnswerExplanations": {
+   "A": "This reverses the pair, since fear of abandonment and unstable idealization belong to the borderline pattern.",
+   "B": "Histrionic presentations centre on attention seeking rather than abandonment fear, and the second patient's exploitation without remorse exceeds entitlement alone.",
+   "D": "Impulsivity is common to several disorders, and an absence of remorse with exploitation is not part of the borderline pattern."
+  },
+  "variant": true
+ },
+ {
+  "id": "a2370e93c112beef1ad8a3f7",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Monoamine hypothesis and onset lag",
+  "family": "Monoamine hypothesis and onset lag",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Hours for the synapse, weeks for the mood",
+   "content": "Patients beginning a serotonin reuptake inhibitor take part in a study with two kinds of measurement. A platelet assay indexing reuptake blockade is taken before the first dose and at intervals afterwards, and a depression rating scale is completed weekly by a clinician who is not shown the assay results.\n\nAll patients received the same dose throughout, and a placebo arm run alongside showed a mean fall of 4 points on the rating scale at week six.\n\nTable 1  Mean reuptake blockade and mean fall on the rating scale\nDay 1:   blockade 71 percent;  fall 0\nWeek 1:  blockade 88 percent;  fall 1\nWeek 3:  blockade 90 percent;  fall 7\nWeek 6:  blockade 91 percent;  fall 13"
+  },
+  "question_text": "Which inference does the mismatch between the two columns of Table 1 best support?",
+  "choice_a": "The drugs reach therapeutic concentrations in the brain only after several weeks.",
+  "choice_b": "Serotonin plays no part in the disorder or in the drugs' action.",
+  "choice_c": "The delay reflects the time needed for a placebo response to build.",
+  "choice_d": "A simple deficit of the transmitter cannot be the whole account of the disorder.",
+  "correct_answer": "D",
+  "explanation": "Blockade is near its ceiling within a week while the rating scale moves mostly between weeks one and six. If low transmitter availability were the illness, relief should have followed the blockade.",
+  "wrongAnswerExplanations": {
+   "A": "Reuptake blockade stands at 71 percent on the first day, which establishes that the drug is acting from the start.",
+   "B": "The drugs do work, and work through this system, so a conclusion of no involvement goes beyond the delay.",
+   "C": "The placebo arm fell by only 4 points at week six, so the 13-point fall cannot be the placebo response itself."
+  },
+  "variant": true
+ },
+ {
+  "id": "45221d1c961d8a01d48b45f3",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Relapse after discontinuation",
+  "family": "Relapse after discontinuation",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Stopping or staying on the medication",
+   "content": "Patients who had been stable for a year on an antipsychotic were invited into a trial and assigned at random either to continue the medication or to be transferred over four weeks to an inert capsule. Each arm enrolled 120 patients, and the treating clinicians and the raters were unaware of the assignment.\n\nRelapse was defined in advance as a rise above a fixed threshold on a symptom scale, sustained for two weeks and confirmed by a rater who had not seen the patient's earlier scores. Follow-up lasted twelve months, and the three patients lost to follow-up in each arm were counted as non-relapsed.\n\nTable 1  Patients meeting the relapse criterion within twelve months\nContinued medication:  18 of 120\nTransferred to capsule: 54 of 120"
+  },
+  "question_text": "What is the difference in relapse risk between the two arms?",
+  "choice_a": "3 percentage points",
+  "choice_b": "30 percentage points",
+  "choice_c": "36 percentage points",
+  "choice_d": "45 percentage points",
+  "correct_answer": "B",
+  "explanation": "The continued arm relapsed at 18/120, or 15 percent, and the transferred arm at 54/120, or 45 percent. The difference is 30 percentage points.",
+  "wrongAnswerExplanations": {
+   "A": "This is how many times larger the discontinuation risk is, reported as though a ratio were a difference in percentages.",
+   "C": "This is the difference in the number of patients who relapsed, treated as if it were already a percentage.",
+   "D": "This is the discontinuation arm's own relapse percentage, with no subtraction of the comparison arm."
+  },
+  "variant": true
+ },
+ {
+  "id": "8c3329005f49921b4b68c5ff",
+  "section": "psych-soc",
+  "unit": "Psychological Disorders",
+  "topic": "Tolerance versus withdrawal",
+  "family": "Tolerance versus withdrawal",
+  "difficulty": "easy",
+  "question_text": "A patient needs progressively larger doses of a sedative for the same effect, and feels tremulous and anxious when a dose is missed. These two observations are, respectively:",
+  "choice_a": "tolerance and withdrawal.",
+  "choice_b": "withdrawal and tolerance.",
+  "choice_c": "sensitization and tolerance.",
+  "choice_d": "tolerance and cross-tolerance.",
+  "correct_answer": "A",
+  "explanation": "A rising dose requirement for a constant effect is tolerance. A characteristic symptom pattern appearing when the drug is withheld is withdrawal, and the two commonly occur together.",
+  "wrongAnswerExplanations": {
+   "B": "This reverses the pair: needing more for the same effect is tolerance, and symptoms on missing a dose are withdrawal.",
+   "C": "Sensitization is an increased effect from the same dose, which is the opposite of what the escalating requirement shows.",
+   "D": "Cross-tolerance is reduced response to a different drug of the same class, which the missed dose does not involve."
+  },
+  "variant": true
+ },
+ {
+  "id": "0b8184996e38599026c94bf6",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Social loafing",
+  "family": "Social loafing",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Pulling alone and pulling together",
+   "content": "A sports science class measures how hard volunteers pull on a rope fitted with a strain gauge. Each volunteer first pulls alone, and the class records her peak force as an index score of 100. Volunteers then pull in groups of three and in groups of six, in an order counterbalanced across groups, with the gauge recording only the total force on the rope.\n\nVolunteers in the group trials cannot see the gauge and are told that only the group's total will be reported. A separate condition, in which volunteers are told that an assistant can read each person's own force from a second gauge, is run last with groups of six.\n\nTable 1  Mean total index score on the rope\nAlone:            100\nGroups of three:  255\nGroups of six:    450"
+  },
+  "question_text": "By what percentage does each person's contribution in the groups of six fall below her solo score?",
+  "choice_a": "15 %",
+  "choice_b": "25 %",
+  "choice_c": "75 %",
+  "choice_d": "350 %",
+  "correct_answer": "B",
+  "explanation": "Six people produce 450, so each contributes 75 against a solo index of 100. That is a fall of 25 percent per person, even though the rope carries more force in total.",
+  "wrongAnswerExplanations": {
+   "A": "This is the fall per person in the groups of three, taken from the wrong row of Table 1.",
+   "C": "This is each person's contribution expressed as a percentage of her solo score, not the amount by which it fell.",
+   "D": "This is the rise in total force on the rope, which goes up even as each person's share goes down."
+  },
+  "variant": true
+ },
+ {
+  "id": "179c8a63bc1483f31f2fcabf",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Identifiability and loafing",
+  "family": "Identifiability and loafing",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Pulling alone and pulling together",
+   "content": "A sports science class measures how hard volunteers pull on a rope fitted with a strain gauge. Each volunteer first pulls alone, and the class records her peak force as an index score of 100. Volunteers then pull in groups of three and in groups of six, in an order counterbalanced across groups, with the gauge recording only the total force on the rope.\n\nVolunteers in the group trials cannot see the gauge and are told that only the group's total will be reported. A separate condition, in which volunteers are told that an assistant can read each person's own force from a second gauge, is run last with groups of six.\n\nTable 1  Mean total index score on the rope\nAlone:            100\nGroups of three:  255\nGroups of six:    450"
+  },
+  "question_text": "What result should the final condition produce if the group losses reflect reduced individual effort?",
+  "choice_a": "Total force should fall further, because being watched disrupts a well-practised action.",
+  "choice_b": "Total force should rise toward six times the solo score once each pull can be identified.",
+  "choice_c": "Total force should be unchanged, because coordination losses are physical rather than motivational.",
+  "choice_d": "Total force should equal the three-person total, because group size no longer matters.",
+  "correct_answer": "B",
+  "explanation": "Loafing depends on individual contributions being hidden inside a group total. Restoring identifiability removes that cover, so output per person should return toward the solo level.",
+  "wrongAnswerExplanations": {
+   "A": "Evaluation typically impairs tasks that are not well learned, and pulling a rope is simple enough to benefit instead.",
+   "C": "If the losses were purely physical, the manipulation would be pointless; the condition exists to test the motivational account.",
+   "D": "Making effort identifiable does not remove the three additional pullers from the rope."
+  },
+  "variant": true
+ },
+ {
+  "id": "2e9d1e637d8bcbcb4bc1a2a0",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Foot-in-the-door technique",
+  "family": "Foot-in-the-door technique",
+  "difficulty": "medium",
+  "passage": {
+   "title": "A small card before a large sign",
+   "content": "A road safety campaign approaches 400 households, divided at random into two groups. Households in the two-step group are first asked to display a postcard-sized window card, and are approached again two weeks later about a large lawn sign. Households in the single-step group are approached only about the lawn sign.\n\nDifferent volunteers made the two approaches, and the second volunteer did not mention the earlier request. The wording of the lawn sign request was identical for both groups.\n\nTable 1  Households agreeing to the lawn sign\nTwo-step group:   103 of 200\nSingle-step group: 33 of 200"
+  },
+  "question_text": "The two-step group's higher rate of agreement is best explained by:",
+  "choice_a": "an initial large request making the later request seem modest by contrast.",
+  "choice_b": "an agreed price being raised after the commitment has been made.",
+  "choice_c": "an initial small agreement making the larger commitment easier to obtain.",
+  "choice_d": "a free gift creating an obligation to return a favour.",
+  "correct_answer": "C",
+  "explanation": "The first, easily granted request establishes a self-image consistent with the cause, and the larger request follows from it. Both requests point the same way, which is what distinguishes this from the contrast techniques.",
+  "wrongAnswerExplanations": {
+   "A": "That describes door-in-the-face, which begins with a request so large it is expected to be refused.",
+   "B": "That describes lowballing, in which the terms of the same request change rather than a second request being made.",
+   "D": "That describes reciprocity, and nothing is given to the residents at either step."
+  },
+  "variant": true
+ },
+ {
+  "id": "7c647f688ee7def0a55853b8",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Lowballing",
+  "family": "Lowballing",
+  "difficulty": "medium",
+  "question_text": "A buyer agrees to a quoted price for a car and is then told that the figure omitted a mandatory fee, and most buyers proceed anyway. The salesperson is using:",
+  "choice_a": "foot-in-the-door, in which a small request precedes a larger one.",
+  "choice_b": "door-in-the-face, in which an extreme request precedes a moderate one.",
+  "choice_c": "the that's-not-all technique, in which a sweetener is added before a decision.",
+  "choice_d": "lowballing, in which the terms worsen after a commitment is secured.",
+  "correct_answer": "D",
+  "explanation": "The commitment is obtained on favourable terms and the terms are then made worse. Buyers stay because they are committed to the decision rather than to the original price.",
+  "wrongAnswerExplanations": {
+   "A": "Foot-in-the-door uses two separate requests, whereas here a single agreement is altered after the fact.",
+   "B": "The opening price was attractive rather than extreme, and no request was refused.",
+   "C": "That technique improves the offer before the buyer decides, which is the reverse of what happens here."
+  },
+  "variant": true
+ },
+ {
+  "id": "00b8e1c92d91a9fb5fd927ba",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Deindividuation",
+  "family": "Deindividuation",
+  "difficulty": "medium",
+  "question_text": "Participants in a crowd wearing identical hoods act more aggressively toward a target than identifiable participants acting alone. The mechanism usually invoked is:",
+  "choice_a": "reduced self-awareness and accountability within an anonymous group.",
+  "choice_b": "diffusion of responsibility for deciding whether help is needed.",
+  "choice_c": "conformity to a group norm communicated by a confederate.",
+  "choice_d": "social facilitation of a dominant response by the presence of others.",
+  "correct_answer": "A",
+  "explanation": "Anonymity within a group lowers self-monitoring and the expectation of being held to account, which permits behaviour the person would not show when identifiable.",
+  "wrongAnswerExplanations": {
+   "B": "Diffusion of responsibility explains a failure to intervene, not the active aggression described.",
+   "C": "No norm is communicated in the procedure, and the effect depends on anonymity rather than on information from others.",
+   "D": "Facilitation operates through mere presence, which would not require the participants to be unidentifiable."
+  },
+  "variant": true
+ },
+ {
+  "id": "a85da6126ba2045e3e860bb0",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Self-fulfilling prophecy",
+  "family": "Self-fulfilling prophecy",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Told which pupils were ready",
+   "content": "At the start of a term, tutors in a tutoring scheme are given the names of pupils said by a screening test to be ready for a period of rapid improvement. The names were in fact drawn at random, and the screening test played no part in selecting them. Tutors were not told that the names were random.\n\nObservers recorded the difficulty level of the work tutors set and the number of follow-up questions they asked. All pupils sat the same attainment test at the end of the term.\n\nTable 1  Mean difficulty level of work set, and mean attainment gain in points\nNamed pupils:   difficulty 4.1;  gain 11\nUnnamed pupils: difficulty 3.2;  gain 4"
+  },
+  "question_text": "Which process do the results in Table 1 illustrate?",
+  "choice_a": "a halo effect, in which one favourable judgement colours unrelated judgements.",
+  "choice_b": "an expectation altering the tutors' behaviour and so producing the outcome.",
+  "choice_c": "confirmation bias, in which tutors notice only evidence that fits the label.",
+  "choice_d": "regression to the mean, in which extreme scores drift toward the average.",
+  "correct_answer": "B",
+  "explanation": "The names were drawn at random, so nothing about the pupils could have produced the result. The harder work tutors set supplies the path from the false expectation to the real gain.",
+  "wrongAnswerExplanations": {
+   "A": "A halo effect concerns how a person is rated, whereas the pupils' scores actually changed.",
+   "C": "Selective noticing would leave the scores unchanged, and here measured performance moved.",
+   "D": "The labelled pupils were chosen at random rather than for extreme scores, which removes the conditions for regression."
+  },
+  "variant": true
+ },
+ {
+  "id": "4b918f7b7e2d1809a20086b4",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Equity theory",
+  "family": "Equity theory",
+  "difficulty": "medium",
+  "question_text": "A partner who contributes far more to a relationship than she receives reports distress, and so does a partner who receives far more than he contributes. This symmetry is predicted by:",
+  "choice_a": "social exchange theory, which holds that satisfaction rises with net rewards.",
+  "choice_b": "reciprocity, which holds that favours create an obligation to return them.",
+  "choice_c": "equity theory, which holds that imbalance in either direction is aversive.",
+  "choice_d": "the investment model, which holds that commitment depends on alternatives.",
+  "correct_answer": "C",
+  "explanation": "Equity theory makes the ratio of contributions to outcomes the object of comparison, so being under-benefited and being over-benefited are both departures from equity and both uncomfortable.",
+  "wrongAnswerExplanations": {
+   "A": "A net-reward account predicts that the over-benefited partner would be more satisfied, not distressed.",
+   "B": "Reciprocity describes a specific obligation after a specific favour rather than ongoing comparison of contributions.",
+   "D": "That model explains why relationships persist, not why both partners in an imbalance feel distress."
+  },
+  "variant": true
+ },
+ {
+  "id": "b323e84336814ac1a49450af",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Kin selection versus reciprocal altruism",
+  "family": "Kin selection versus reciprocal altruism",
+  "difficulty": "hard",
+  "question_text": "A bird gives alarm calls mainly when close relatives are nearby, while a bat shares blood meals mainly with unrelated roostmates that have fed it before. These two patterns are best explained, respectively, by:",
+  "choice_a": "reciprocal altruism and kin selection.",
+  "choice_b": "kin selection and group selection.",
+  "choice_c": "inclusive fitness and altruistic punishment.",
+  "choice_d": "kin selection and reciprocal altruism.",
+  "correct_answer": "D",
+  "explanation": "Helping that is targeted at relatives raises the helper's inclusive fitness. Helping contingent on having been helped before works through expected return from the same partner, regardless of relatedness.",
+  "wrongAnswerExplanations": {
+   "A": "This reverses the pair: a benefit directed at relatives is the kin-selection case, and a benefit contingent on past help is the reciprocal one.",
+   "B": "Group selection would require the sharing to depend on colony membership rather than on which individual has repaid the donor.",
+   "C": "Altruistic punishment involves paying a cost to penalize a defector, and nothing in the bats' behaviour is a penalty."
+  },
+  "variant": true
+ },
+ {
+  "id": "5f849812a376d4c7f93635e5",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Effort justification",
+  "family": "Effort justification",
+  "difficulty": "hard",
+  "passage": {
+   "title": "What it cost to get in",
+   "content": "Volunteers who had signed up for a discussion group were assigned at random to one of three entry procedures: a demanding screening exercise, a brief and undemanding one, or none at all. All three groups then listened to the same recording of a deliberately dull group discussion.\n\nVolunteers rated the discussion and the group on a 0 to 100 scale. No volunteer met any member of the group, and no ratings by other members were shown.\n\nTable 1  Mean rating of the discussion group\nDemanding entry, 71;  undemanding entry, 52;  no entry procedure, 49"
+  },
+  "question_text": "Dissonance theory explains the demanding-entry group's rating by holding that:",
+  "choice_a": "the discomfort of paying a high price for little is eased by revaluing the group.",
+  "choice_b": "the initiation was itself enjoyable and the pleasure transferred to the group.",
+  "choice_c": "the volunteers conformed to favourable ratings given by existing members of the group.",
+  "choice_d": "the exercise improved the volunteers' skill and so their enjoyment of the discussion.",
+  "correct_answer": "A",
+  "explanation": "A costly entry and a dull recording are inconsistent, and the cost cannot be undone. Raising the evaluation of the group is the available way to restore consistency, which the two low-cost conditions had no reason to do.",
+  "wrongAnswerExplanations": {
+   "B": "The screening exercise was demanding rather than enjoyable, and the two easier conditions produced almost identical ratings.",
+   "C": "No member's ratings were shown to the volunteers, and no volunteer met a member of the group.",
+   "D": "The volunteers only listened to a recording, so no skill of theirs could have affected what they heard."
+  },
+  "variant": true
+ },
+ {
+  "id": "0ca546de56c3749bebfd241d",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Theory of planned behavior",
+  "family": "Theory of planned behavior",
+  "difficulty": "medium",
+  "question_text": "A survey of women invited for screening finds that intention to attend is predicted by attitudes toward screening, by beliefs about what family members expect, and by beliefs about how easy attending would be. The third predictor corresponds to:",
+  "choice_a": "subjective norms, the beliefs about what important others expect of her.",
+  "choice_b": "perceived behavioral control, a judgement of how easily she could attend.",
+  "choice_c": "attitude toward the behavior, her own evaluation of attending screening.",
+  "choice_d": "descriptive norms, the beliefs about what most other people actually do.",
+  "correct_answer": "B",
+  "explanation": "The model adds perceived control over performing the behaviour to attitudes and norms. Beliefs about how easy or difficult attending would be are what that construct measures.",
+  "wrongAnswerExplanations": {
+   "A": "This names the second predictor in the list, which reports family expectations rather than ease of attending.",
+   "C": "This names the first predictor in the list, which reports her evaluation of screening rather than its difficulty.",
+   "D": "Descriptive norms are not part of this model, and they concern others' behaviour rather than her own capability."
+  },
+  "variant": true
+ },
+ {
+  "id": "4688a2cfddabb67b357b7411",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Implicit versus explicit attitudes",
+  "family": "Implicit versus explicit attitudes",
+  "difficulty": "hard",
+  "passage": {
+   "title": "A questionnaire and a keyboard",
+   "content": "Ninety clinical staff complete a questionnaire asking how warmly they feel toward two patient groups, and then a computer task in which they sort words by pressing one of two keys. In one block a key is shared between one patient group and pleasant words; in another block the pairing is reversed.\n\nBlock order was counterbalanced, and the task was completed in a private room. Staff were told the two measures were unrelated studies.\n\nTable 1  Questionnaire difference score, and mean sorting time in milliseconds\nQuestionnaire difference between groups: 1 point on a 100-point scale\nSorting time: group A with pleasant words 681;  group B with pleasant words 794"
+  },
+  "question_text": "What is the most defensible conclusion from the two measures together?",
+  "choice_a": "The staff are concealing the attitudes they actually hold.",
+  "choice_b": "The questionnaire is an invalid instrument for measuring attitudes.",
+  "choice_c": "Automatic associations and reported attitudes can diverge within the same person.",
+  "choice_d": "The reaction-time measure predicts clinical behaviour better than self-report.",
+  "correct_answer": "C",
+  "explanation": "The two measures tap different things: what a person endorses and what associations come quickly. A divergence is evidence that the two can come apart, not that one of them is a lie.",
+  "wrongAnswerExplanations": {
+   "A": "Deliberate concealment would require the staff to be aware of the association, which the measure does not establish.",
+   "B": "The questionnaire measures what people endorse, which is a real attitude even where it differs from an automatic association.",
+   "D": "Comparative prediction of behaviour requires behavioural outcomes, which this study did not collect."
+  },
+  "variant": true
+ },
+ {
+  "id": "97af23a0751282327e8a4b5a",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Primacy effect in impression formation",
+  "family": "Primacy effect in impression formation",
+  "difficulty": "easy",
+  "question_text": "Readers given a description beginning with intelligent and ending with stubborn judge the person more favourably than readers given the same adjectives in reverse order. This result demonstrates:",
+  "choice_a": "a recency effect, with the final adjective dominating the impression.",
+  "choice_b": "a halo effect, with one trait colouring judgements of unrelated traits.",
+  "choice_c": "stereotyping, with readers applying a category to the person described.",
+  "choice_d": "a primacy effect, with early information shaping how the rest is read.",
+  "correct_answer": "D",
+  "explanation": "The adjective sets are identical and only their order differs, so the advantage must come from position. Early items set a frame through which the later ones are read.",
+  "wrongAnswerExplanations": {
+   "A": "A recency effect would favour the order ending in intelligent, which is the order rated less favourably.",
+   "B": "A halo account cannot explain why the same set of traits yields different impressions depending on order.",
+   "C": "No group membership is supplied in the description, so no category is available to apply."
+  },
+  "variant": true
+ },
+ {
+  "id": "12e9adb1a83aac5421064c3d",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Minority influence",
+  "family": "Minority influence",
+  "difficulty": "medium",
+  "passage": {
+   "title": "One member who would not move",
+   "content": "Committees of six discuss a proposal across four meetings. In each committee one member is instructed to argue against the majority position. In the consistent condition that member argues the same case at every meeting; in the inconsistent condition the member argues it at two meetings and concedes at the other two.\n\nPrivate ballots are collected after the fourth meeting, and members are told that no one else will see their ballot. Twenty committees were run in each condition.\n\nTable 1  Mean number of majority members voting with the dissenter on the private ballot\nConsistent dissenter, 2.1;  inconsistent dissenter, 0.3"
+  },
+  "question_text": "The difference between the two conditions is best attributed to:",
+  "choice_a": "consistency, which makes a minority position appear to reflect conviction.",
+  "choice_b": "compliance, which produces public agreement without private change.",
+  "choice_c": "informational influence from a clear majority view.",
+  "choice_d": "normative influence, which operates through the wish to be accepted.",
+  "correct_answer": "A",
+  "explanation": "A minority changes majority opinion chiefly by holding a position steadily over time. Inconsistency undermines the impression of conviction on which that influence rests.",
+  "wrongAnswerExplanations": {
+   "B": "Compliance describes the kind of change produced, not what makes the minority persuasive in the first place.",
+   "C": "The persuasive member is in the minority throughout, so no majority view is doing the work.",
+   "D": "Siding with a lone dissenter carries social cost rather than acceptance, so the wish to be accepted works against the change."
+  },
+  "variant": true
+ },
+ {
+  "id": "c9416d7b30ff95f8e689f947",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Realistic conflict theory",
+  "family": "Realistic conflict theory",
+  "difficulty": "easy",
+  "question_text": "Hostility between two groups of campers rises sharply during a series of contests for a single prize and falls when the groups must jointly repair a shared water supply. This pattern is best explained by:",
+  "choice_a": "in-group favouritism arising from mere categorization into two groups.",
+  "choice_b": "competition over a scarce resource, which a shared goal reduces.",
+  "choice_c": "deindividuation within each group during the contests.",
+  "choice_d": "displacement of frustration onto an available out-group.",
+  "correct_answer": "B",
+  "explanation": "Conflict tracks the structure of the goals: hostility rises when the groups compete for a prize only one can win, and falls when a goal requires both. That dependence is what the theory asserts.",
+  "wrongAnswerExplanations": {
+   "A": "Mere categorization cannot explain the sharp rise during the contests or the fall when the goal became shared.",
+   "C": "The campers remained identifiable to one another throughout, and anonymity was not manipulated.",
+   "D": "Displacement requires a frustration unrelated to the out-group, whereas here the rival group is the actual competitor."
+  },
+  "variant": true
+ },
+ {
+  "id": "368c7cdcc95fd8d3f1b6a297",
+  "section": "psych-soc",
+  "unit": "Social Psychology",
+  "topic": "Scapegoat theory of prejudice",
+  "family": "Scapegoat theory of prejudice",
+  "difficulty": "medium",
+  "question_text": "During a sharp regional downturn, hostile remarks about a small immigrant community rise although that community's size and conduct have not changed. Scapegoat theory explains this by holding that:",
+  "choice_a": "the community is in direct competition with local workers for scarce jobs.",
+  "choice_b": "contact between the groups has declined, allowing stereotypes to harden.",
+  "choice_c": "frustration from an unrelated source is displaced onto an available and weaker group.",
+  "choice_d": "the community's visibility makes its members easier to recall when judging risk.",
+  "correct_answer": "C",
+  "explanation": "The target did not change, and the economic frustration has no connection to it. Redirecting that frustration onto a group with little power to retaliate is what the theory describes.",
+  "wrongAnswerExplanations": {
+   "A": "That is the realistic conflict account, which requires actual competition rather than displaced frustration.",
+   "B": "Reduced contact is not reported, and the theory locates the cause in frustration rather than in a lack of acquaintance.",
+   "D": "That is an availability account of frequency estimates, and the change here is in hostility rather than in estimates."
+  },
+  "variant": true
+ },
+ {
+  "id": "0d2030fe715045f2ee22205e",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Dependency ratio",
+  "family": "Dependency ratio",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Two regions of one country",
+   "content": "A statistical office publishes the figures below for two regions of equal population recorded in the same census year. Both regions use the same death registration system, and both report complete coverage. The age-standardized rates were produced by applying each region's age-specific death rates to a single national age distribution.\n\nRegion Avon recorded 1200 live births during the year and 9 deaths of children under one year of age. Its registered deaths at all ages numbered 1120, against 780 in region Bram.\n\nTable 1  Population by age band, and death rates per 1000 population\nAvon: under 15, 24000;  15 to 64, 60000;  65 and over, 16000;  crude death rate 11.2;  age-standardized death rate 6.9\nBram: under 15, 30000;  15 to 64, 63000;  65 and over, 7000;  crude death rate 7.8;  age-standardized death rate 8.4"
+  },
+  "question_text": "What is region Avon's total dependency ratio, expressed per 100 people of working age?",
+  "choice_a": "27 per 100",
+  "choice_b": "40 per 100",
+  "choice_c": "67 per 100",
+  "choice_d": "150 per 100",
+  "correct_answer": "C",
+  "explanation": "The dependent bands total 24000 plus 16000, or 40000, against 60000 of working age. That is 67 dependants per 100 people of working age.",
+  "wrongAnswerExplanations": {
+   "A": "This counts only the population aged 65 and over and omits the under-15 band, which gives the old-age ratio rather than the total.",
+   "B": "This expresses dependants as a share of the whole population, using the total instead of the working-age band as the denominator.",
+   "D": "This divides the working-age population by the dependants, inverting the ratio the question defines."
+  },
+  "variant": true
+ },
+ {
+  "id": "8f0d84df50ca238f8c476ea4",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Infant mortality rate",
+  "family": "Infant mortality rate",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Two regions of one country",
+   "content": "A statistical office publishes the figures below for two regions of equal population recorded in the same census year. Both regions use the same death registration system, and both report complete coverage. The age-standardized rates were produced by applying each region's age-specific death rates to a single national age distribution.\n\nRegion Avon recorded 1200 live births during the year and 9 deaths of children under one year of age. Its registered deaths at all ages numbered 1120, against 780 in region Bram.\n\nTable 1  Population by age band, and death rates per 1000 population\nAvon: under 15, 24000;  15 to 64, 60000;  65 and over, 16000;  crude death rate 11.2;  age-standardized death rate 6.9\nBram: under 15, 30000;  15 to 64, 63000;  65 and over, 7000;  crude death rate 7.8;  age-standardized death rate 8.4"
+  },
+  "question_text": "What was region Avon's infant mortality rate?",
+  "choice_a": "0.75 per 1000 live births",
+  "choice_b": "7.5 per 1000 live births",
+  "choice_c": "9 per 1000 live births",
+  "choice_d": "75 per 1000 live births",
+  "correct_answer": "B",
+  "explanation": "The rate is infant deaths divided by live births in the same year, scaled to 1000: 9 divided by 1200 is 0.0075, or 7.5 per 1000 live births.",
+  "wrongAnswerExplanations": {
+   "A": "This multiplies the proportion by 100 rather than by 1000, so it reports a percentage under a per-1000 label.",
+   "C": "This is the raw number of infant deaths, with no division by the number of live births.",
+   "D": "This multiplies the proportion by 10,000, a scaling used for some cause-specific rates but not for this one."
+  },
+  "variant": true
+ },
+ {
+  "id": "863a2fbf7c39a71ce7da2fb3",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Crude versus age-standardized death rates",
+  "family": "Crude versus age-standardized death rates",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Two regions of one country",
+   "content": "A statistical office publishes the figures below for two regions of equal population recorded in the same census year. Both regions use the same death registration system, and both report complete coverage. The age-standardized rates were produced by applying each region's age-specific death rates to a single national age distribution.\n\nRegion Avon recorded 1200 live births during the year and 9 deaths of children under one year of age. Its registered deaths at all ages numbered 1120, against 780 in region Bram.\n\nTable 1  Population by age band, and death rates per 1000 population\nAvon: under 15, 24000;  15 to 64, 60000;  65 and over, 16000;  crude death rate 11.2;  age-standardized death rate 6.9\nBram: under 15, 30000;  15 to 64, 63000;  65 and over, 7000;  crude death rate 7.8;  age-standardized death rate 8.4"
+  },
+  "question_text": "Avon's crude death rate exceeds Bram's, yet its age-standardized rate is lower. What best accounts for the reversal?",
+  "choice_a": "Avon registers deaths more completely than Bram does.",
+  "choice_b": "Standardization corrects for the different population sizes of the two regions.",
+  "choice_c": "Avon's residents die at higher rates within every age band than Bram's do.",
+  "choice_d": "Avon's population is older, which raises its crude rate but not its standardized rate.",
+  "correct_answer": "D",
+  "explanation": "A larger share aged 65 and over means more deaths per 1000 people even when the risk at each age is lower. Standardizing to one national age distribution removes that composition difference and reverses the comparison.",
+  "wrongAnswerExplanations": {
+   "A": "Both regions are reported to have complete registration, and incomplete coverage would depress both of Avon's rates alike.",
+   "B": "The two regions have the same total population, and standardization adjusts the age distribution rather than the size.",
+   "C": "Higher age-specific rates throughout would leave the standardized rate higher as well, not lower."
+  },
+  "variant": true
+ },
+ {
+  "id": "60eaf3cfd926b22a5858a6b1",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Push and pull factors in migration",
+  "family": "Push and pull factors in migration",
+  "difficulty": "easy",
+  "question_text": "A family leaves a district after repeated crop failures and settles in a city where a relative has arranged work. The crop failures and the arranged work are, respectively:",
+  "choice_a": "a push factor at the origin and a pull factor at the destination.",
+  "choice_b": "a pull factor at the origin and a push factor at the destination.",
+  "choice_c": "two push factors, since both bear on the decision to move.",
+  "choice_d": "a chain migration effect and an intervening obstacle.",
+  "correct_answer": "A",
+  "explanation": "Push factors are adverse conditions at the origin, and pull factors are attractions at the destination. The crop failures operate where the family lived, and the job offer operates where it is going.",
+  "wrongAnswerExplanations": {
+   "B": "This reverses the terms: conditions that drive people out of a place are push factors, and attractions at a destination are pull factors.",
+   "C": "Both do bear on the decision, but the classification turns on where each operates rather than on whether it influences the move.",
+   "D": "Chain migration names a pattern of following earlier migrants, and an intervening obstacle is a barrier between origin and destination."
+  },
+  "variant": true
+ },
+ {
+  "id": "979ed2aad3b00b7bbde70ac7",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Social construction of race",
+  "family": "Social construction of race",
+  "difficulty": "medium",
+  "question_text": "A census category used for decades is split into three categories in a later census, and many residents are recorded differently without having changed. The best sociological reading is:",
+  "choice_a": "the earlier census had misclassified residents who are now correctly recorded.",
+  "choice_b": "racial categories are socially constructed, with boundaries that vary over time.",
+  "choice_c": "the residents' ethnicity changed while their race remained the same.",
+  "choice_d": "race is a biological variable that census schemes measure imprecisely.",
+  "correct_answer": "B",
+  "explanation": "Which categories exist, and who falls into them, is set by the classifying institution rather than read off from the people classified. Shifts of this kind are the standard evidence for social construction.",
+  "wrongAnswerExplanations": {
+   "A": "This assumes a fixed underlying classification against which a census can be wrong, which is the assumption the case calls into question.",
+   "C": "Nothing about the residents changed in either respect; what changed is the scheme used to record them.",
+   "D": "Imprecise measurement of a fixed biological variable would not produce a wholesale change in which groups exist."
+  },
+  "variant": true
+ },
+ {
+  "id": "d4e6e8e6e599c8861f959bee",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Manifest and latent functions",
+  "family": "Manifest and latent functions",
+  "difficulty": "medium",
+  "question_text": "A town's new transit line is built to shorten commutes and also ends up supporting a cluster of cafes near its stations. In functionalist terms the second outcome is:",
+  "choice_a": "a manifest function, since the line does in fact produce it.",
+  "choice_b": "a dysfunction, since it was not among the line's stated aims.",
+  "choice_c": "a latent function, an unintended but beneficial consequence.",
+  "choice_d": "a manifest dysfunction, since the planners did not anticipate it.",
+  "correct_answer": "C",
+  "explanation": "Functionalist analysis separates consequences by whether they were intended and recognized. An unforeseen benefit that nonetheless helps the system along is a latent function.",
+  "wrongAnswerExplanations": {
+   "A": "Manifest functions are those intended and recognized in advance, and the cafes were no part of the line's purpose.",
+   "B": "A dysfunction is a consequence that undermines the working of the system, and this one is described as beneficial.",
+   "D": "Lack of anticipation makes a consequence latent rather than manifest, and nothing here is harmful."
+  },
+  "variant": true
+ },
+ {
+  "id": "5cd33877603560088575d5f6",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Cultural capital",
+  "family": "Cultural capital",
+  "difficulty": "medium",
+  "question_text": "Two applicants with identical grades differ in their ease with the conventions of a formal interview, and the more at ease applicant is preferred. A sociologist would most likely attribute the difference to:",
+  "choice_a": "human capital accumulated through schooling and training.",
+  "choice_b": "social capital in the form of useful network connections.",
+  "choice_c": "a halo effect in which one impression colours later judgements.",
+  "choice_d": "cultural capital acquired through upbringing rather than schooling.",
+  "correct_answer": "D",
+  "explanation": "Familiarity with the tastes, manners and speech that institutions reward is transmitted outside the classroom and converts into advantage within it. That resource is what cultural capital names.",
+  "wrongAnswerExplanations": {
+   "A": "Human capital would be reflected in the grades, which are identical between the two applicants.",
+   "B": "Social capital concerns whom one knows, and the advantage here lies in how the applicant conducts herself.",
+   "C": "A halo effect describes how a judgement spreads, not the source of the applicant's familiarity with the conventions."
+  },
+  "variant": true
+ },
+ {
+  "id": "048b0944e14ca99dc3cc455a",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Intersectionality",
+  "family": "Intersectionality",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Two penalties and their sum",
+   "content": "A labour survey of 40,000 employees estimates hourly pay penalties relative to the highest-paid comparison group, holding constant hours, occupation, years of experience and level of schooling. Penalties are reported separately for each of two characteristics and jointly for employees with both.\n\nEstimates come from one regression model fitted to the whole sample, and all four figures are expressed as percentages below the comparison group's mean hourly pay.\n\nTable 1  Estimated pay penalty\nCharacteristic A alone, 7 percent;  characteristic B alone, 9 percent;  both characteristics, 24 percent"
+  },
+  "question_text": "Which framework best accounts for the joint penalty in Table 1?",
+  "choice_a": "intersectionality, which treats overlapping positions as producing distinctive effects.",
+  "choice_b": "a cumulative disadvantage account, in which penalties add across categories.",
+  "choice_c": "the social gradient in health, which links position to outcomes by rank.",
+  "choice_d": "status inconsistency, in which a person ranks high on one dimension and low on another.",
+  "correct_answer": "A",
+  "explanation": "Intersectionality holds that occupying two subordinate positions at once can produce an outcome not predictable from either alone. A penalty larger than the sum of its parts is the kind of result it was formulated to describe.",
+  "wrongAnswerExplanations": {
+   "B": "An additive account predicts a joint penalty of 16 percent, the sum of 7 and 9, which the reported 24 percent exceeds.",
+   "C": "The social gradient describes a monotonic relation with rank and says nothing about the interaction of two categories.",
+   "D": "Status inconsistency concerns a mismatch between dimensions rather than compounded disadvantage along both."
+  },
+  "variant": true
+ },
+ {
+  "id": "ea876c32ca6cae7fcf3e6623",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Globalization",
+  "family": "Globalization",
+  "difficulty": "easy",
+  "question_text": "A clinic in one country uses diagnostic equipment designed in a second, assembled in a third and serviced remotely from a fourth. This arrangement most directly illustrates:",
+  "choice_a": "urbanization, the concentration of population in cities.",
+  "choice_b": "globalization, the integration of production across national borders.",
+  "choice_c": "modernization, the movement of a society toward industrial organization.",
+  "choice_d": "cultural diffusion, the spread of practices from one group to another.",
+  "correct_answer": "B",
+  "explanation": "A single piece of equipment spanning four countries in its design, assembly and servicing is the economic interdependence that globalization denotes.",
+  "wrongAnswerExplanations": {
+   "A": "Urbanization concerns where people live and has no bearing on how the equipment's production is distributed.",
+   "C": "Modernization describes change within a society over time rather than the linking of several societies in one process.",
+   "D": "Diffusion concerns the spread of practices and beliefs, whereas what is described is a chain of production and service."
+  },
+  "variant": true
+ },
+ {
+  "id": "df97825acc1606894ae00c78",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Secularization",
+  "family": "Secularization",
+  "difficulty": "easy",
+  "question_text": "Over fifty years a country's rates of religious attendance fall sharply while the number of registered congregations is almost unchanged. The trend in attendance is best described as:",
+  "choice_a": "fundamentalism, a return to strict interpretations of doctrine.",
+  "choice_b": "a decline in religiosity caused by the closure of congregations.",
+  "choice_c": "secularization, a decline in the social influence of religious practice.",
+  "choice_d": "cultural lag, in which practices adjust more slowly than material conditions.",
+  "correct_answer": "C",
+  "explanation": "Falling participation with the institutions still in place points to a reduced role for religion in everyday life. That reduction in influence is what secularization names.",
+  "wrongAnswerExplanations": {
+   "A": "Fundamentalism describes an intensification of religious commitment, which is the opposite of declining attendance.",
+   "B": "The number of congregations has barely changed, so their availability cannot be the explanation.",
+   "D": "Cultural lag describes a delay between kinds of change rather than a long-run decline in participation."
+  },
+  "variant": true
+ },
+ {
+  "id": "8e06c1cb32d6ec9404b87eb7",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Hidden curriculum",
+  "family": "Hidden curriculum",
+  "difficulty": "medium",
+  "question_text": "Pupils at a school learn punctuality, deference to timetables and orderly queuing alongside their subjects, although none of these appears in the syllabus. Sociologists call this:",
+  "choice_a": "tracking, the sorting of pupils into differentiated programmes.",
+  "choice_b": "credentialism, the reliance on qualifications in hiring.",
+  "choice_c": "primary socialization, the earliest learning of norms within the family.",
+  "choice_d": "the hidden curriculum, the unstated lessons schooling transmits.",
+  "correct_answer": "D",
+  "explanation": "Schools transmit norms about time, authority and order through their routines rather than through lessons. That unofficial transmission is the hidden curriculum.",
+  "wrongAnswerExplanations": {
+   "A": "Tracking concerns which courses pupils are placed in rather than what is taught outside the syllabus to all of them.",
+   "B": "Credentialism concerns the use made of school certificates in the labour market, not what schools teach informally.",
+   "C": "Primary socialization takes place in the family before schooling, and these lessons are being taught by the school."
+  },
+  "variant": true
+ },
+ {
+  "id": "638aa112eb61c453864ef25a",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Strain theory versus differential association",
+  "family": "Strain theory versus differential association",
+  "difficulty": "hard",
+  "question_text": "One account explains theft by the gap between the wealth a society urges people to seek and the means it supplies; another explains it by learning techniques and justifications from close associates. These accounts are, respectively:",
+  "choice_a": "strain theory and differential association theory.",
+  "choice_b": "differential association theory and strain theory.",
+  "choice_c": "labeling theory and control theory.",
+  "choice_d": "strain theory and labeling theory.",
+  "correct_answer": "A",
+  "explanation": "Strain locates the cause in the structural mismatch between prescribed goals and available means. Differential association locates it in what is learned within intimate groups.",
+  "wrongAnswerExplanations": {
+   "B": "This reverses the pair: the gap between goals and means is the strain account, and learning from associates is differential association.",
+   "C": "Labeling theory concerns the consequences of being identified as deviant, and control theory concerns the bonds that restrain deviance.",
+   "D": "Labeling theory does not explain the acquisition of techniques and justifications, which is the second account's content."
+  },
+  "variant": true
+ },
+ {
+  "id": "06c7444cc30ce797a3d93d2a",
+  "section": "psych-soc",
+  "unit": "Sociology & Demographics",
+  "topic": "Absolute versus relative poverty",
+  "family": "Absolute versus relative poverty",
+  "difficulty": "medium",
+  "question_text": "A country's share of households unable to afford food and shelter falls, while the share with incomes below 60 percent of the median rises. The two trends together show that:",
+  "choice_a": "absolute poverty rose while relative poverty fell.",
+  "choice_b": "absolute poverty fell while relative poverty rose.",
+  "choice_c": "the two measures are contradictory, so at least one must be in error.",
+  "choice_d": "inequality fell, since fewer households lack necessities.",
+  "correct_answer": "B",
+  "explanation": "An absolute measure asks whether a household can meet fixed needs; a relative measure asks how far it falls below the middle of its own society. Rising incomes at the bottom alongside faster growth in the middle moves them in opposite directions.",
+  "wrongAnswerExplanations": {
+   "A": "This reverses the measures: the subsistence measure is the absolute one, and the median-linked measure is the relative one.",
+   "C": "The measures answer different questions and can move in opposite directions when incomes rise unevenly.",
+   "D": "A rising share below a fraction of the median indicates incomes spreading apart rather than converging."
+  },
+  "variant": true
+ },
+ {
+  "id": "86fa22f52e67cf22599e53d8",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Cohen's d",
+  "family": "Cohen's d",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Nine points on a wellbeing scale",
+   "content": "A trial assigns 160 employees at random either to a structured wellbeing programme or to a waiting list, and measures wellbeing on a 100-point scale twelve weeks later. Both groups complete the same measure at the same time of day, and the raters scoring the questionnaires were unaware of the assignment.\n\nThe programme group's mean score was 68 and the waiting list group's was 59. The pooled standard deviation of the measure in this sample was 18 points, and the difference between the groups was reported as statistically significant.\n\nTable 1  Outcome at twelve weeks\nProgramme:     mean 68, n 80\nWaiting list:  mean 59, n 80\nPooled standard deviation: 18"
+  },
+  "question_text": "What is the standardized effect size for the difference between the groups?",
+  "choice_a": "0.13",
+  "choice_b": "0.25",
+  "choice_c": "0.50",
+  "choice_d": "9.00",
+  "correct_answer": "C",
+  "explanation": "The standardized difference is the difference in means divided by the pooled standard deviation: (68 minus 59) divided by 18 is 0.50.",
+  "wrongAnswerExplanations": {
+   "A": "This divides the 9-point difference by the programme group's mean, which gives a proportional change rather than a standardized one.",
+   "B": "This divides by twice the pooled standard deviation, as though each group's standard deviation had to be counted separately.",
+   "D": "This is the raw difference in scale points, which is not standardized and cannot be compared across measures."
+  },
+  "variant": true
+ },
+ {
+  "id": "b9d13673d872e2224e62a90b",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Statistical versus practical significance",
+  "family": "Statistical versus practical significance",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Nine points on a wellbeing scale",
+   "content": "A trial assigns 160 employees at random either to a structured wellbeing programme or to a waiting list, and measures wellbeing on a 100-point scale twelve weeks later. Both groups complete the same measure at the same time of day, and the raters scoring the questionnaires were unaware of the assignment.\n\nThe programme group's mean score was 68 and the waiting list group's was 59. The pooled standard deviation of the measure in this sample was 18 points, and the difference between the groups was reported as statistically significant.\n\nTable 1  Outcome at twelve weeks\nProgramme:     mean 68, n 80\nWaiting list:  mean 59, n 80\nPooled standard deviation: 18"
+  },
+  "question_text": "A reader objects that a significant result does not establish that the programme is worth running. The soundest basis for that objection is:",
+  "choice_a": "the p value reports the probability that the programme has no effect on wellbeing.",
+  "choice_b": "a randomized trial cannot support a causal claim about the programme.",
+  "choice_c": "significance testing addresses whether an effect exists, not how large it is.",
+  "choice_d": "the sample of 160 is too small for the result to be believed.",
+  "correct_answer": "C",
+  "explanation": "A test tells us how surprising the data would be if there were no difference. Whether a difference of this size justifies the programme is a separate judgement about magnitude and cost.",
+  "wrongAnswerExplanations": {
+   "A": "A p value is computed on the assumption of no effect and does not give the probability that the assumption is true.",
+   "B": "Random assignment is what licenses a causal claim here; the objection concerns the size of the effect rather than its cause.",
+   "D": "The sample was large enough to reach significance, and sample size is not what separates existence from importance."
+  },
+  "variant": true
+ },
+ {
+  "id": "ab972373145caeffc973a0ba",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Coefficient of determination",
+  "family": "Coefficient of determination",
+  "difficulty": "medium",
+  "question_text": "Hours of sleep and next-day reaction time correlate at r = 0.40 in a large sample. What proportion of the variance in reaction time is shared with sleep?",
+  "choice_a": "16 %",
+  "choice_b": "20 %",
+  "choice_c": "40 %",
+  "choice_d": "60 %",
+  "correct_answer": "A",
+  "explanation": "Shared variance is the square of the correlation: 0.4 squared is 0.16, or 16 percent. The remaining 84 percent is not accounted for by sleep.",
+  "wrongAnswerExplanations": {
+   "B": "This halves the correlation, which has no interpretation as shared variance.",
+   "C": "This reads the correlation itself as a percentage, skipping the squaring step.",
+   "D": "This is one minus the correlation; the variance left unexplained is one minus its square."
+  },
+  "variant": true
+ },
+ {
+  "id": "0ac0becb8ef757bd857e7820",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Median under skew",
+  "family": "Median under skew",
+  "difficulty": "medium",
+  "passage": {
+   "title": "What a graduate cohort earns",
+   "content": "A careers office reports the annual earnings of the eight members of one graduating cohort five years after graduation. Every member responded, so there is no missing data, and all figures are reported in thousands of currency units before tax.\n\nOne member founded a company that was sold during the fifth year, and her reported earnings include the proceeds. The office wishes to publish a single figure describing what a graduate of this cohort typically earns.\n\nTable 1  Earnings five years after graduation, in thousands\n28, 30, 31, 33, 35, 36, 38, 220"
+  },
+  "question_text": "What is the median of the eight earnings figures in Table 1?",
+  "choice_a": "33",
+  "choice_b": "34",
+  "choice_c": "35",
+  "choice_d": "56",
+  "correct_answer": "B",
+  "explanation": "With eight values in order, the median is the mean of the fourth and fifth: (33 plus 35) divided by two is 34. The mean of 56 exceeds seven of the eight figures.",
+  "wrongAnswerExplanations": {
+   "A": "This takes the lower of the two middle values rather than averaging them, which an even-sized set requires.",
+   "C": "This takes the upper of the two middle values, again without averaging the pair.",
+   "D": "This is the mean, which the single very large figure pulls well above the middle of the distribution."
+  },
+  "variant": true
+ },
+ {
+  "id": "edfc08442f3f94ceffb20496",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Choosing a measure of central tendency",
+  "family": "Choosing a measure of central tendency",
+  "difficulty": "easy",
+  "passage": {
+   "title": "What a graduate cohort earns",
+   "content": "A careers office reports the annual earnings of the eight members of one graduating cohort five years after graduation. Every member responded, so there is no missing data, and all figures are reported in thousands of currency units before tax.\n\nOne member founded a company that was sold during the fifth year, and her reported earnings include the proceeds. The office wishes to publish a single figure describing what a graduate of this cohort typically earns.\n\nTable 1  Earnings five years after graduation, in thousands\n28, 30, 31, 33, 35, 36, 38, 220"
+  },
+  "question_text": "Which figure should the careers office publish as the typical graduate's earnings, and why?",
+  "choice_a": "The mean, because it uses every observation in the cohort.",
+  "choice_b": "The mode, because it identifies the most commonly reported figure.",
+  "choice_c": "The range, because it shows how widely earnings are spread.",
+  "choice_d": "The median, because one extreme value distorts the mean.",
+  "correct_answer": "D",
+  "explanation": "The distribution is strongly skewed by one value, and the median is unaffected by how extreme that value is. The mean of this cohort sits above all but one member.",
+  "wrongAnswerExplanations": {
+   "A": "Using every observation is what makes the mean vulnerable here, since the single sale figure dominates the total.",
+   "B": "No figure in Table 1 repeats, so there is no mode to report.",
+   "C": "The range describes spread rather than a typical value, which is what the office wants to publish."
+  },
+  "variant": true
+ },
+ {
+  "id": "171e1150b019453d7256c8d2",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Positive predictive value",
+  "family": "Positive predictive value",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Screening a thousand attenders",
+   "content": "A clinic offers a brief questionnaire screen for a condition to 1000 consecutive attenders. Independent structured interviews, conducted by assessors who had not seen the questionnaire results, established that 50 of the attenders met criteria for the condition.\n\nAgainst those interviews the questionnaire detected 90 percent of the attenders who met criteria and correctly cleared 90 percent of those who did not. The clinic plans to offer a full assessment to everyone who screens positive.\n\nTable 1  Questionnaire result against interview diagnosis\nScreen positive: condition present 45;  condition absent 95\nScreen negative: condition present 5;  condition absent 855"
+  },
+  "question_text": "Of the attenders who screen positive, what percentage actually meet criteria for the condition?",
+  "choice_a": "5 %",
+  "choice_b": "32 %",
+  "choice_c": "47 %",
+  "choice_d": "90 %",
+  "correct_answer": "B",
+  "explanation": "Positive screens number 45 plus 95, or 140, of whom 45 have the condition. That is 32 percent, well below the sensitivity, because most attenders do not have the condition.",
+  "wrongAnswerExplanations": {
+   "A": "This is the prevalence of the condition among all attenders, which is the starting point rather than the answer.",
+   "C": "This divides the 45 true positives by the 95 false positives instead of by all 140 positive screens.",
+   "D": "This is the sensitivity, which asks what proportion of affected attenders screen positive, the reverse of the question."
+  },
+  "variant": true
+ },
+ {
+  "id": "db827b6efbf0413ce3c83099",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Prevalence and predictive value",
+  "family": "Prevalence and predictive value",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Screening a thousand attenders",
+   "content": "A clinic offers a brief questionnaire screen for a condition to 1000 consecutive attenders. Independent structured interviews, conducted by assessors who had not seen the questionnaire results, established that 50 of the attenders met criteria for the condition.\n\nAgainst those interviews the questionnaire detected 90 percent of the attenders who met criteria and correctly cleared 90 percent of those who did not. The clinic plans to offer a full assessment to everyone who screens positive.\n\nTable 1  Questionnaire result against interview diagnosis\nScreen positive: condition present 45;  condition absent 95\nScreen negative: condition present 5;  condition absent 855"
+  },
+  "question_text": "If the same questionnaire were used in a population where the condition is four times as common, with its detection properties unchanged, what would happen?",
+  "choice_a": "The proportion of positive screens that are correct would rise.",
+  "choice_b": "The sensitivity of the questionnaire would rise.",
+  "choice_c": "The specificity of the questionnaire would fall.",
+  "choice_d": "The proportion of negative screens that are correct would rise.",
+  "correct_answer": "A",
+  "explanation": "Raising prevalence increases true positives while leaving the false-positive rate applied to a smaller unaffected group. The share of positives that are genuine therefore rises, although the instrument itself is unchanged.",
+  "wrongAnswerExplanations": {
+   "B": "Sensitivity is a property of the instrument against the diagnosis and does not change with how common the condition is.",
+   "C": "Specificity, like sensitivity, is fixed by the instrument's performance and is stated to be unchanged.",
+   "D": "With more affected people in the population, more of them fall among the negatives, so that proportion falls instead."
+  },
+  "variant": true
+ },
+ {
+  "id": "c3f058556922ce50600a15be",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Regression to the mean",
+  "family": "Regression to the mean",
+  "difficulty": "hard",
+  "passage": {
+   "title": "The lowest scorers return",
+   "content": "A district tests all 900 of its pupils on a standard reading measure in September. The 90 pupils with the lowest scores are enrolled in a six-week support programme, and a randomly chosen 90 pupils from the middle of the distribution continue with their usual lessons as a comparison. Everyone is retested in November on a parallel form of the same measure.\n\nThe support group's mean rises by 7 points between the two tests, while the comparison group's mean is unchanged. The district's report attributes the whole of the 7-point rise to the programme.\n\nTable 1  Mean reading score\nSupport group (lowest 90):      September 41,  November 48\nComparison group (middle 90):   September 62,  November 62"
+  },
+  "question_text": "Which feature of the design most seriously undermines the district's conclusion?",
+  "choice_a": "The comparison group was drawn at random rather than matched on September scores.",
+  "choice_b": "The support group was selected for extreme scores, which regress toward the mean.",
+  "choice_c": "The two tests used parallel forms rather than the identical form.",
+  "choice_d": "The retest came only six weeks after the programme began.",
+  "correct_answer": "B",
+  "explanation": "Pupils chosen because they scored lowest include some who scored low partly by chance, and those pupils score nearer the average on retesting whatever is done. A group selected from the middle shows no such movement, which is precisely the pattern in Table 1.",
+  "wrongAnswerExplanations": {
+   "A": "Random selection from the middle is a reasonable way to form the comparison; the problem lies in how the support group was chosen.",
+   "C": "Parallel forms guard against practice on specific items and so strengthen the design rather than weakening it.",
+   "D": "A short follow-up limits what can be said about durability, but it does not explain a rise that would occur without any programme."
+  },
+  "variant": true
+ },
+ {
+  "id": "c0424d6343a0251ce45a028a",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Mediation versus moderation",
+  "family": "Mediation versus moderation",
+  "difficulty": "hard",
+  "passage": {
+   "title": "Exercise, sleep and mood",
+   "content": "A cohort of 1,200 adults wears an activity monitor for a fortnight and completes a daily mood diary and a sleep quality questionnaire. Investigators divide the cohort at the median of sleep quality and compute the correlation between weekly exercise minutes and mean mood within each half.\n\nExercise minutes did not differ between the two halves, and the mood diary was completed each morning before the day's activity was recorded.\n\nTable 1  Correlation between exercise minutes and mean mood\nBetter-sleeping half, 0.34;  poorer-sleeping half, 0.03"
+  },
+  "question_text": "Sleep quality, as used in Table 1, is best described as:",
+  "choice_a": "a mediator, because it lies on the path from exercise to mood.",
+  "choice_b": "a confounder, because it is associated with both exercise and mood.",
+  "choice_c": "a moderator, because it changes the strength of the relation.",
+  "choice_d": "a suppressor, because it conceals part of the relation.",
+  "correct_answer": "C",
+  "explanation": "A variable that specifies the conditions under which a relation appears is a moderator. A mediator explains how the relation comes about and must itself be affected by the predictor.",
+  "wrongAnswerExplanations": {
+   "A": "A mediator would have to be caused by exercise and in turn affect mood; here sleep quality specifies when the relation holds.",
+   "B": "A confounder would create a spurious relation across the whole sample, not a relation present in one subgroup and absent in another.",
+   "D": "A suppressor hides an association that emerges once it is controlled, whereas this variable splits the sample into groups that differ."
+  },
+  "variant": true
+ },
+ {
+  "id": "26aed532ae2ede07d30ccc93",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Volunteer sampling bias",
+  "family": "Volunteer sampling bias",
+  "difficulty": "medium",
+  "question_text": "A study of attitudes to exercise recruits through advertisements in gyms and reports that 86 percent of respondents exercise weekly. The clearest threat this creates is to:",
+  "choice_a": "internal validity, because an uncontrolled variable may explain the result.",
+  "choice_b": "construct validity, because the measure may not capture the attitude.",
+  "choice_c": "reliability, because repeated measurement would give different answers.",
+  "choice_d": "external validity, because the sample cannot represent the wider population.",
+  "correct_answer": "D",
+  "explanation": "Recruiting where the behaviour of interest is concentrated makes the sample unrepresentative, so the figure cannot be generalized. Nothing about the measure or its consistency is at issue.",
+  "wrongAnswerExplanations": {
+   "A": "Internal validity concerns whether the study supports its causal claim, and this study is descriptive rather than causal.",
+   "B": "The problem lies in who answered rather than in whether the questionnaire measures what it claims.",
+   "C": "A biased sample can give highly consistent answers; consistency is not what recruitment through gyms threatens."
+  },
+  "variant": true
+ },
+ {
+  "id": "21b40e3ca9b0e8c3c7f8c503",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Demand characteristics",
+  "family": "Demand characteristics",
+  "difficulty": "medium",
+  "passage": {
+   "title": "Telling participants the hypothesis",
+   "content": "Participants completed a forty-minute proofreading task, half of them with instrumental music playing. Within each of those conditions, half were told beforehand that the study tested whether music improves concentration and half were told only that the study concerned reading.\n\nErrors missed were counted by an assistant who did not know any participant's condition. Participants then rated how well they had concentrated on a 0 to 10 scale.\n\nTable 1  Mean errors missed, and mean self-rated concentration\nMusic, hypothesis given:    errors 12;  rating 7.8\nMusic, hypothesis withheld: errors 12;  rating 5.9\nSilence, hypothesis given:  errors 11;  rating 6.1\nSilence, hypothesis withheld: errors 12;  rating 6.0"
+  },
+  "question_text": "Which account best explains the pattern of errors and ratings in Table 1?",
+  "choice_a": "demand characteristics, with participants supplying the result they were told was expected.",
+  "choice_b": "the placebo effect, with the music producing a genuine improvement through expectation.",
+  "choice_c": "experimenter bias, with the researcher scoring the task in line with the hypothesis.",
+  "choice_d": "social desirability, with participants concealing poor concentration.",
+  "correct_answer": "A",
+  "explanation": "Concentration ratings rise only in the two cells where the hypothesis was given and music was playing, while the error counts do not move at all. The effect sits in the reporting rather than in performance.",
+  "wrongAnswerExplanations": {
+   "B": "Errors missed were essentially identical across all four cells, so no improvement in performance occurred for expectation to have produced.",
+   "C": "The assistant counting errors did not know any participant's condition, and it is the self-report rather than the error count that moved.",
+   "D": "Social desirability concerns presenting oneself favourably, whereas these reports follow the stated hypothesis rather than a flattering self-image."
+  },
+  "variant": true
+ },
+ {
+  "id": "0986685fdc65a978ed8753b1",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Double-blind design",
+  "family": "Double-blind design",
+  "difficulty": "easy",
+  "question_text": "In which respect does a double-blind trial improve on a trial in which only the participants are unaware of their assignment?",
+  "choice_a": "It assigns participants to groups at random rather than by the investigator's choice.",
+  "choice_b": "It also prevents the people assessing the outcome from knowing the assignment.",
+  "choice_c": "It ensures that the two groups are equal in size and composition.",
+  "choice_d": "It removes the placebo response from the treated group.",
+  "correct_answer": "B",
+  "explanation": "The second blind covers those who deliver the treatment and judge the outcome. Their expectations can shape ratings and care even when participants know nothing of their assignment.",
+  "wrongAnswerExplanations": {
+   "A": "Randomization is a separate feature that a single-blind trial can have in full.",
+   "C": "Group equivalence comes from randomization and stratification rather than from who is kept unaware.",
+   "D": "Blinding does not remove a placebo response; it makes it comparable across arms so that it cancels in the comparison."
+  },
+  "variant": true
+ },
+ {
+  "id": "5549ba3c38fceb81d9928948",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Case-control versus cohort design",
+  "family": "Case-control versus cohort design",
+  "difficulty": "medium",
+  "question_text": "Investigators studying a rare outcome assemble a group who already have it and a comparison group who do not, then ask both about past exposures. This design is:",
+  "choice_a": "a retrospective cohort study, which follows an existing record forward from exposure.",
+  "choice_b": "a cross-sectional study, which measures exposure and outcome at one time.",
+  "choice_c": "a case-control study, which is efficient for rare outcomes but relies on recalled exposure.",
+  "choice_d": "a randomized trial with a non-equivalent control group.",
+  "correct_answer": "C",
+  "explanation": "Starting from people who have the outcome and looking backwards at exposure is the case-control design. It suits rare outcomes and carries the characteristic vulnerability to inaccurate recall.",
+  "wrongAnswerExplanations": {
+   "A": "A retrospective cohort begins with exposure status and traces outcomes forward, whereas this study begins with the outcome.",
+   "B": "A cross-sectional study samples without regard to outcome status, and here cases were deliberately assembled.",
+   "D": "No exposure was assigned by the investigators, which any trial requires."
+  },
+  "variant": true
+ },
+ {
+  "id": "d875472fd50c1e5ae71efd56",
+  "section": "psych-soc",
+  "unit": "Research Methods & Statistics",
+  "topic": "Type I and Type II error",
+  "family": "Type I and Type II error",
+  "difficulty": "easy",
+  "question_text": "A trial concludes that a treatment works when in fact it does not. This conclusion is:",
+  "choice_a": "a Type II error, a false negative.",
+  "choice_b": "a loss of statistical power.",
+  "choice_c": "a failure of external validity.",
+  "choice_d": "a Type I error, a false positive.",
+  "correct_answer": "D",
+  "explanation": "Rejecting the hypothesis of no effect when no effect exists is the false positive, conventionally called a Type I error. Its complement, missing a real effect, is Type II.",
+  "wrongAnswerExplanations": {
+   "A": "A Type II error is a failure to detect an effect that is really there, which is the reverse of this case.",
+   "B": "Power concerns the chance of detecting a real effect and bears on Type II rather than Type I errors.",
+   "C": "External validity concerns whether a real finding generalizes, and here there is no real finding to generalize."
+  },
+  "variant": true
+ }
+]

@@ -5,6 +5,8 @@ import { buildReport, guidanceFor, verdictFor } from "../lib/exams/score";
 import { canTake, EXAMS } from "../lib/exams/registry";
 import { PLANS } from "../lib/billing";
 import type { Attempt, ExamQuestion, FullLengthExam } from "../lib/exams/types";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 
 test("the blueprint matches the published MCAT format", () => {
   assert.equal(TOTAL_QUESTIONS, 230);
@@ -263,4 +265,54 @@ test("no plan advertises more full-lengths than are open to sit", () => {
         `either open the missing form or change what the plan promises`,
     );
   }
+});
+
+/**
+ * Two forms must not hide the same answer key.
+ *
+ * Every section was keyed with `plan-answer-key.mjs <n>`, which returns the
+ * same sequence for the same count. Five forms, four sections, one planner —
+ * so the keys landed in identical positions. Measured on the shipped forms:
+ * Psych/Soc is identical across all five, Bio/Biochem across four, CARS
+ * across three.
+ *
+ * That defeats the point of selling five forms. A student who sits
+ * Full-Length 1 and keeps their answer sheet can copy it onto Full-Length 5's
+ * Psych/Soc and score full marks without reading a word. The letter spread
+ * was checked, the run length was checked, and nobody ever compared one form
+ * against another.
+ *
+ * The floor is not 25%: roughly a quarter of questions have choices whose
+ * order is fixed by their content — numeric sets must ascend, Roman ladders
+ * and labelled groups carry their own order — so their keys cannot move
+ * without rewriting the question. 60% leaves room for that while catching
+ * anything that is substantially the same sequence.
+ *
+ * scripts/rekey-exam-forms.mjs does the permutation. Applying it also means
+ * updating the arithmetic verifiers, which pin key letters by name.
+ */
+test("no two forms share an answer key", () => {
+  const sequences = new Map<string, string[]>();
+  for (const exam of EXAMS.filter(item => item.ready)) {
+    for (const section of SECTIONS) {
+      const path = join(import.meta.dirname, "..", "lib", "exams", "content", exam.id, `${section.id}.json`);
+      if (!existsSync(path)) continue;
+      const data = JSON.parse(readFileSync(path, "utf8")) as { questions: { correct: string }[] };
+      sequences.set(`${exam.id}/${section.id}`, data.questions.map(question => question.correct));
+    }
+  }
+
+  const offenders: string[] = [];
+  for (const [left, leftKeys] of sequences) {
+    for (const [right, rightKeys] of sequences) {
+      const [leftSection, rightSection] = [left.split("/")[1], right.split("/")[1]];
+      if (left >= right || leftSection !== rightSection) continue;
+      const length = Math.min(leftKeys.length, rightKeys.length);
+      let same = 0;
+      for (let index = 0; index < length; index += 1) if (leftKeys[index] === rightKeys[index]) same += 1;
+      const share = (same / length) * 100;
+      if (share > 60) offenders.push(`${left} and ${right} share ${share.toFixed(0)}% of their keys`);
+    }
+  }
+  assert.deepEqual(offenders, [], "a student can carry one form's answer sheet to another");
 });
