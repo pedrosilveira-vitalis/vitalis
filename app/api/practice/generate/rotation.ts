@@ -56,6 +56,15 @@ async function queryWithRetry(db: Pool, sql: string) {
     }
   }
 }
+/**
+ * The bundled questions, for callers that want them without the database.
+ *
+ * Quickfire reads this directly: it needs a round in one request with nothing
+ * to wait for, and catalog() may touch Postgres. Everything here ships with
+ * the deploy, so it is always available and costs nothing to serve.
+ */
+export const bundled = supplement;
+
 let cache: { rows: Entry[]; until: number; connected: boolean } | undefined;
 let pending: Promise<NonNullable<typeof cache>> | undefined;
 /**
