@@ -6,6 +6,11 @@ export const portalSchema = [
   `CREATE TABLE IF NOT EXISTS vitalis_profiles (
     email TEXT PRIMARY KEY, timezone TEXT NOT NULL, created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
   )`,
+  // Added after the table shipped, so it arrives as an alter rather than in the
+  // create above. Marketing email needs a standing record of who has asked not
+  // to receive it; "we deleted them from the list" is not that record, because
+  // the next import puts them back.
+  `ALTER TABLE vitalis_profiles ADD COLUMN IF NOT EXISTS marketing_opt_out BOOLEAN NOT NULL DEFAULT FALSE`,
   `CREATE TABLE IF NOT EXISTS vitalis_days (
     email TEXT NOT NULL REFERENCES vitalis_profiles(email), day DATE NOT NULL,
     answered BOOLEAN NOT NULL DEFAULT FALSE, PRIMARY KEY (email, day)

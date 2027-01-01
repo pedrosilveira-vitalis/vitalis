@@ -45,6 +45,17 @@ export default async function AdminPage() {
                 stopped working, that is the thing to know before reading
                 anything else on this page. */}
             <ServiceStatus />
+            <section className="px-10 pt-6">
+              <a href="/api/admin/students" download
+                 className="inline-block rounded-lg bg-[#245574] px-5 py-3 text-[15px] font-semibold text-[#f5f1ea]">
+                Download the student list (CSV)
+              </a>
+              <p className="mt-2 max-w-xl text-[13px] opacity-70">
+                Email, join date, plan, expiry, questions answered and last active day.
+                Anyone who has asked not to be marketed to is flagged rather than removed,
+                so the count never shifts under you.
+              </p>
+            </section>
             <AdminOverview />
           </>
         )}
