@@ -1,5 +1,5 @@
 import { auth } from "@/auth";
-import { db } from "@/lib/portal-db";
+import { portalDb } from "@/lib/portal-db";
 import { isAdmin } from "@/lib/engagement";
 
 export const dynamic = "force-dynamic";
@@ -21,6 +21,7 @@ export async function GET() {
   const email = session?.user?.email ?? null;
   if (!email || !isAdmin(email)) return new Response("Not found", { status: 404 });
 
+  const db = await portalDb();
   const result = await db.query(
     `SELECT p.email,
             to_char(MIN(p.created_at), 'YYYY-MM-DD')        AS joined,
