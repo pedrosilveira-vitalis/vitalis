@@ -25,6 +25,7 @@ export async function GET() {
     `SELECT p.email,
             to_char(MIN(p.created_at), 'YYYY-MM-DD')        AS joined,
             COALESCE(e.plan, 'free')                        AS plan,
+            COALESCE(MAX(e.amount_cents), 0)                AS paid_cents,
             to_char(MAX(e.expires_at), 'YYYY-MM-DD')        AS expires,
             COALESCE(SUM(d.answered), 0)                    AS answered,
             to_char(MAX(d.day), 'YYYY-MM-DD')               AS last_active,
@@ -36,7 +37,7 @@ export async function GET() {
    ORDER BY MIN(p.created_at) DESC NULLS LAST`,
   );
 
-  const header = "email,joined,plan,expires,questions_answered,last_active,opted_out";
+  const header = "email,joined,plan,paid_cents,expires,questions_answered,last_active,opted_out";
   const cell = (value: unknown) => {
     const text = value === null || value === undefined ? "" : String(value);
     // A leading =, +, - or @ is read as a formula by Excel and Sheets.
@@ -44,7 +45,7 @@ export async function GET() {
     return /[",\n]/.test(safe) ? `"${safe.replace(/"/g, '""')}"` : safe;
   };
   const body = result.rows.map(row => [
-    row.email, row.joined, row.plan, row.expires, row.answered, row.last_active, row.opted_out,
+    row.email, row.joined, row.plan, row.paid_cents, row.expires, row.answered, row.last_active, row.opted_out,
   ].map(cell).join(",")).join("\n");
 
   return new Response(`${header}\n${body}\n`, {

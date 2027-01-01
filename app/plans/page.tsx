@@ -3,17 +3,11 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import MainNav from "@/components/MainNav";
-import { LESSON_COUNT, PLANS, QUESTION_COUNT, formatPrice, type PlanId, type WindowDays } from "@/lib/billing";
+import { LESSON_COUNT, PLANS, QUESTION_COUNT, formatPrice, type PlanId } from "@/lib/billing";
 
 type Access = { signedIn: boolean; standing?: boolean; entitlement: { plan: PlanId; daysLeft: number | null } | null };
 
-const WINDOWS: { days: WindowDays; label: string; note: string }[] = [
-  { days: 90, label: "90 days", note: "One focused test cycle" },
-  { days: 180, label: "180 days", note: "Room for a retake" },
-];
-
 export default function PlansPage() {
-  const [days, setDays] = useState<WindowDays>(90);
   const [referral, setReferral] = useState("");
   const [busy, setBusy] = useState<PlanId | null>(null);
   const [error, setError] = useState("");
@@ -28,7 +22,7 @@ export default function PlansPage() {
     return () => { live = false; };
   }, []);
 
-  async function checkout(plan: PlanId) {
+  async function checkout(plan: PlanId, days: number) {
     setBusy(plan);
     setError("");
     try {
@@ -81,29 +75,11 @@ export default function PlansPage() {
           )}
         </section>
 
-        <section className="px-10 py-10 max-w-5xl mx-auto">
-          <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-3">Access window</div>
-          <div className="inline-flex rounded-2xl border-2 border-[#0c1a2e25] overflow-hidden">
-            {WINDOWS.map(window => (
-              <button
-                key={window.days}
-                type="button"
-                onClick={() => setDays(window.days)}
-                aria-pressed={days === window.days}
-                className={`px-6 py-3 text-left transition-colors ${
-                  days === window.days ? "bg-[#0c1a2e] text-[#f5f1ea]" : "hover:bg-[#0c1a2e0a]"
-                }`}
-              >
-                <div className="font-sans text-lg font-medium leading-none">{window.label}</div>
-                <div className={`font-sans text-[11px] mt-1 ${days === window.days ? "opacity-70" : "opacity-55"}`}>{window.note}</div>
-              </button>
-            ))}
-          </div>
-        </section>
-
         <section className="px-10 pb-10 grid md:grid-cols-2 gap-6 max-w-5xl mx-auto items-start">
           {PLANS.map(plan => {
-            const window = plan.windows.find(option => option.days === days)!;
+            // One window per plan now, so there is nothing to look up and
+            // nothing that can come back undefined.
+            const window = plan.windows[0];
             const discounted = window.listCents > window.priceCents;
             const featured = plan.id === "complete";
             return (
@@ -124,11 +100,11 @@ export default function PlansPage() {
                   )}
                 </div>
                 <div className="font-sans text-[11px] tracking-[0.14em] uppercase opacity-55 mt-2">
-                  {`${days} days of access · paid once`}
+                  {`${window.days} days of access · paid once`}
                 </div>
                 {discounted && (
                   <div className="font-sans text-[12px] text-[#245574] mt-2">
-                    Launch price. A tutor&rsquo;s referral code takes another {formatPrice(10000)} off.
+                    Launch price.
                   </div>
                 )}
 
@@ -159,7 +135,7 @@ export default function PlansPage() {
                 ) : (
                   <button
                     type="button"
-                    onClick={() => checkout(plan.id)}
+                    onClick={() => checkout(plan.id, window.days)}
                     disabled={busy !== null || !access}
                     className={`mt-7 w-full rounded-xl px-6 py-4 font-sans text-sm font-medium tracking-wide transition-opacity disabled:opacity-50 ${
                       featured ? "bg-[#245574] text-[#f5f1ea]" : "border-2 border-[#0c1a2e] hover:bg-[#0c1a2e] hover:text-[#f5f1ea]"
@@ -175,11 +151,11 @@ export default function PlansPage() {
 
         <section className="px-10 pb-12 max-w-5xl mx-auto">
           <label className="block max-w-sm">
-            <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Referral code (optional)</div>
+            <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Discount or referral code (optional)</div>
             <input
               value={referral}
               onChange={event => setReferral(event.target.value)}
-              placeholder="From your tutor"
+              placeholder="e.g. FIRSTTIME"
               className="w-full px-4 py-3 border-2 border-[#0c1a2e25] rounded-xl bg-transparent outline-none focus:border-[#245574] transition-colors font-sans"
             />
           </label>
@@ -205,10 +181,10 @@ export default function PlansPage() {
               </p>
             </div>
             <div>
-              <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">The live sessions</div>
+              <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Renewing</div>
               <p className="text-[13px] opacity-70 leading-relaxed">
-                Complete includes a live group review before every MCAT test date that falls inside your access
-                window. They&rsquo;re recorded if you can&rsquo;t make one.
+                Each plan is paid once and runs for its own window. Buy another when it ends &mdash; nothing
+                renews by itself and there is no subscription to cancel.
               </p>
             </div>
             <div>

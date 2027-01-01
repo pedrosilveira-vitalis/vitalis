@@ -12,7 +12,7 @@ import { isAdmin } from "./engagement";
  * fictitious price under FTC guidance and breaches Stripe's terms.
  */
 export type PlanId = "core" | "complete";
-export type WindowDays = 90 | 180;
+export type WindowDays = 30 | 60;
 
 export interface PlanWindow {
   days: WindowDays;
@@ -56,7 +56,7 @@ export const LESSON_COUNT = 250;
 export const PLANS: Plan[] = [
   {
     id: "core",
-    name: "Core",
+    name: "Basic",
     tagline: "The whole question bank, with a written explanation on every answer.",
     rank: 1,
     capabilities: { questions: true, lessons: false, liveReviews: false, fullLengths: 2 },
@@ -71,34 +71,30 @@ export const PLANS: Plan[] = [
       `The ${LESSON_COUNT} written lessons`,
       "The 28 unit cheat sheets",
       "Full-Lengths 3, 4 and 5",
-      "Live group review sessions",
       "Study guides",
     ],
     windows: [
-      { days: 90, priceCents: 14900, listCents: 14900 },
-      { days: 180, priceCents: 19900, listCents: 19900 },
+      { days: 30, priceCents: 5000, listCents: 5000 },
     ],
   },
   {
     id: "complete",
-    name: "Complete",
-    tagline: "Everything in Core, plus all 250 lessons and a live review before each test date.",
+    name: "Premium",
+    tagline: "Everything in Basic, plus all 250 lessons, all five full-lengths and the cheat sheets.",
     rank: 2,
-    capabilities: { questions: true, lessons: true, liveReviews: true, fullLengths: 5 },
+    capabilities: { questions: true, lessons: true, liveReviews: false, fullLengths: 5 },
     features: [
       `All ${LESSON_COUNT} lessons, reviewed line by line against published sources`,
       "All 28 unit cheat sheets, printable as PDFs",
       `All ${QUESTION_COUNT.toLocaleString()} practice questions with full explanations`,
       "All five full-length practice exams, timed and scored like the real thing",
-      "A live group review before every MCAT date in your window",
       "Any study guides we publish during your window, free",
       "Flashcards, flagged questions and the score calculator",
       "Ask Nori, your AI tutor, without limits",
     ],
     missing: [],
     windows: [
-      { days: 90, priceCents: 49900, listCents: 59900 },
-      { days: 180, priceCents: 64900, listCents: 74900 },
+      { days: 60, priceCents: 15000, listCents: 15000 },
     ],
   },
 ];
@@ -129,12 +125,29 @@ export function normalizeReferral(code: unknown): string | null {
 }
 
 /**
- * A referral only ever reduces a price that is genuinely listed higher. On Core,
- * where list and price are equal, a code changes nothing rather than cutting
- * into a margin that is not there.
+ * Promotional codes, as a percentage off the asking price.
+ *
+ * Separate from tutor referrals, which are a flat sum a tutor is paid on the
+ * back of, and which only apply where a list price is genuinely higher than
+ * what is charged. At the current prices list and price are equal everywhere,
+ * so a tutor code would do nothing; a promotional code has to cut the real
+ * price or it is not a discount.
+ */
+export const PROMO_PERCENT: Record<string, number> = { FIRSTTIME: 10 };
+
+/**
+ * What this code actually charges.
+ *
+ * A referral only ever reduces a price that is genuinely listed higher: where
+ * list and price are equal, it changes nothing rather than cutting into a
+ * margin that is not there. A promotional code is applied to the price itself
+ * and rounded to whole pence, so the number shown and the number charged are
+ * the same.
  */
 export function priceFor(plan: Plan, window: PlanWindow, referral: string | null): number {
   if (!referral) return window.priceCents;
+  const percent = PROMO_PERCENT[referral];
+  if (percent) return Math.max(Math.round(window.priceCents * (1 - percent / 100)), 0);
   if (window.listCents <= window.priceCents) return window.priceCents;
   return Math.max(window.priceCents - REFERRAL_DISCOUNT_CENTS, 0) || window.priceCents;
 }

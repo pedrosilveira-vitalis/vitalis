@@ -140,7 +140,7 @@ function upsell(): TourStep {
     label: "Locked",
     heading: "The lessons and cheat sheets are still shut.",
     says: "This part isn't on your plan yet — no rush, it's here if you want it.",
-    body: `${complete?.name ?? "Complete"} adds all 250 written lessons, the 28 printable cheat sheets and a live group review before each test date. You can move up at any point and we credit what you've already paid for the days you haven't used.`,
+    body: `${complete?.name ?? "Complete"} adds all 250 written lessons, the 28 printable cheat sheets and all five full-length exams. You can move up at any point and we credit what you've already paid for the days you haven't used.`,
     href: "/plans",
     cta: "See what Complete adds",
     prop: "lock",
