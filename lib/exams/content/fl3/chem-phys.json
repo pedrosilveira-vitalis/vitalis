@@ -245,17 +245,17 @@
    "passageId": "cp3-p1",
    "stem": "Which change to the dialyser or to its prescription would slow the removal of urea from the blood?",
    "choices": {
-    "A": "Doubling the membrane area at the same thickness.",
+    "A": "Adding urea to the dialysate until it reaches 12.5 mM.",
     "B": "Raising the blood flow so that the urea concentration at the membrane stays near 25 mM.",
-    "C": "Adding urea to the dialysate until it reaches 12.5 mM.",
+    "C": "Doubling the membrane area at the same thickness.",
     "D": "Halving the thickness of the membrane."
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Diffusive flow is proportional to the concentration difference across the membrane. Putting urea into the dialysate at 12.5 mM halves that difference, and so halves the flow out of the blood. Each of the other three changes either raises a quantity in the numerator of Fick's law or protects the gradient against being used up.",
    "wrong": {
-    "A": "Doubling the area doubles the flow, since area appears in the numerator of Fick's law.",
     "B": "Keeping the blood's urea high at the membrane preserves the concentration difference, so removal is faster rather than slower.",
-    "D": "Halving the thickness doubles the flow, because the thickness appears in the denominator."
+    "D": "Halving the thickness doubles the flow, because the thickness appears in the denominator.",
+    "C": "Doubling the area doubles the flow, since area appears in the numerator of Fick's law."
    },
    "category": "4B",
    "skill": "skill-1",
@@ -268,16 +268,16 @@
    "stem": "A unit replaces its glucose dialysate with a solution of the 4000 g/mol glucose polymer at the same mass concentration, and reports that water removal over an eight-hour dwell improves. Which explanation best accounts for the result?",
    "choices": {
     "A": "The polymer exerts a larger osmotic pressure than glucose at the same mass concentration, because osmotic pressure rises with particle size.",
-    "B": "The polymer dissociates in water into many osmotically active fragments, so the gradient it sets up is far larger from the outset.",
+    "B": "The polymer starts with a much smaller osmotic pressure, but crosses the peritoneum too slowly to be absorbed, so the gradient it does exert lasts the whole dwell.",
     "C": "The polymer raises the hydrostatic pressure inside the abdomen, and it is that pressure which drives the water across the peritoneum.",
-    "D": "The polymer starts with a much smaller osmotic pressure, but crosses the peritoneum too slowly to be absorbed, so the gradient it does exert lasts the whole dwell."
+    "D": "The polymer dissociates in water into many osmotically active fragments, so the gradient it sets up is far larger from the outset."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Osmotic pressure counts particles, so at equal mass concentration a 4000 g/mol polymer supplies about one twenty-second of the particles that glucose does, and its initial osmotic pressure is correspondingly small. What it offers instead is persistence: a molecule that large crosses the peritoneum slowly, so its gradient survives all eight hours, while glucose is absorbed and its gradient collapses within a few. Over a long dwell the smaller sustained gradient removes more water than the larger transient one.",
    "wrong": {
     "A": "Osmotic pressure depends on the number of dissolved particles rather than on their size, so at equal mass concentration the larger molecule supplies fewer particles and less pressure.",
-    "B": "A glucose polymer is held together by covalent glycosidic bonds and does not dissociate in water, so there are no fragments to count.",
-    "C": "Instilling a solution raises the pressure in the abdomen whatever the solute is, so this cannot explain a difference between two solutions of the same mass concentration."
+    "C": "Instilling a solution raises the pressure in the abdomen whatever the solute is, so this cannot explain a difference between two solutions of the same mass concentration.",
+    "D": "A glucose polymer is held together by covalent glycosidic bonds and does not dissociate in water, so there are no fragments to count."
    },
    "category": "5A",
    "skill": "skill-3",
@@ -289,17 +289,17 @@
    "passageId": "cp3-p2",
    "stem": "A compound is held back by the column only while it is dissolved in the stationary film. Which interaction holds a compound in a nonpolar film of this kind?",
    "choices": {
-    "A": "Hydrogen bonds donated by the film to the compound, which is why the polar compounds are retained longest.",
-    "B": "London dispersion forces, which strengthen as the compound's electron cloud grows larger and more polarisable.",
+    "A": "London dispersion forces, which strengthen as the compound's electron cloud grows larger and more polarisable.",
+    "B": "Hydrogen bonds donated by the film to the compound, which is why the polar compounds are retained longest.",
     "C": "Ion-dipole attractions between the compound and charged groups along the siloxane chain.",
     "D": "Reversible covalent bonds to the film, which break again as the oven temperature rises."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "A poly(dimethylsiloxane) film has no hydrogen to donate and no charge, so the only attraction it can offer is the instantaneous-dipole attraction of dispersion. Dispersion grows with the size and polarisability of the electron cloud, which is why the four standards come off in order of molecular size, caffeine at 11.4 min being held longer than the smaller nicotine at 8.1 min, and cocaine longest of all.",
    "wrong": {
-    "A": "The film's methyl groups carry no hydrogen bonded to oxygen or nitrogen, so it has no hydrogen bond to donate; on a nonpolar film the polar compounds are if anything the least retained.",
     "C": "Poly(dimethylsiloxane) is uncharged, so there are no ions in the film for a dipole to be attracted to; ion-dipole forces need a genuine ion.",
-    "D": "A covalent bond to the film would be chemisorption, not partition, and would not release the compound intact; retention here involves no bond making or breaking."
+    "D": "A covalent bond to the film would be chemisorption, not partition, and would not release the compound intact; retention here involves no bond making or breaking.",
+    "B": "The film's methyl groups carry no hydrogen bonded to oxygen or nitrogen, so it has no hydrogen bond to donate; on a nonpolar film the polar compounds are if anything the least retained."
    },
    "category": "5B",
    "skill": "skill-1",
@@ -334,16 +334,16 @@
    "stem": "A laboratory proposes reporting a positive amphetamine result on retention time alone. What is the strongest objection?",
    "choices": {
     "A": "Electron impact ionisation would then be unnecessary, and the expense of the instrument could not be justified.",
-    "B": "Retention times drift as a column ages, so a measured value cannot be compared with a library value at all.",
-    "C": "One column gives the same retention time to many compounds, while the mass spectrum adds a molecular mass and a fragmentation pattern for the same peak.",
+    "B": "One column gives the same retention time to many compounds, while the mass spectrum adds a molecular mass and a fragmentation pattern for the same peak.",
+    "C": "Retention times drift as a column ages, so a measured value cannot be compared with a library value at all.",
     "D": "Retention time does not depend on the stationary phase, so it carries no information about structure."
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Retention time is a single number and it is not unique: a urine extract holds hundreds of compounds, and any one column assigns many of them to the same narrow window. The mass spectrum describes the same peak a second and largely independent way, and it is the combination that makes an identification defensible.",
    "wrong": {
     "A": "What an instrument costs is not an objection to the reliability of a result, which is what the proposal turns on.",
-    "B": "Retention times do drift, which is why they are referenced to standards run on the same column; drift makes the measurement awkward rather than uninformative.",
-    "D": "Retention time depends strongly on the stationary phase, which is why a phase is chosen to suit the analyte; the claim made here is false."
+    "D": "Retention time depends strongly on the stationary phase, which is why a phase is chosen to suit the analyte; the claim made here is false.",
+    "C": "Retention times do drift, which is why they are referenced to standards run on the same column; drift makes the measurement awkward rather than uninformative."
    },
    "category": "5C",
    "skill": "skill-3",
@@ -444,16 +444,16 @@
    "stem": "Serum is run at pH 8.6 rather than at pH 7.4. What is the advantage of the higher pH?",
    "choices": {
     "A": "The proteins are denatured at pH 8.6, so their mobilities depend on mass alone.",
-    "B": "Every major serum protein lies well above its isoelectric point, so all carry net negative charge and travel the same way.",
-    "C": "The buffer conducts less current at pH 8.6, so the gel generates less heat during the run.",
+    "B": "The buffer conducts less current at pH 8.6, so the gel generates less heat during the run.",
+    "C": "Every major serum protein lies well above its isoelectric point, so all carry net negative charge and travel the same way.",
     "D": "Albumin sits at its isoelectric point at pH 8.6 and stays put, which marks the origin."
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Serum proteins have isoelectric points between roughly 4.5 and 7.3. A buffer at pH 8.6 is above all of them, so every protein is negatively charged and the whole sample spreads out along one direction instead of splitting into two groups on either side of the application point. Albumin, the most acidic, sits furthest above its isoelectric point and leads.",
    "wrong": {
     "A": "A buffer at pH 8.6 does not denature serum proteins, and the separation here depends on charge and size rather than on mass alone.",
-    "C": "A buffer's conductivity follows its ionic strength rather than which side of neutrality its pH falls on, and heating is controlled by limiting the current.",
-    "D": "Albumin's isoelectric point is about 4.7, nearly four units below the buffer pH, which is why it is the fastest of the four rather than stationary."
+    "D": "Albumin's isoelectric point is about 4.7, nearly four units below the buffer pH, which is why it is the fastest of the four rather than stationary.",
+    "B": "A buffer's conductivity follows its ionic strength rather than which side of neutrality its pH falls on, and heating is controlled by limiting the current."
    },
    "category": "5C",
    "skill": "skill-1",
@@ -466,16 +466,16 @@
    "stem": "Ammonium sulfate is added to serum until albumin comes out of solution. Which account of the precipitation is correct?",
    "choices": {
     "A": "The sulfate ion forms a covalent complex with albumin, and the complex is insoluble.",
-    "B": "The salt lowers the pH below albumin's isoelectric point, so the protein loses its charge and its solubility.",
+    "B": "The salt's ions compete for the water that hydrates albumin's polar surface, so protein molecules associate with one another instead.",
     "C": "The salt denatures albumin, and an unfolded chain cannot be hydrated at all.",
-    "D": "The salt's ions compete for the water that hydrates albumin's polar surface, so protein molecules associate with one another instead."
+    "D": "The salt lowers the pH below albumin's isoelectric point, so the protein loses its charge and its solubility."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "A dissolved protein is held in solution by hydrogen bonds and ion-dipole attractions between its polar and charged surface groups and the water around them. Added ions are hydrated too, and in quantity they take that water for themselves; the protein's exposed patches then find each other rather than the solvent, and it aggregates and falls out. The process is reversible, which is why salting out is used to concentrate proteins without spoiling them.",
    "wrong": {
     "A": "Sulfate makes no covalent bond to a protein. Salting out is reversed simply by dialysing the salt away, which a covalent complex would not allow.",
-    "B": "Ammonium sulfate solutions are close to neutral and are buffered here in any case, and albumin's isoelectric point near 4.7 is far below the buffer pH.",
-    "C": "Salting out leaves the protein folded and active, which is the point of using it; denaturing agents such as urea raise solubility rather than lower it."
+    "C": "Salting out leaves the protein folded and active, which is the point of using it; denaturing agents such as urea raise solubility rather than lower it.",
+    "D": "Ammonium sulfate solutions are close to neutral and are buffered here in any case, and albumin's isoelectric point near 4.7 is far below the buffer pH."
    },
    "category": "5B",
    "skill": "skill-1",
@@ -510,16 +510,16 @@
    "stem": "Which model best accounts for the swing times in Table 1?",
    "choices": {
     "A": "A simple pendulum with its whole mass at the foot, since it predicts the right trend with leg length.",
-    "B": "A uniform rod pivoted at the hip, which predicts 0.73 to 0.86 s across these four leg lengths.",
+    "B": "Neither model, because the measured times do not rise with leg length as a pendulum requires.",
     "C": "A simple pendulum whose mass sits at the knee, half way down the leg.",
-    "D": "Neither model, because the measured times do not rise with leg length as a pendulum requires."
+    "D": "A uniform rod pivoted at the hip, which predicts 0.73 to 0.86 s across these four leg lengths."
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The rod model gives a half period of \u03c0 times the square root of 2L over 3g: 0.73 s at 0.80 m, 0.78 s at 0.90 m, 0.82 s at 1.00 m and 0.86 s at 1.10 m, within about one per cent of every measurement. The mass of a leg is spread along its length rather than concentrated at the foot, and that is precisely the difference between the two models.",
    "wrong": {
     "A": "The simple pendulum with its mass at the foot predicts 0.90 to 1.05 s, more than 20 per cent longer than every measured swing; getting the trend right is not enough when all four values are wrong.",
     "C": "Putting the mass at the knee predicts 0.63 to 0.74 s, about 13 per cent shorter than the measurements, and shifts the error to the other side rather than removing it.",
-    "D": "The times do rise with leg length, from 0.74 s at 0.80 m to 0.86 s at 1.10 m, and they rise close to the square root of the length, which is what a pendulum requires."
+    "B": "The times do rise with leg length, from 0.74 s at 0.80 m to 0.86 s at 1.10 m, and they rise close to the square root of the length, which is what a pendulum requires."
    },
    "category": "4A",
    "skill": "skill-3",
@@ -553,17 +553,17 @@
    "passageId": "cp3-p4",
    "stem": "Each of the following would shorten the swing time of a leg modelled as a uniform rod pivoted at the hip EXCEPT",
    "choices": {
-    "A": "strapping a weight around the ankle.",
+    "A": "performing the same walk where the acceleration due to gravity is larger.",
     "B": "flexing the knee during the swing, which carries the lower leg closer to the hip.",
     "C": "driving the swing with the hip flexors, adding to the restoring torque that gravity supplies.",
-    "D": "performing the same walk where the acceleration due to gravity is larger."
+    "D": "strapping a weight around the ankle."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "A weight at the ankle sits further from the pivot than the rod's own centre of mass, so it adds more to the moment of inertia than it adds to the restoring torque, and the swing takes longer. This is why a heavy boot slows a stride rather than quickening it. Each of the other three changes either reduces the moment of inertia or increases the restoring torque.",
    "wrong": {
     "B": "Drawing the lower leg in reduces the moment of inertia about the hip far more than it reduces the restoring torque, so the swing quickens; this is what a runner does.",
     "C": "An added torque in the same sense as gravity's steepens the restoring effect, which raises the frequency and so shortens the swing.",
-    "D": "The period falls as the square root of g rises, so stronger gravity shortens the swing."
+    "A": "The period falls as the square root of g rises, so stronger gravity shortens the swing."
    },
    "category": "4A",
    "skill": "skill-1",
@@ -576,16 +576,16 @@
    "stem": "A subject swings a leg through twice the usual angle, staying within the small-angle limit. What follows?",
    "choices": {
     "A": "The swing takes twice as long, since the leg has twice as far to travel.",
-    "B": "The swing takes longer, but less than twice as long, because the leg also moves faster.",
+    "B": "The swing time is unchanged, while the peak angular speed and the stored energy both rise.",
     "C": "The swing time is unchanged, and the peak angular speed is unchanged with it, since the period sets the speed.",
-    "D": "The swing time is unchanged, while the peak angular speed and the stored energy both rise."
+    "D": "The swing takes longer, but less than twice as long, because the leg also moves faster."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Within the small-angle limit the period does not depend on amplitude: the larger arc is covered at a proportionally larger speed, so the time is the same. The peak angular speed is the amplitude times the angular frequency and so doubles, and the energy stored at the extreme of the swing goes as the square of the amplitude and so quadruples.",
    "wrong": {
     "A": "Doubling the arc does not double the time, because the peak speed doubles as well; that cancellation is what makes the motion harmonic.",
-    "B": "There is no residual lengthening: within the small-angle limit the two effects cancel exactly, which is why a pendulum clock keeps time as its swing decays.",
-    "C": "The swing time is indeed unchanged, but the peak angular speed is not; the leg covers twice the arc in the same time, so it must move faster."
+    "C": "The swing time is indeed unchanged, but the peak angular speed is not; the leg covers twice the arc in the same time, so it must move faster.",
+    "D": "There is no residual lengthening: within the small-angle limit the two effects cancel exactly, which is why a pendulum clock keeps time as its swing decays."
    },
    "category": "4A",
    "skill": "skill-1",
@@ -708,16 +708,16 @@
    "stem": "How much acetic acid and how much sodium acetate does the litre of formulation need, given that the two together come to 0.10 mol?",
    "choices": {
     "A": "0.029 mol acetic acid and 0.071 mol sodium acetate",
-    "B": "0.037 mol acetic acid and 0.063 mol sodium acetate",
-    "C": "0.050 mol acetic acid and 0.050 mol sodium acetate",
+    "B": "0.050 mol acetic acid and 0.050 mol sodium acetate",
+    "C": "0.037 mol acetic acid and 0.063 mol sodium acetate",
     "D": "0.063 mol acetic acid and 0.037 mol sodium acetate"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The ratio of base to acid has to be 1.7, and the two amounts have to sum to 0.10 mol. Dividing 0.10 mol in the proportion 1.7 to 1 gives 0.063 mol of sodium acetate and 0.037 mol of acetic acid. The larger share goes to the base, since the target pH lies above the pKa.",
    "wrong": {
     "A": "This divides the 0.10 mol in the ratio 2.4 to 1, the figure obtained by multiplying the pH difference by ten rather than raising ten to it.",
-    "C": "Equal amounts give a pH equal to the pKa, which is 4.76, not the 5.00 the formulation calls for.",
-    "D": "This is the right split in the wrong direction, putting the larger share in the acid; it would hold the solution at pH 4.52."
+    "D": "This is the right split in the wrong direction, putting the larger share in the acid; it would hold the solution at pH 4.52.",
+    "B": "Equal amounts give a pH equal to the pKa, which is 4.76, not the 5.00 the formulation calls for."
    },
    "category": "5A",
    "skill": "skill-2",
@@ -752,16 +752,16 @@
    "stem": "Which of the pairs in Table 1 is the best choice for a formulation held at pH 5.00?",
    "choices": {
     "A": "Lactic acid / lactate",
-    "B": "Acetic acid / acetate",
+    "B": "Dihydrogen phosphate / hydrogen phosphate",
     "C": "MES / MES anion",
-    "D": "Dihydrogen phosphate / hydrogen phosphate"
+    "D": "Acetic acid / acetate"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Capacity is greatest where the pH equals the pKa and is useful within about a unit on either side. Acetate's pKa of 4.76 lies 0.24 of a unit from the target, nearer than any other entry, so its two forms are the most evenly divided at pH 5.00 and it can absorb the most acid or base before the pH leaves the stable window.",
    "wrong": {
     "A": "Lactate's pKa of 3.86 is 1.14 units below the target, so at pH 5.00 more than 90 per cent of the pair would be in the lactate form, leaving little acid to take up added base.",
     "C": "MES has its pKa 1.10 units above the target, so at pH 5.00 it would be mostly in its acid form and poorly placed to absorb added acid.",
-    "D": "Phosphate's second pKa is 2.20 units above the target, which puts it well outside its useful range at pH 5.00."
+    "B": "Phosphate's second pKa is 2.20 units above the target, which puts it well outside its useful range at pH 5.00."
    },
    "category": "5E",
    "skill": "skill-3",
@@ -774,16 +774,16 @@
    "stem": "Which change would increase the buffer capacity of the formulation most?",
    "choices": {
     "A": "Adjusting the formulation from pH 5.00 to pH 4.76, the pKa of acetate.",
-    "B": "Replacing acetate with a pair of pKa 4.90 at the same total concentration and pH.",
+    "B": "Raising the total acetate concentration from 0.10 M to 0.20 M at the same pH.",
     "C": "Diluting the formulation twofold and readjusting it to pH 5.00.",
-    "D": "Raising the total acetate concentration from 0.10 M to 0.20 M at the same pH."
+    "D": "Replacing acetate with a pair of pKa 4.90 at the same total concentration and pH."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Capacity is proportional to the total concentration of the pair, and also to the product of the fractions in each form, which peaks when the pH equals the pKa. At pH 5.00 the pair is already split 63 to 37, giving a fraction product of 0.232 against a maximum of 0.250, so moving the pH onto the pKa could gain at most eight per cent. Doubling the concentration doubles the capacity outright, from about 0.053 to about 0.107 mol per litre per pH unit.",
    "wrong": {
     "A": "Sitting exactly at the pKa does maximise the fraction product, but at pH 5.00 that product is already within eight per cent of its maximum, so the gain is small.",
-    "B": "A pKa of 4.90 is nearer the working pH than 4.76 is, and the gain is real, but it comes through the same small fraction-product term and is a few per cent at best.",
-    "C": "Diluting halves the total concentration of the pair, and so halves the capacity rather than increasing it."
+    "C": "Diluting halves the total concentration of the pair, and so halves the capacity rather than increasing it.",
+    "D": "A pKa of 4.90 is nearer the working pH than 4.76 is, and the gain is real, but it comes through the same small fraction-product term and is a few per cent at best."
    },
    "category": "5A",
    "skill": "skill-1",
@@ -1017,15 +1017,15 @@
    "choices": {
     "A": "The net downward force on it is constant and equal to its weight.",
     "B": "The drag force on it is zero, because its acceleration is zero.",
-    "C": "Its weight is balanced by the buoyant force alone, the drag having fallen away.",
-    "D": "Its weight is balanced by the buoyant force and the drag together, so the net force is zero."
+    "C": "Its weight is balanced by the buoyant force and the drag together, so the net force is zero.",
+    "D": "Its weight is balanced by the buoyant force alone, the drag having fallen away."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "At the steady speed three forces act: weight downward, buoyancy upward, and drag upward because the motion is downward. They sum to zero, which is why the speed no longer changes. The acceleration is zero not because any one force has vanished but because the three cancel.",
    "wrong": {
     "A": "A constant net force would give a constant acceleration, so the aggregate would keep speeding up rather than settle at a steady rate.",
     "B": "Drag is what makes the acceleration zero. It is at its largest at the steady speed, not absent.",
-    "C": "Buoyancy alone cannot balance the weight, since the cell is denser than plasma; the drag makes up the difference."
+    "D": "Buoyancy alone cannot balance the weight, since the cell is denser than plasma; the drag makes up the difference."
    },
    "category": "4B",
    "skill": "skill-1",
@@ -1170,16 +1170,16 @@
    "stem": "A red cell is placed in a large volume of 0.30 M urea. Water crosses its membrane quickly and urea slowly. What happens to the cell?",
    "choices": {
     "A": "It neither shrinks nor swells at any stage, because the solution is isosmotic with its contents.",
-    "B": "It shrinks and stays shrunken, because urea cannot enter to restore the balance.",
-    "C": "It holds its volume at first and then swells, as urea enters and water follows it in.",
+    "B": "It holds its volume at first and then swells, as urea enters and water follows it in.",
+    "C": "It shrinks and stays shrunken, because urea cannot enter to restore the balance.",
     "D": "It swells and bursts immediately, because water always moves toward the more concentrated solution."
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Cell contents come to about 0.30 osmolar, so 0.30 M urea is isosmotic and no water moves while the urea is still outside. Urea then diffuses in down its own gradient, which raises the osmolarity inside, and water follows it; the cell swells and may lyse. Isosmotic is not the same as isotonic, because tonicity depends on which solutes the membrane keeps out.",
    "wrong": {
     "A": "Being isosmotic prevents only the first movement of water. A solute that can cross does cross, and once it is inside the balance no longer holds.",
-    "B": "Urea crosses red cell membranes readily, through a specific transporter as well as through the lipid, so it does not stay outside.",
-    "D": "Water moves toward the compartment of higher total solute concentration, and at the outset the two are equal, so nothing happens immediately."
+    "D": "Water moves toward the compartment of higher total solute concentration, and at the outset the two are equal, so nothing happens immediately.",
+    "C": "Urea crosses red cell membranes readily, through a specific transporter as well as through the lipid, so it does not stay outside."
    },
    "category": "5A",
    "skill": "skill-1",
@@ -1303,15 +1303,15 @@
    "choices": {
     "A": "half as long.",
     "B": "the same.",
-    "C": "twice as long.",
-    "D": "four times as long."
+    "C": "four times as long.",
+    "D": "twice as long."
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "The period of a simple pendulum goes as the square root of its length, so quadrupling the length multiplies the period by the square root of 4, which is 2. The mass of the aid and the size of the swing do not enter.",
    "wrong": {
     "A": "Halving the period would call for a length one quarter as great, not four times as great.",
     "B": "Length is the one property of a simple pendulum that does set its period; it is mass and amplitude that leave the period unchanged.",
-    "D": "Four times would follow if the period were proportional to the length itself, where it is proportional to the square root of the length."
+    "C": "Four times would follow if the period were proportional to the length itself, where it is proportional to the square root of the length."
    },
    "category": "4A",
    "skill": "skill-2",
@@ -1347,15 +1347,15 @@
    "choices": {
     "A": "Because the air is warmer than his skin, so convection adds heat instead of removing it.",
     "B": "Because the sweat glands stop secreting once the surrounding air is nearly saturated.",
-    "C": "Because evaporation follows the vapour pressure gap between the wet skin and the air, and that gap nearly vanishes.",
-    "D": "Because water's latent heat of vaporisation falls steeply as the surrounding humidity rises."
+    "C": "Because water's latent heat of vaporisation falls steeply as the surrounding humidity rises.",
+    "D": "Because evaporation follows the vapour pressure gap between the wet skin and the air, and that gap nearly vanishes."
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Sweat removes heat only as it evaporates, and the rate of evaporation follows the gap between the water vapour pressure at the wet skin and that in the air. In air at 95 per cent humidity the gap is small, so the sweat runs off the skin instead of evaporating from it and carries away almost none of the heat it was secreted to remove.",
    "wrong": {
     "A": "At 30 \u00b0C the air is cooler than skin at about 33 \u00b0C, so convection still removes heat rather than adding it.",
     "B": "Sweating continues, and often increases, in humid heat; it is not switched off by humidity, which is why the sweat is seen running off.",
-    "D": "The latent heat of vaporisation depends on temperature, not on the humidity of the air into which the water evaporates."
+    "C": "The latent heat of vaporisation depends on temperature, not on the humidity of the air into which the water evaporates."
    },
    "category": "5E",
    "skill": "skill-1",
@@ -1411,17 +1411,17 @@
    "passageId": null,
    "stem": "Which of the following compounds is NOT able to form an enolate when it is treated with hydroxide?",
    "choices": {
-    "A": "Benzaldehyde",
+    "A": "Acetone",
     "B": "Propanal",
-    "C": "Acetone",
+    "C": "Benzaldehyde",
     "D": "Cyclohexanone"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "An enolate forms by removing a hydrogen from a carbon next to a carbonyl group. Benzaldehyde's carbonyl carbon carries a hydrogen and a benzene ring, and the ring carbons have no hydrogen that is alpha to the carbonyl, so there is nothing for hydroxide to take. This is why benzaldehyde serves as the electrophilic partner in a crossed aldol condensation.",
    "wrong": {
     "B": "Propanal has two hydrogens on the carbon next to its carbonyl and forms an enolate readily; it self-condenses for exactly that reason.",
-    "C": "Acetone has six hydrogens alpha to its carbonyl, and its enolate is a standard nucleophile in aldol chemistry.",
-    "D": "Cyclohexanone has four alpha hydrogens, two on each side of the carbonyl, and forms an enolate easily."
+    "D": "Cyclohexanone has four alpha hydrogens, two on each side of the carbonyl, and forms an enolate easily.",
+    "A": "Acetone has six hydrogens alpha to its carbonyl, and its enolate is a standard nucleophile in aldol chemistry."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1433,17 +1433,17 @@
    "passageId": null,
    "stem": "Base-catalysed self-condensation of acetaldehyde gives 3-hydroxybutanal, which loses water on warming. What is the product of that elimination?",
    "choices": {
-    "A": "Butanal",
-    "B": "But-2-enal",
+    "A": "But-2-enal",
+    "B": "Butanal",
     "C": "Butan-2-one",
     "D": "Butane-1,3-diol"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The elimination takes the hydroxyl from carbon 3 together with a hydrogen from carbon 2, putting a double bond between those two carbons and leaving the aldehyde at carbon 1 untouched. The product is but-2-enal, whose double bond is conjugated with the carbonyl, and that conjugation is what makes the elimination favourable.",
    "wrong": {
-    "A": "Butanal would need the hydroxyl to be replaced by a hydrogen, which is a reduction rather than a loss of water.",
     "C": "Butan-2-one has its carbonyl at carbon 2 and no double bond between carbons; no rearrangement of the skeleton of that kind occurs here.",
-    "D": "Butane-1,3-diol would come from reducing the aldehyde group, which adds hydrogen rather than removing water."
+    "D": "Butane-1,3-diol would come from reducing the aldehyde group, which adds hydrogen rather than removing water.",
+    "B": "Butanal would need the hydroxyl to be replaced by a hydrogen, which is a reduction rather than a loss of water."
    },
    "category": "5D",
    "skill": "skill-2",

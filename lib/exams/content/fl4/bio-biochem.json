@@ -169,17 +169,17 @@
    "passageId": "bb4-p1",
    "stem": "Which of the following best explains why the acetyl-CoA carboxylase inhibitor raises the rate of palmitate oxidation?",
    "choices": {
-    "A": "it raises cytosolic citrate, and citrate activates the carnitine shuttle",
+    "A": "it lowers malonyl-CoA, relieving the inhibition of CPT-1 by that molecule",
     "B": "it diverts acetyl-CoA into the citric acid cycle within the cytosol",
     "C": "it increases the NADPH available to the first oxidative step of beta-oxidation",
-    "D": "it lowers malonyl-CoA, relieving the inhibition of CPT-1 by that molecule"
+    "D": "it raises cytosolic citrate, and citrate activates the carnitine shuttle"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The carboxylase makes malonyl-CoA, and the passage states that malonyl-CoA inhibits CPT-1. Blocking the carboxylase drops malonyl-CoA from 6.0 to 0.5 nmol/g, CPT-1 is no longer inhibited, acyl groups cross into the matrix, and oxidation rises from 4 to 20 nmol/h per mg. That the rise disappears when CPT-1 is blocked as well confirms the route.",
    "wrong": {
-    "A": "Citrate activates acetyl-CoA carboxylase, which is the enzyme being inhibited here; it has no activating action on the carnitine transfer step.",
     "B": "The citric acid cycle is in the mitochondrial matrix, not the cytosol, so acetyl-CoA cannot be fed into it without first being transported.",
-    "C": "The oxidative steps of beta-oxidation reduce FAD and NAD+, not NADP+, so a greater supply of NADPH would not raise the rate."
+    "C": "The oxidative steps of beta-oxidation reduce FAD and NAD+, not NADP+, so a greater supply of NADPH would not raise the rate.",
+    "D": "Citrate activates acetyl-CoA carboxylase, which is the enzyme being inhibited here; it has no activating action on the carnitine transfer step."
    },
    "category": "1D",
    "skill": "skill-2",
@@ -214,16 +214,16 @@
    "stem": "The investigators tested a condition containing both the carboxylase inhibitor and the CPT-1 inhibitor. That condition was included in order to:",
    "choices": {
     "A": "confirm that the carboxylase inhibitor does not reduce the number of attached cells",
-    "B": "measure the greatest rate of palmitate synthesis the cells can reach",
-    "C": "test whether the extra oxidation seen with the carboxylase inhibitor requires carnitine transfer",
+    "B": "test whether the extra oxidation seen with the carboxylase inhibitor requires carnitine transfer",
+    "C": "measure the greatest rate of palmitate synthesis the cells can reach",
     "D": "establish that labelled palmitate enters the cell without the help of a transporter"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The carboxylase inhibitor is proposed to raise oxidation indirectly, by removing malonyl-CoA from CPT-1. If that is the mechanism, blocking CPT-1 at the same time should abolish the rise, and it does: oxidation falls from 20 back to 2 nmol/h per mg while malonyl-CoA stays at 0.5. The paired condition converts a correlation into a test of the proposed route.",
    "wrong": {
     "A": "Cell attachment and protein content are reported separately in the third paragraph and are unchanged, so no extra condition is needed for that purpose.",
-    "B": "Synthesis in that condition is 1 nmol/h per mg, the lowest in the table; a maximal rate of synthesis would need a condition that stimulates the carboxylase.",
-    "D": "Entry of labelled palmitate is addressed by the statement that uptake of label was equal in every condition, which the added inhibitor does not test."
+    "D": "Entry of labelled palmitate is addressed by the statement that uptake of label was equal in every condition, which the added inhibitor does not test.",
+    "C": "Synthesis in that condition is 1 nmol/h per mg, the lowest in the table; a maximal rate of synthesis would need a condition that stimulates the carboxylase."
    },
    "category": "1D",
    "skill": "skill-3",
@@ -257,17 +257,17 @@
    "passageId": "bb4-p2",
    "stem": "Drug Y lengthens the time to 90% repolarisation from 300 to 420 ms and leaves the rate of rise of phase 0 unchanged. Which channel does drug Y most likely block?",
    "choices": {
-    "A": "the fast sodium channel that carries phase 0",
-    "B": "the delayed rectifier potassium channel that carries phase 3",
+    "A": "the delayed rectifier potassium channel that carries phase 3",
+    "B": "the fast sodium channel that carries phase 0",
     "C": "the L-type calcium channel that carries the plateau",
     "D": "the inward rectifier potassium channel that holds phase 4"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Repolarisation is carried by the delayed rectifier potassium current, so blocking it leaves the cell depolarised for longer and lengthens the action potential. The upstroke is untouched because it depends on the fast sodium current, and the resting potential is untouched because that is held by the inward rectifier. Both of those are unchanged by drug Y in Table 1.",
    "wrong": {
-    "A": "Blocking the fast sodium channel is what drug W does, and it cuts the rate of rise from 250 to 90 V/s; drug Y leaves the rate of rise at 250 V/s.",
     "C": "Blocking the L-type calcium current removes inward current from the plateau and shortens the action potential, which is the pattern seen with drug X.",
-    "D": "Blocking the inward rectifier depolarises the resting potential, as with drug Z; drug Y leaves the resting potential at -85 mV."
+    "D": "Blocking the inward rectifier depolarises the resting potential, as with drug Z; drug Y leaves the resting potential at -85 mV.",
+    "B": "Blocking the fast sodium channel is what drug W does, and it cuts the rate of rise from 250 to 90 V/s; drug Y leaves the rate of rise at 250 V/s."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -302,16 +302,16 @@
    "stem": "Drug Z blocks only the inward rectifier, yet the rate of rise of phase 0 falls from 250 to 150 V/s. Which explanation best accounts for that fall?",
    "choices": {
     "A": "the drug also blocks the fast sodium channel at the concentration used",
-    "B": "potassium current replaces sodium current as the carrier of the upstroke",
-    "C": "the depolarised resting potential leaves fewer fast sodium channels available to open",
+    "B": "the depolarised resting potential leaves fewer fast sodium channels available to open",
+    "C": "potassium current replaces sodium current as the carrier of the upstroke",
     "D": "intracellular sodium has risen, which lowers the driving force for sodium entry"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Fast sodium channels recover from inactivation only after the membrane has repolarised, and the passage states that the fraction available at rest falls steeply as the resting potential becomes less negative. Holding the cell at -65 mV instead of -85 mV therefore leaves a smaller pool of channels able to open, and the upstroke they generate is slower, even though the channel protein itself is untouched.",
    "wrong": {
     "A": "The passage states that each compound was used at a concentration that blocks a single channel type, so a second action on the sodium channel is excluded by design.",
-    "B": "Potassium current is outward at these potentials and would oppose depolarisation; it cannot generate an upstroke.",
-    "D": "Nothing in the experiment loads the cell with sodium, and a changed sodium gradient would alter the overshoot, which the passage reports as unchanged in amplitude."
+    "D": "Nothing in the experiment loads the cell with sodium, and a changed sodium gradient would alter the overshoot, which the passage reports as unchanged in amplitude.",
+    "C": "Potassium current is outward at these potentials and would oppose depolarisation; it cannot generate an upstroke."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -323,17 +323,17 @@
    "passageId": "bb4-p2",
    "stem": "Which of the following changes would be LEAST likely to lengthen the time to 90% repolarisation?",
    "choices": {
-    "A": "a mutation that increases the conductance of the delayed rectifier potassium channel",
+    "A": "a drug that reduces the current through the delayed rectifier potassium channel",
     "B": "a mutation that slows inactivation of the fast sodium channel",
-    "C": "a drug that reduces the current through the delayed rectifier potassium channel",
+    "C": "a mutation that increases the conductance of the delayed rectifier potassium channel",
     "D": "a mutation that increases calcium current through the L-type channel during the plateau"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "The action potential ends when outward potassium current exceeds the remaining inward current. A channel that carries more repolarising current ends the plateau sooner, so increasing the conductance of the delayed rectifier shortens the action potential rather than lengthening it; this is the opposite of what drug Y does.",
    "wrong": {
     "B": "Sodium channels that inactivate slowly leave a small inward current flowing through the plateau, which opposes repolarisation and lengthens the action potential.",
-    "C": "Reducing the delayed rectifier current is what drug Y does, and it lengthens the time to 90% repolarisation from 300 to 420 ms.",
-    "D": "More calcium entering during the plateau adds inward current that must be overcome before the cell can repolarise, so the plateau lasts longer."
+    "D": "More calcium entering during the plateau adds inward current that must be overcome before the cell can repolarise, so the plateau lasts longer.",
+    "A": "Reducing the delayed rectifier current is what drug Y does, and it lengthens the time to 90% repolarisation from 300 to 420 ms."
    },
    "category": "3B",
    "skill": "skill-1",
@@ -345,17 +345,17 @@
    "passageId": "bb4-p3",
    "stem": "Compound 5 inhibits both extracts and binds both large subunits. Which property best accounts for that lack of selectivity?",
    "choices": {
-    "A": "it binds 16S ribosomal RNA, which has no counterpart in a eukaryotic ribosome",
-    "B": "it acts at the peptidyl transferase centre, whose RNA core is conserved in both large subunits",
+    "A": "it acts at the peptidyl transferase centre, whose RNA core is conserved in both large subunits",
+    "B": "it binds 16S ribosomal RNA, which has no counterpart in a eukaryotic ribosome",
     "C": "it blocks the signal recognition particle as well as the ribosome itself",
     "D": "it prevents transcription of the messenger RNA in both extracts"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The passage separates the conserved catalytic cores of the two ribosomes from the less conserved surfaces around them. A compound that binds both the 50S and the 60S subunit is binding something the two share, and the peptidyl transferase centre built from large-subunit RNA is exactly that; selective drugs act instead on the surrounding surfaces, which differ.",
    "wrong": {
-    "A": "The 16S RNA is in the small subunit, not the large one, and its eukaryotic counterpart is the 18S RNA, so the premise of this choice is wrong twice over.",
     "C": "The signal recognition particle acts on proteins destined for a membrane and plays no part in a cell-free extract translating a soluble protein.",
-    "D": "A single messenger RNA was supplied ready-made to both extracts, so no transcription takes place and an inhibitor of transcription would have no effect."
+    "D": "A single messenger RNA was supplied ready-made to both extracts, so no transcription takes place and an inhibitor of transcription would have no effect.",
+    "B": "The 16S RNA is in the small subunit, not the large one, and its eukaryotic counterpart is the 18S RNA, so the premise of this choice is wrong twice over."
    },
    "category": "1B",
    "skill": "skill-2",
@@ -367,17 +367,17 @@
    "passageId": "bb4-p3",
    "stem": "After compound 3, the eukaryotic extract retains its ribosomes on the messenger RNA as polysomes. Which step is compound 3 most likely to block?",
    "choices": {
-    "A": "movement of the ribosome along the messenger RNA after each peptide bond is formed",
+    "A": "joining of the small and large subunits at the start codon",
     "B": "binding of the initiator transfer RNA to the small subunit",
     "C": "release of the finished chain by the release factor at the stop codon",
-    "D": "joining of the small and large subunits at the start codon"
+    "D": "movement of the ribosome along the messenger RNA after each peptide bond is formed"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Ribosomes that stay bound along the message have engaged it and then stopped moving, which is what blocking translocation produces: each ribosome is frozen mid-message with its chain unfinished. The polysome profile is therefore the diagnostic observation, and it distinguishes a block in elongation from a block in initiation.",
    "wrong": {
     "B": "If initiator transfer RNA could not bind, ribosomes would never engage the message, and the message would be left bare rather than loaded with polysomes.",
     "C": "A block at termination would strand ribosomes only at the stop codon, so each message would hold one stalled ribosome rather than a string of them.",
-    "D": "Preventing subunit joining blocks initiation, and the compound 2 result shows what that looks like: a message almost free of ribosomes."
+    "A": "Preventing subunit joining blocks initiation, and the compound 2 result shows what that looks like: a message almost free of ribosomes."
    },
    "category": "1B",
    "skill": "skill-2",
@@ -477,17 +477,17 @@
    "passageId": "bb4-p4",
    "stem": "The cytosine analogue raises acetylated histone at the promoter from 1.0 to 3.5 relative units, although it does not inhibit histone deacetylases. Which explanation best accounts for that rise?",
    "choices": {
-    "A": "the analogue is incorporated into histone tails and blocks deacetylation there",
-    "B": "losing the methyl marks removes the proteins that recruit the deacetylase to this promoter",
+    "A": "losing the methyl marks removes the proteins that recruit the deacetylase to this promoter",
+    "B": "the analogue is incorporated into histone tails and blocks deacetylation there",
     "C": "unmethylated DNA wraps more tightly around the nucleosome and exposes the lysine tails",
     "D": "the analogue increases the supply of acetyl-CoA used by histone acetyltransferases"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The passage describes methylated cytosine as acting indirectly: proteins that bind it recruit histone deacetylases. When the analogue is incorporated and methylation falls from 80% to 15%, those proteins have little left to bind, the deacetylase is no longer held at the promoter, and the acetylation placed there by acetyltransferases is no longer stripped away.",
    "wrong": {
-    "A": "The analogue is a cytosine analogue incorporated into DNA, as the passage states; histones are protein and contain no cytosine.",
     "C": "Tighter wrapping is the consequence of deacetylation, not of demethylation, and it makes the promoter less accessible rather than more.",
-    "D": "Nothing in the experiment alters central metabolism, and the deacetylase inhibitor raises acetylation to 6.0 without any change in acetyl-CoA supply."
+    "D": "Nothing in the experiment alters central metabolism, and the deacetylase inhibitor raises acetylation to 6.0 without any change in acetyl-CoA supply.",
+    "B": "The analogue is a cytosine analogue incorporated into DNA, as the passage states; histones are protein and contain no cytosine."
    },
    "category": "1B",
    "skill": "skill-2",
@@ -521,17 +521,17 @@
    "passageId": "bb4-p4",
    "stem": "Methylation of the promoter returns to 79% over 20 divisions after the analogue is washed out. Which activity is chiefly responsible for that return?",
    "choices": {
-    "A": "methylation of sites that carry no mark at all, by the activity that does not need a methylated parent strand",
-    "B": "copying of the marks from the parent strand, which retained them throughout the treatment",
+    "A": "copying of the marks from the parent strand, which retained them throughout the treatment",
+    "B": "methylation of sites that carry no mark at all, by the activity that does not need a methylated parent strand",
     "C": "methylation of histone lysine side chains, which this assay scores together with DNA methylation",
     "D": "reversion of the promoter sequence to its original content of cytosine-guanosine sites"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "The treatment left only 15% of the sites methylated, so most parent strands carry no mark to copy. Restoring the pattern from that starting point requires the activity the passage describes as placing methyl groups on sites that carry no mark at all; maintenance alone could only preserve the 15% that survived.",
    "wrong": {
-    "B": "Maintenance methylation acts only where the parent strand is already methylated, and after treatment 85% of the sites had lost the mark on both strands.",
     "C": "The share of methylated cytosine-guanosine sites is a measurement on DNA; histone methylation is a separate mark and is not what this figure reports.",
-    "D": "The passage states that the promoter sequence was identical in every condition, so the sites were never lost and have nothing to revert to."
+    "D": "The passage states that the promoter sequence was identical in every condition, so the sites were never lost and have nothing to revert to.",
+    "A": "Maintenance methylation acts only where the parent strand is already methylated, and after treatment 85% of the sites had lost the mark on both strands."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -588,16 +588,16 @@
    "stem": "The investigators plated the cells so that each colony arose from a single cell, and scored colonies one by one. What does that design allow them to conclude that a single measurement on the whole dish would not?",
    "choices": {
     "A": "whether the signals change the length of the cell cycle",
-    "B": "whether the defined medium contains enough nutrient for 10 days",
+    "B": "whether one population carries both programmes or two populations each carry one",
     "C": "whether RUNX2 messenger RNA rises when the bone morphogenetic protein is present",
-    "D": "whether one population carries both programmes or two populations each carry one"
+    "D": "whether the defined medium contains enough nutrient for 10 days"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "A dish given both signals would show both sets of markers however the cells are arranged. Only a cell-by-cell or colony-by-colony score can say whether single cells express both programmes or whether the culture has split into two committed groups, and it is the colony scoring that establishes the 35 and 40 per cent as separate populations.",
    "wrong": {
     "A": "Cycle length is read from the doubling times measured in parallel flasks, which are bulk cultures and need no clonal plating.",
-    "B": "Nutrient sufficiency is a property of the medium and would be tested by feeding schedules or by counting colonies, not by scoring them individually.",
-    "C": "The fifteenfold rise in RUNX2 messenger RNA is a bulk measurement, and the passage reports it from cultures rather than from single colonies."
+    "C": "The fifteenfold rise in RUNX2 messenger RNA is a bulk measurement, and the passage reports it from cultures rather than from single colonies.",
+    "D": "Nutrient sufficiency is a property of the medium and would be tested by feeding schedules or by counting colonies, not by scoring them individually."
    },
    "category": "2C",
    "skill": "skill-3",
@@ -610,16 +610,16 @@
    "stem": "The doubling time rises from 24 hours with no added signals to between 29 and 32 hours in every other condition. Which interpretation of that pattern is best?",
    "choices": {
     "A": "the added signals are toxic, since all of them slow the population down",
-    "B": "commitment is accompanied by slower division, whichever lineage is taken",
-    "C": "the medium is used up faster once colonies begin to mineralise",
+    "B": "the medium is used up faster once colonies begin to mineralise",
+    "C": "commitment is accompanied by slower division, whichever lineage is taken",
     "D": "slowing of division is what causes a progenitor to commit"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The passage states that a committed progenitor divides more slowly than an uncommitted one, and the measured doubling times follow that rule in both lineages and in the mixed condition. The change is modest and the same whichever programme is running, which is what a general consequence of commitment looks like.",
    "wrong": {
     "A": "Toxicity would reduce the number of colonies formed, and the passage states that no condition did so.",
-    "C": "The slowing is just as large in the cultures driven to the adipogenic path, where nothing is mineralised at all.",
-    "D": "The experiment manipulates the signals, not the rate of division, so it cannot show that slow division is the cause rather than the consequence of commitment."
+    "D": "The experiment manipulates the signals, not the rate of division, so it cannot show that slow division is the cause rather than the consequence of commitment.",
+    "B": "The slowing is just as large in the cultures driven to the adipogenic path, where nothing is mineralised at all."
    },
    "category": "2C",
    "skill": "skill-1",
@@ -720,16 +720,16 @@
    "stem": "A patient who has taken the inducing drug for a week is then given a standard oral dose of the test drug. Compared with an untreated patient, the plasma concentration of the test drug would be expected to be:",
    "choices": {
     "A": "higher, because more enzyme means more of the drug is bound and carried in plasma",
-    "B": "lower, because more enzyme in the liver clears the drug faster as it first passes through",
+    "B": "higher, because an induced enzyme saturates at a lower substrate concentration",
     "C": "unchanged, because the Michaelis constant of the enzyme is unchanged",
-    "D": "higher, because an induced enzyme saturates at a lower substrate concentration"
+    "D": "lower, because more enzyme in the liver clears the drug faster as it first passes through"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Induction raised the enzyme from 80 to 320 pmol/mg and Vmax from 4.0 to 16.0 nmol/min per mg, with the same catalytic efficiency per molecule. An oral dose passes through the liver before reaching the systemic circulation, so a fourfold greater oxidising capacity removes more of it on that first pass and the concentration reached in plasma is lower.",
    "wrong": {
     "A": "Cytochrome P450 is an enzyme of the hepatic endoplasmic reticulum, not a plasma carrier protein, so its amount does not determine how much drug plasma can hold.",
     "C": "An unchanged Michaelis constant means unchanged affinity, but the capacity has quadrupled, and it is capacity that sets the rate at the concentrations reached after a standard dose.",
-    "D": "Saturation is governed by the Michaelis constant, which is 10 micromolar in both preparations; induction raises the maximal rate instead."
+    "B": "Saturation is governed by the Michaelis constant, which is 10 micromolar in both preparations; induction raises the maximal rate instead."
    },
    "category": "1A",
    "skill": "skill-2",
@@ -742,16 +742,16 @@
    "stem": "The agonist and potassium chloride raise peak Ca\u00b2\u207a to 600 and 580 nM, yet the agonist gives more phosphorylation and more tension. Which explanation is best supported?",
    "choices": {
     "A": "the agonist opens voltage-gated channels, which deliver Ca\u00b2\u207a closer to myosin",
-    "B": "depolarisation by potassium chloride inactivates myosin light chain kinase",
+    "B": "the agonist also inhibits the phosphatase, so a given Ca\u00b2\u207a gives more phosphorylation",
     "C": "the fluorescent indicator reads Ca\u00b2\u207a too low during potassium depolarisation",
-    "D": "the agonist also inhibits the phosphatase, so a given Ca\u00b2\u207a gives more phosphorylation"
+    "D": "depolarisation by potassium chloride inactivates myosin light chain kinase"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Phosphorylation is set by the balance between the kinase and the phosphatase. Potassium chloride only depolarises, and at 580 nM it produces 40% phosphorylation; the agonist at a similar calcium concentration produces 55%, and blocking Rho-associated kinase pulls the agonist's figure down to 30%. That is the signature of an agonist that inhibits the phosphatase in addition to raising calcium.",
    "wrong": {
     "A": "Potassium chloride is the stimulus that works through voltage-gated channels, and it is the one that produces less tension at the same calcium concentration.",
-    "B": "If the kinase were inactivated, potassium chloride would give phosphorylation near the 8% seen with the kinase inhibitor rather than 40%.",
-    "C": "The passage states that the indicator was calibrated in every strip and that the calibration did not differ between strips."
+    "C": "The passage states that the indicator was calibrated in every strip and that the calibration did not differ between strips.",
+    "D": "If the kinase were inactivated, potassium chloride would give phosphorylation near the 8% seen with the kinase inhibitor rather than 40%."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -807,17 +807,17 @@
    "passageId": "bb4-p7",
    "stem": "Which explanation best accounts for the 35% tension the agonist still produces when Ca\u00b2\u207a has been omitted from the medium?",
    "choices": {
-    "A": "the agonist releases Ca\u00b2\u207a from the sarcoplasmic reticulum through IP\u2083 receptors",
+    "A": "removing external Ca\u00b2\u207a depolarises the membrane and opens voltage-gated channels",
     "B": "the kinase can phosphorylate the light chain without Ca\u00b2\u207a once the agonist is bound",
     "C": "the strip develops passive tension when external Ca\u00b2\u207a is withdrawn",
-    "D": "removing external Ca\u00b2\u207a depolarises the membrane and opens voltage-gated channels"
+    "D": "the agonist releases Ca\u00b2\u207a from the sarcoplasmic reticulum through IP\u2083 receptors"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Calcium rises to 300 nM even with none available outside the cell, so it must come from inside, and the passage names the sarcoplasmic reticulum as that store and IP\u2083 as the signal that opens it. The partial rise gives partial phosphorylation, 25%, and partial tension, 35%, which is consistent with a smaller calcium signal rather than a different mechanism.",
    "wrong": {
     "B": "The kinase is activated by the calcium-calmodulin complex, so without a calcium rise it would stay inactive, and phosphorylation would resemble the 5% of the unstimulated strip.",
     "C": "Passive tension is a property of a stretched strip, and these strips were held at fixed length, with no stimulus giving more than 2% tension.",
-    "D": "If voltage-gated channels were carrying the current, calcium would have to enter from the medium, which in this condition contains none."
+    "A": "If voltage-gated channels were carrying the current, calcium would have to enter from the medium, which in this condition contains none."
    },
    "category": "2A",
    "skill": "skill-2",
@@ -831,15 +831,15 @@
    "choices": {
     "A": "lower phosphorylation of the light chain and less tension at every Ca\u00b2\u207a concentration",
     "B": "no release of Ca\u00b2\u207a from the sarcoplasmic reticulum when the agonist is applied",
-    "C": "the same shift in the relation between Ca\u00b2\u207a and tension as the Rho-kinase inhibitor",
-    "D": "more phosphorylation and more tension at any given concentration of Ca\u00b2\u207a"
+    "C": "more phosphorylation and more tension at any given concentration of Ca\u00b2\u207a",
+    "D": "the same shift in the relation between Ca\u00b2\u207a and tension as the Rho-kinase inhibitor"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Phosphorylation is the balance of kinase and phosphatase activity. Removing the phosphatase leaves the kinase unopposed, so the same calcium signal leaves more of the light chain phosphorylated and generates more tension. This is the same direction of change the agonist achieves by way of Rho-associated kinase, which the passage describes as inhibiting the phosphatase.",
    "wrong": {
     "A": "Inhibiting the enzyme that removes the phosphate raises phosphorylation; it is inhibiting the kinase that lowers it, as the 8% value in Table 1 shows.",
     "B": "The phosphatase acts on the myosin light chain and has no part in calcium release, which the agonist triggers by way of IP\u2083.",
-    "C": "The Rho-kinase inhibitor relieves the phosphatase of inhibition and shifts the relation the other way, lowering phosphorylation from 55% to 30%."
+    "D": "The Rho-kinase inhibitor relieves the phosphatase of inhibition and shifts the relation the other way, lowering phosphorylation from 55% to 30%."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -852,16 +852,16 @@
    "stem": "Supplying the autoinducer in the medium restores the biofilm of the synthesis-deficient mutant from 0.20 to 0.96 absorbance units. What does that result establish?",
    "choices": {
     "A": "the autoinducer is a nutrient that this mutant can no longer make for itself",
-    "B": "the mutant carries a second mutation in the genes of the matrix",
-    "C": "the mutant can still respond to the signal and has lost only the ability to make it",
+    "B": "the mutant can still respond to the signal and has lost only the ability to make it",
+    "C": "the mutant carries a second mutation in the genes of the matrix",
     "D": "the signal is read only after the matrix has already been laid down"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "A strain that cannot make the signal but behaves normally when the signal is handed to it has an intact receptor, an intact regulator and intact matrix genes. The defect is confined to synthesis, which is what the mutation was designed to remove, and the restored biomass of 0.96 against a wild-type 1.00 shows how complete that restoration is.",
    "wrong": {
     "A": "A nutrient supports growth, and this strain grows in suspension to an optical density of 0.79, the same as the wild type's 0.80.",
-    "B": "A second mutation in the matrix genes would leave the strain unable to build a biofilm whether or not the signal was supplied.",
-    "D": "If the signal acted only after the matrix existed, supplying it to a strain with no biofilm could not produce one."
+    "D": "If the signal acted only after the matrix existed, supplying it to a strain with no biofilm could not produce one.",
+    "C": "A second mutation in the matrix genes would leave the strain unable to build a biofilm whether or not the signal was supplied."
    },
    "category": "2B",
    "skill": "skill-1",
@@ -918,16 +918,16 @@
    "stem": "Which observation would be LEAST consistent with the view that the matrix protects biofilm cells by slowing the antibiotic's approach?",
    "choices": {
     "A": "a dye of the same size as the antibiotic reaches the base of a wild-type biofilm only after several hours",
-    "B": "cells scraped from a wild-type biofilm and suspended as single cells remain as tolerant as they were in the film",
-    "C": "cells in the well of the matrix-deficient mutant survive at 2%, little better than its planktonic cells at 0.6%",
+    "B": "cells in the well of the matrix-deficient mutant survive at 2%, little better than its planktonic cells at 0.6%",
+    "C": "cells scraped from a wild-type biofilm and suspended as single cells remain as tolerant as they were in the film",
     "D": "tolerance of a wild-type biofilm falls sharply when an enzyme that digests the matrix polysaccharide is added"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "A barrier can only work while the cells are behind it. Cells that keep their tolerance after the matrix has been left behind must owe it to something they carry with them, such as the slow growth the passage describes in cells deep inside the film, so that observation argues against the barrier explanation rather than for it.",
    "wrong": {
     "A": "This is consistent: it measures the delay in penetration directly, which is exactly what a barrier is supposed to produce.",
-    "C": "This is consistent: a strain with no matrix gains almost nothing from sitting in a well, which is what the barrier view predicts.",
-    "D": "This is consistent: removing the proposed barrier removes the protection, which is the test a barrier explanation invites."
+    "D": "This is consistent: removing the proposed barrier removes the protection, which is the test a barrier explanation invites.",
+    "B": "This is consistent: a strain with no matrix gains almost nothing from sitting in a well, which is what the barrier view predicts."
    },
    "category": "2B",
    "skill": "skill-2",
@@ -961,17 +961,17 @@
    "passageId": "bb4-p9",
    "stem": "Subject 3 has a raised thyroid-stimulating hormone together with a raised free thyroxine. Which explanation best accounts for that combination?",
    "choices": {
-    "A": "the thyroid has become insensitive to thyroid-stimulating hormone, so more is needed",
+    "A": "thyroid-stimulating hormone is being secreted by tissue that does not answer to feedback",
     "B": "the assay is detecting thyroxine bound to its carrier proteins as though it were free",
-    "C": "thyroid-stimulating hormone is being secreted by tissue that does not answer to feedback",
+    "C": "the thyroid has become insensitive to thyroid-stimulating hormone, so more is needed",
     "D": "removal of iodine from thyroxine has failed, so no feedback signal is generated"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "In an intact axis a free thyroxine of 34 pmol/L would shut off thyroid-stimulating hormone, as it does in subject 4. A high value of both hormones at once means the source of the stimulating hormone is not listening to the hormone it provokes, and the blunted 1.2-fold response to injected releasing hormone fits a source that is already secreting without regard to the hypothalamus.",
    "wrong": {
-    "A": "A gland insensitive to stimulation would deliver too little hormone, not a free thyroxine well above the top of the reference range.",
     "B": "The passage states that binding proteins were normal in all five subjects and that total thyroxine moved with free thyroxine.",
-    "D": "Free triiodothyronine is 9.0 pmol/L, above the reference range, so the removal of iodine from thyroxine is clearly proceeding."
+    "D": "Free triiodothyronine is 9.0 pmol/L, above the reference range, so the removal of iodine from thyroxine is clearly proceeding.",
+    "C": "A gland insensitive to stimulation would deliver too little hormone, not a free thyroxine well above the top of the reference range."
    },
    "category": "3A",
    "skill": "skill-1",
@@ -985,15 +985,15 @@
    "choices": {
     "A": "total thyroxine, including the fraction bound to carrier proteins",
     "B": "the ratio of free triiodothyronine to free thyroxine in plasma",
-    "C": "urinary iodide excretion over 24 hours",
-    "D": "free thyroxine after several days of injected thyroid-stimulating hormone"
+    "C": "free thyroxine after several days of injected thyroid-stimulating hormone",
+    "D": "urinary iodide excretion over 24 hours"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Subject 5 has a low free thyroxine with a thyroid-stimulating hormone of 0.2 mIU/L, so the gland has not been asked to work. Supplying the missing stimulus tests the gland directly: a thyroid that responds with a rise in free thyroxine was never the problem, which places the defect in the pituitary.",
    "wrong": {
     "A": "Total thyroxine moves with the free fraction when binding proteins are normal, which the passage reports, so it adds nothing about where the defect lies.",
     "B": "This ratio reflects conversion of one hormone to the other in peripheral tissues and is low in both pituitary and thyroid failure.",
-    "C": "Iodide excretion follows dietary intake and says nothing about whether the gland can respond to stimulation."
+    "D": "Iodide excretion follows dietary intake and says nothing about whether the gland can respond to stimulation."
    },
    "category": "3A",
    "skill": "skill-3",
@@ -1027,17 +1027,17 @@
    "passageId": "bb4-p10",
    "stem": "Cells lacking adaptor R respond to neither stimulus, while cells lacking receptor P or receptor Q respond to one. Which conclusion is best supported?",
    "choices": {
-    "A": "the two receptors pass their signals through the same adaptor",
+    "A": "the two receptors share the domain that binds their ligands",
     "B": "adaptor R is the receptor for both of the ligands used",
     "C": "adaptor R is needed for these macrophages to survive in culture",
-    "D": "the two receptors share the domain that binds their ligands"
+    "D": "the two receptors pass their signals through the same adaptor"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Each receptor knockout removes one response and leaves the other intact, which shows that each receptor serves one ligand. The adaptor knockout removes both, so the two separate receptors must converge on it, which is the arrangement the passage describes when it says the signal passes through an adaptor to a transcription factor.",
    "wrong": {
     "B": "A receptor is identified by the loss of a single response when it is removed; losing both responses marks a shared step downstream instead.",
     "C": "The passage states that all four lines grew at the same rate without stimulation, and unstimulated secretion was below 50 pg/mL in every line.",
-    "D": "A shared binding domain would be ruled out by the receptor knockouts, each of which abolishes the response to only one of the two ligands."
+    "A": "A shared binding domain would be ruled out by the receptor knockouts, each of which abolishes the response to only one of the two ligands."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1051,15 +1051,15 @@
    "choices": {
     "A": "the compound degrades double-stranded RNA before it can reach a receptor",
     "B": "signalling from receptor P does not require the cytosolic transcription factor",
-    "C": "double-stranded RNA is read by a cytosolic sensor that works only at low pH",
-    "D": "receptor Q meets its ligand in an acidified endosome, while receptor P acts at the surface"
+    "C": "receptor Q meets its ligand in an acidified endosome, while receptor P acts at the surface",
+    "D": "double-stranded RNA is read by a cytosolic sensor that works only at low pH"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The passage divides these receptors into those that meet their ligand outside the cell and those that meet it in an endosome whose acidification their signalling needs. A compound that blocks acidification removes only the response to double-stranded RNA, which places receptor Q in the endosomal group and receptor P, whose ligand is the lipopolysaccharide, at the plasma membrane.",
    "wrong": {
     "A": "The compound prevents endosomes from acidifying, which is a change to a compartment rather than to the ligand, and nothing in the experiment gives it the power to destroy RNA.",
     "B": "Both responses are abolished in cells lacking adaptor R, so both routes converge on the same downstream machinery.",
-    "C": "A cytosolic sensor would be bathed in cytosol at neutral pH, so its activity could not depend on the acidification of a vesicle."
+    "D": "A cytosolic sensor would be bathed in cytosol at neutral pH, so its activity could not depend on the acidification of a vesicle."
    },
    "category": "2A",
    "skill": "skill-2",
@@ -1071,17 +1071,17 @@
    "passageId": "bb4-p10",
    "stem": "What is the purpose of the condition in which both ligands were given together?",
    "choices": {
-    "A": "to test whether the two receptors act independently or share a step that limits the response",
-    "B": "to raise the cytokine signal above the lower limit of detection of the assay",
+    "A": "to raise the cytokine signal above the lower limit of detection of the assay",
+    "B": "to test whether the two receptors act independently or share a step that limits the response",
     "C": "to check that neither preparation of ligand is contaminated with the other",
     "D": "to measure how long the adaptor remains bound to each receptor"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Two independent routes should give a response close to the sum of their separate responses. Wild-type cells give 4200 and 2600 separately and 6500 together, slightly less than the sum of 6800, so the two routes are largely independent but begin to run into a shared limit. The combined condition is the only one that can show this.",
    "wrong": {
-    "B": "Each ligand alone already gives thousands of pg/mL against an unstimulated value below 50, so detection is not in doubt.",
     "C": "Cross-contamination is tested by the receptor knockouts: cells lacking receptor P still respond fully to double-stranded RNA alone.",
-    "D": "The duration of an interaction between proteins would be measured by a binding experiment over time, not by adding two ligands at once."
+    "D": "The duration of an interaction between proteins would be measured by a binding experiment over time, not by adding two ligands at once.",
+    "A": "Each ligand alone already gives thousands of pg/mL against an unstimulated value below 50, so detection is not in doubt."
    },
    "category": "3B",
    "skill": "skill-3",
@@ -1116,16 +1116,16 @@
    "stem": "A short peptide is dissolved in a buffer at pH 7.0. Which of its side chains is most likely to carry a net positive charge at that pH?",
    "choices": {
     "A": "aspartate",
-    "B": "cysteine",
-    "C": "lysine",
+    "B": "lysine",
+    "C": "cysteine",
     "D": "tyrosine"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The side chain amine of lysine has a pKa near 10.5, so at pH 7.0 it sits more than three units below its pKa and is almost entirely protonated, giving an ammonium group with a positive charge. A group is protonated when the pH is below its pKa, and the further below, the more completely.",
    "wrong": {
     "A": "The carboxylic acid of aspartate has a pKa near 3.9, so at pH 7.0 it is deprotonated and carries a negative charge.",
-    "B": "The thiol of cysteine has a pKa near 8.3; at pH 7.0 it is mostly protonated, but a protonated thiol is neutral rather than positive.",
-    "D": "The phenol of tyrosine has a pKa near 10.1, so it too is protonated at pH 7.0, and a protonated phenol is uncharged."
+    "D": "The phenol of tyrosine has a pKa near 10.1, so it too is protonated at pH 7.0, and a protonated phenol is uncharged.",
+    "C": "The thiol of cysteine has a pKa near 8.3; at pH 7.0 it is mostly protonated, but a protonated thiol is neutral rather than positive."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -1137,17 +1137,17 @@
    "passageId": null,
    "stem": "A triacylglycerol rich in oleate melts at a much lower temperature than one rich in stearate, although both fatty acids have 18 carbons. Which feature best accounts for the difference?",
    "choices": {
-    "A": "the shorter hydrocarbon chain of oleate",
+    "A": "the kink introduced by a cis double bond, which prevents close packing",
     "B": "hydrogen bonds formed between unsaturated chains",
-    "C": "the kink introduced by a cis double bond, which prevents close packing",
+    "C": "the shorter hydrocarbon chain of oleate",
     "D": "repulsion between the free carboxylate groups of the chains"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Oleate carries one cis double bond, and the bend it forces on the chain stops neighbouring chains from lying flat against one another. Weaker and fewer van der Waals contacts between poorly packed chains mean less energy is needed to melt the solid, so the melting point falls.",
    "wrong": {
-    "A": "Both fatty acids have 18 carbons, as the question states, so chain length cannot be the difference between them.",
     "B": "A hydrocarbon chain has no hydrogen bond donor or acceptor, whether or not it contains a double bond.",
-    "D": "In a triacylglycerol all three carboxyl groups are esterified to glycerol, so there are no free carboxylates to repel one another."
+    "D": "In a triacylglycerol all three carboxyl groups are esterified to glycerol, so there are no free carboxylates to repel one another.",
+    "C": "Both fatty acids have 18 carbons, as the question states, so chain length cannot be the difference between them."
    },
    "category": "1D",
    "skill": "skill-1",
@@ -1204,16 +1204,16 @@
    "stem": "Which feature of a mature eukaryotic messenger RNA is required for the small ribosomal subunit to recognise it and begin scanning for the start codon?",
    "choices": {
     "A": "a poly-A tail at the 3' end",
-    "B": "a 7-methylguanosine cap at the 5' end",
-    "C": "methylation of cytosines within the coding sequence",
+    "B": "methylation of cytosines within the coding sequence",
+    "C": "a 7-methylguanosine cap at the 5' end",
     "D": "a purine-rich sequence upstream of the start codon that pairs with ribosomal RNA"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The cap added to the 5' end is bound by an initiation factor that in turn recruits the small subunit, which then moves along the message until it meets a start codon in a favourable context. Without the cap the message is both poorly initiated and rapidly degraded.",
    "wrong": {
     "A": "The poly-A tail lengthens the life of the message and helps its export, and it stimulates initiation indirectly, but the subunit is not recruited to it.",
-    "C": "Methylation of cytosine is a mark on DNA that affects transcription; it is not a feature of a mature messenger RNA that ribosomes read.",
-    "D": "A purine-rich sequence pairing with ribosomal RNA is how a bacterial ribosome finds a start codon, and eukaryotic messages have no such element."
+    "D": "A purine-rich sequence pairing with ribosomal RNA is how a bacterial ribosome finds a start codon, and eukaryotic messages have no such element.",
+    "B": "Methylation of cytosine is a mark on DNA that affects transcription; it is not a feature of a mature messenger RNA that ribosomes read."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -1247,17 +1247,17 @@
    "passageId": null,
    "stem": "A gamete is found to contain two copies of one chromosome that are identical in sequence over nearly their whole length. Which event best explains this?",
    "choices": {
-    "A": "failure of the two homologues to separate at the first meiotic division",
+    "A": "failure of sister chromatids to separate at the second meiotic division",
     "B": "a crossover between homologues during prophase of the first meiotic division",
-    "C": "failure of sister chromatids to separate at the second meiotic division",
+    "C": "failure of the two homologues to separate at the first meiotic division",
     "D": "replication of that chromosome during the first mitotic division after fertilisation"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Sister chromatids are copies of a single chromosome, so they match except where a crossover has swapped a segment with the homologue, while two homologues differ at every site where the parents' alleles differ. A near-identical pair in one gamete therefore came from sisters that failed to part, which happens at the second meiotic division, after the homologues have already been separated.",
    "wrong": {
-    "A": "Failure at the first division delivers both homologues to one cell, and those two chromosomes differ in sequence wherever the individual is heterozygous.",
     "B": "A crossover exchanges material between homologues without changing how many chromosomes each gamete receives.",
-    "D": "An event after fertilisation cannot change what the gamete contained, and the extra copy was found in the gamete itself."
+    "D": "An event after fertilisation cannot change what the gamete contained, and the extra copy was found in the gamete itself.",
+    "C": "Failure at the first division delivers both homologues to one cell, and those two chromosomes differ in sequence wherever the individual is heterozygous."
    },
    "category": "1C",
    "skill": "skill-1",
@@ -1271,15 +1271,15 @@
    "choices": {
     "A": "the desmosome, which links the intermediate filaments of neighbouring cells",
     "B": "the gap junction, which joins the cytoplasm of neighbouring cells",
-    "C": "the tight junction, which seals the space between neighbouring cells",
-    "D": "the basal lamina, which anchors the sheet to the connective tissue beneath"
+    "C": "the basal lamina, which anchors the sheet to the connective tissue beneath",
+    "D": "the tight junction, which seals the space between neighbouring cells"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Resistance measured across an epithelium is set almost entirely by how well the space between the cells is sealed, because ions that cannot pass between the cells must cross two membranes instead. Breaking the seal leaves a low-resistance paracellular route while the mechanical attachments, which are separate structures, still hold the cells together.",
    "wrong": {
     "A": "Desmosomes carry mechanical load, so losing them would loosen the sheet; the question states that the cells remain firmly attached.",
     "B": "A gap junction connects the interiors of two cells and does nothing to seal the space between them against ions crossing the sheet.",
-    "D": "The basal lamina lies beneath the sheet and is not part of the barrier between the two compartments the measurement spans."
+    "C": "The basal lamina lies beneath the sheet and is not part of the barrier between the two compartments the measurement spans."
    },
    "category": "2A",
    "skill": "skill-1",
@@ -1292,16 +1292,16 @@
    "stem": "Why does myelination increase the speed at which an action potential travels along an axon?",
    "choices": {
     "A": "it raises the density of voltage-gated sodium channels along the whole axon",
-    "B": "it lowers the capacitance of the membrane, so current spreads to the next node quickly",
-    "C": "it makes the resting potential less negative, so less depolarisation is needed",
+    "B": "it makes the resting potential less negative, so less depolarisation is needed",
+    "C": "it lowers the capacitance of the membrane, so current spreads to the next node quickly",
     "D": "it allows the impulse to be regenerated at every point along the internode"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "A myelin sheath is many layers of membrane in series, which raises the resistance across the wrapped stretch and lowers its capacitance. Less charge is needed to change the voltage there, so current from one node depolarises the next almost at once, and regeneration happens only at the nodes, which is what makes conduction saltatory.",
    "wrong": {
     "A": "Sodium channels are concentrated at the nodes and are sparse under the sheath, which is the opposite of a uniform high density.",
-    "C": "Myelination does not shift the resting potential; it changes the passive properties of the membrane between the nodes.",
-    "D": "Regeneration at every point is what happens in an unmyelinated axon, and it is the slower arrangement."
+    "D": "Regeneration at every point is what happens in an unmyelinated axon, and it is the slower arrangement.",
+    "B": "Myelination does not shift the resting potential; it changes the passive properties of the membrane between the nodes."
    },
    "category": "3A",
    "skill": "skill-1",
@@ -1313,17 +1313,17 @@
    "passageId": null,
    "stem": "A parietal cell of the gastric gland secretes acid against a steep concentration gradient. Which step moves protons across its apical membrane into the lumen?",
    "choices": {
-    "A": "an exchanger that uses the inward sodium gradient to drive protons out",
+    "A": "a pump that hydrolyses ATP and exchanges luminal potassium for cytosolic protons",
     "B": "an exchanger that trades chloride for bicarbonate across the basolateral surface",
-    "C": "a pump that hydrolyses ATP and exchanges luminal potassium for cytosolic protons",
+    "C": "an exchanger that uses the inward sodium gradient to drive protons out",
     "D": "diffusion of protons down their electrochemical gradient into the lumen"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Gastric juice can be a million times more concentrated in protons than the cytosol, and no gradient of another ion is steep enough to pay for that. The apical pump hydrolyses ATP directly, carrying a proton out for each potassium ion it brings in, which is why drugs that inhibit it abolish acid secretion.",
    "wrong": {
-    "A": "The sodium gradient could not drive secretion against a millionfold difference in proton concentration, and this exchanger is used to defend cytosolic pH.",
     "B": "That exchanger sits on the basolateral surface and disposes of bicarbonate into the blood; it moves no protons into the lumen.",
-    "D": "Protons are far more concentrated in the lumen than in the cytosol, so diffusion would carry them the other way."
+    "D": "Protons are far more concentrated in the lumen than in the cytosol, so diffusion would carry them the other way.",
+    "C": "The sodium gradient could not drive secretion against a millionfold difference in proton concentration, and this exchanger is used to defend cytosolic pH."
    },
    "category": "3B",
    "skill": "skill-1",
@@ -1335,17 +1335,17 @@
    "passageId": null,
    "stem": "Compared with the response to a first dose of a vaccine antigen, the antibody response to a second dose given months later is:",
    "choices": {
-    "A": "larger and faster, because lymphocytes specific for that antigen are already present in numbers",
+    "A": "larger only if the second dose carries an antigen the immune system has not met before",
     "B": "slower, because antibody left from the first dose removes the antigen before it is recognised",
     "C": "unchanged, because the size of an antibody response is set by the innate response to the dose",
-    "D": "larger only if the second dose carries an antigen the immune system has not met before"
+    "D": "larger and faster, because lymphocytes specific for that antigen are already present in numbers"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The first exposure leaves an expanded population of memory B and T cells specific for that antigen, so the second exposure starts from a far larger pool of responding cells than the first. The result is a response that appears in days rather than a week or more and reaches a higher concentration of antibody.",
    "wrong": {
     "B": "Antibody left from a first dose can reduce a response to some vaccines, but it does not reverse the gain from memory, and the second response is characteristically larger.",
     "C": "The innate response shapes the early signals, but the size of the antibody response depends on the number of antigen-specific lymphocytes available.",
-    "D": "A new antigen has no memory to draw on, so it would give a primary response; it is the repeated antigen that gives the enhanced one."
+    "A": "A new antigen has no memory to draw on, so it would give a primary response; it is the repeated antigen that gives the enhanced one."
    },
    "category": "3B",
    "skill": "skill-1",
@@ -1379,17 +1379,17 @@
    "passageId": null,
    "stem": "An enzyme is warmed until its folded structure is lost, and no peptide bond is broken. Which statement describes the enzyme afterwards?",
    "choices": {
-    "A": "activity is lost, because the active site's arrangement is gone though the sequence remains",
-    "B": "activity is retained, because the amino acid sequence is what performs the catalysis",
+    "A": "activity is retained, because the amino acid sequence is what performs the catalysis",
+    "B": "activity is lost, because the active site's arrangement is gone though the sequence remains",
     "C": "activity is lost, because the peptide has been hydrolysed into its constituent residues",
     "D": "activity is retained at a reduced maximal velocity, as with a competitive inhibitor"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Catalysis depends on a small number of side chains held in a precise geometry by the fold of the whole chain. Heat disrupts the weak interactions that maintain that fold without touching the covalent backbone, so the sequence survives intact while the catalytic arrangement, and with it the activity, does not.",
    "wrong": {
-    "B": "The sequence determines the fold, but it is the folded shape that binds substrate and positions catalytic groups; an unfolded chain does neither.",
     "C": "The question states that no peptide bond is broken, so the chain has not been hydrolysed.",
-    "D": "A competitive inhibitor leaves the maximal velocity unchanged and raises the apparent Michaelis constant, and denaturation is not an inhibitor at all."
+    "D": "A competitive inhibitor leaves the maximal velocity unchanged and raises the apparent Michaelis constant, and denaturation is not an inhibitor at all.",
+    "A": "The sequence determines the fold, but it is the folded shape that binds substrate and positions catalytic groups; an unfolded chain does neither."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -1402,16 +1402,16 @@
    "stem": "A mixture of globular proteins is passed through a column packed with porous beads, and the largest proteins leave the column first. On which property is the mixture being separated?",
    "choices": {
     "A": "net charge, since larger proteins carry more ionisable groups",
-    "B": "size, since the largest proteins cannot enter the pores and take the shorter path",
+    "B": "affinity for a ligand that has been coupled to the surface of the beads",
     "C": "hydrophobicity, since the largest proteins bury the most nonpolar surface",
-    "D": "affinity for a ligand that has been coupled to the surface of the beads"
+    "D": "size, since the largest proteins cannot enter the pores and take the shorter path"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The volume inside the pores is available only to molecules small enough to enter it. A large protein is confined to the space between the beads, travels the shortest route through the column and emerges first, while smaller proteins wander through the pores and are retarded in proportion to how far into them they can go.",
    "wrong": {
     "A": "Separation by charge requires a charged stationary phase and a salt or pH gradient to release the bound proteins, neither of which is described here.",
     "C": "Separation by hydrophobicity requires a nonpolar stationary phase, and elution would then depend on solvent rather than on how large the protein is.",
-    "D": "A coupled ligand would retain only the proteins that bind it and let everything else through together, regardless of size."
+    "B": "A coupled ligand would retain only the proteins that bind it and let everything else through together, regardless of size."
    },
    "category": "1A",
    "skill": "skill-1",

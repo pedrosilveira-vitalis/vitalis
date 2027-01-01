@@ -11,7 +11,7 @@
    "figure": {
     "kind": "table",
     "caption": "Table 1  Melting temperature of each form, the activity recovered under three refolding conditions, and the protein recovered as aggregate when refolded alone.",
-    "markup": "<table><thead><tr><th>Form</th><th>Melting temperature (°C)</th><th>Activity refolded alone (%)</th><th>Activity with chaperonin and ATP (%)</th><th>Activity with chaperonin and the analogue (%)</th><th>Aggregated when refolded alone (%)</th></tr></thead><tbody><tr><td>Wild type</td><td>62</td><td>45</td><td>92</td><td>48</td><td>50</td></tr><tr><td>Ion pair removed</td><td>54</td><td>30</td><td>85</td><td>32</td><td>65</td></tr><tr><td>Disulfide removed</td><td>49</td><td>12</td><td>40</td><td>14</td><td>85</td></tr></tbody></table>"
+    "markup": "<table><thead><tr><th>Form</th><th>Melting temperature (\u00b0C)</th><th>Activity refolded alone (%)</th><th>Activity with chaperonin and ATP (%)</th><th>Activity with chaperonin and the analogue (%)</th><th>Aggregated when refolded alone (%)</th></tr></thead><tbody><tr><td>Wild type</td><td>62</td><td>45</td><td>92</td><td>48</td><td>50</td></tr><tr><td>Ion pair removed</td><td>54</td><td>30</td><td>85</td><td>32</td><td>65</td></tr><tr><td>Disulfide removed</td><td>49</td><td>12</td><td>40</td><td>14</td><td>85</td></tr></tbody></table>"
    }
   },
   {
@@ -50,7 +50,7 @@
    "paragraphs": [
     "A mature red cell has neither a nucleus nor a mitochondrion. All of its ATP comes from glycolysis, and all of its NADPH from the oxidative branch of the pentose phosphate pathway, whose first and rate-limiting enzyme is glucose 6-phosphate dehydrogenase. The NADPH is spent almost entirely on one job: keeping glutathione reduced. Glutathione reductase reduces the disulfide-linked dimer of the tripeptide back to two molecules of the free thiol, and glutathione peroxidase then uses that thiol to reduce hydrogen peroxide to water.",
     "An oxidant that escapes this relay attacks thiol groups elsewhere. Haemoglobin whose cysteines have been oxidised denatures and precipitates against the inner face of the membrane, membrane proteins cross-link, and the cell loses the deformability it needs to pass through the spleen, where it is destroyed. The sequence does not depend on the cell's supply of ATP, and a cell whose glycolysis is intact can still be lost this way.",
-    "Red cells from three donors were washed free of plasma and suspended at a haematocrit of 0.20, then incubated for two hours at 37 °C in buffer alone or in buffer with an oxidant drug at 0.5 mM. Donor A carried a variant of glucose 6-phosphate dehydrogenase; donor B had an inherited defect in the synthesis of glutathione itself; donor C was healthy. Enzyme activity, reduced glutathione before and after the incubation with the drug, the lactate released over the two hours, and the share of cells lysed at the end of it were measured (Table 1).",
+    "Red cells from three donors were washed free of plasma and suspended at a haematocrit of 0.20, then incubated for two hours at 37 \u00b0C in buffer alone or in buffer with an oxidant drug at 0.5 mM. Donor A carried a variant of glucose 6-phosphate dehydrogenase; donor B had an inherited defect in the synthesis of glutathione itself; donor C was healthy. Enzyme activity, reduced glutathione before and after the incubation with the drug, the lactate released over the two hours, and the share of cells lysed at the end of it were measured (Table 1).",
     "In buffer alone, fewer than 2% of the cells of any donor lysed and reduced glutathione fell by less than a tenth. Glutathione reductase and glutathione peroxidase activities were within the laboratory's reference range in all three donors. Because the plasma was removed before the incubation, no plasma antioxidant was present in any sample."
    ],
    "figure": {
@@ -94,14 +94,14 @@
    "title": "Lysis and lysogeny in a temperate bacteriophage",
    "paragraphs": [
     "A temperate phage that has injected its DNA into a host takes one of two courses. In lytic growth its early genes are expressed, the host chromosome is degraded for parts, several dozen new particles are assembled, and the cell bursts. In lysogeny the phage DNA is integrated into the host chromosome as a prophage and is copied with it at every division, while a phage-encoded repressor binds two operators and holds the lytic genes silent. That repressor also silences the lytic genes of any further phage of the same kind that infects the cell, so a lysogen is immune to superinfection. Damage to the host's DNA activates a protease that destroys the repressor; the prophage then excises itself and grows lytically.",
-    "Cultures of the host were grown to 2 × 10⁷ cells/mL and infected with a temperate phage at an average of either 0.1 or 5 phage per cell, in a rich medium or after two hours of carbon starvation. Free phage in the medium was titrated as plaque-forming units 90 minutes later, and the cells that survived were tested for the prophage by their immunity to superinfection, which is how the share of lysogens in Table 1 was scored. The burst size was 80 particles per lysed cell in the rich medium and about 30 in the starved cultures.",
+    "Cultures of the host were grown to 2 \u00d7 10\u2077 cells/mL and infected with a temperate phage at an average of either 0.1 or 5 phage per cell, in a rich medium or after two hours of carbon starvation. Free phage in the medium was titrated as plaque-forming units 90 minutes later, and the cells that survived were tested for the prophage by their immunity to superinfection, which is how the share of lysogens in Table 1 was scored. The burst size was 80 particles per lysed cell in the rich medium and about 30 in the starved cultures.",
     "A lysogen of the same host was then superinfected at 5 phage per cell in a rich medium. Fewer than one cell in a thousand lysed and the titre of free phage did not rise over 90 minutes. When instead the lysogen was exposed for 30 minutes to a chemical that damages DNA, almost every cell in the culture lysed, and free phage appeared in the medium at a titre far above any reached by the superinfected culture.",
     "Growth in suspension before infection was the same in the rich medium for every culture, and adsorption of phage to the cell surface was measured separately and did not differ between the rich and the starved cultures. No condition altered the number of plaques a given number of particles produced on the indicator lawn."
    ],
    "figure": {
     "kind": "table",
     "caption": "Table 1  Share of infected cells that became lysogens, free phage at 90 minutes, and whether the culture had lysed by 120 minutes.",
-    "markup": "<table><thead><tr><th>Condition</th><th>Lysogens (% of infected cells)</th><th>Free phage at 90 min (PFU/mL)</th><th>Culture lysed by 120 min</th></tr></thead><tbody><tr><td>0.1 phage per cell, rich medium</td><td>5</td><td>1.5 × 10⁸</td><td>yes</td></tr><tr><td>5 phage per cell, rich medium</td><td>60</td><td>6.4 × 10⁸</td><td>no</td></tr><tr><td>0.1 phage per cell, starved</td><td>35</td><td>3.9 × 10⁷</td><td>no</td></tr></tbody></table>"
+    "markup": "<table><thead><tr><th>Condition</th><th>Lysogens (% of infected cells)</th><th>Free phage at 90 min (PFU/mL)</th><th>Culture lysed by 120 min</th></tr></thead><tbody><tr><td>0.1 phage per cell, rich medium</td><td>5</td><td>1.5 \u00d7 10\u2078</td><td>yes</td></tr><tr><td>5 phage per cell, rich medium</td><td>60</td><td>6.4 \u00d7 10\u2078</td><td>no</td></tr><tr><td>0.1 phage per cell, starved</td><td>35</td><td>3.9 \u00d7 10\u2077</td><td>no</td></tr></tbody></table>"
    }
   },
   {
@@ -156,17 +156,17 @@
    "passageId": "bb5-p1",
    "stem": "The chaperonin raises the activity recovered from every form of the esterase when ATP is present, but not when the analogue replaces it. Which explanation best accounts for that difference?",
    "choices": {
-    "A": "ATP hydrolysis supplies the free energy that makes the native fold the most stable state of the chain",
-    "B": "binding and release of the trapped chain depend on cycles of ATP hydrolysis, so each chain is given repeated chances to fold",
+    "A": "binding and release of the trapped chain depend on cycles of ATP hydrolysis, so each chain is given repeated chances to fold",
+    "B": "ATP hydrolysis supplies the free energy that makes the native fold the most stable state of the chain",
     "C": "ATP hydrolysis phosphorylates the esterase, and the added phosphate stabilises the folded protein",
     "D": "ATP hydrolysis reduces the disulfide bonds that the unfolded chain has formed between the wrong cysteines"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "A chaperonin works by sequestering a partly folded chain from its neighbours and then letting it go, and it is the hydrolysis of ATP that drives the opening and closing of the cavity. With an analogue it cannot hydrolyse, the chaperonin can bind but cannot complete the cycle, so recovery is no better than refolding alone: 48% against 45% for the wild type, 14% against 12% for the variant with no disulfide.",
    "wrong": {
-    "A": "The native fold is already the most stable state of the sequence; the problem is kinetic, since aggregated chains cannot reach it, and no external energy source changes the stability of the fold.",
     "C": "Nothing in the experiment phosphorylates the esterase, and a chaperonin is not a protein kinase; the analogue is bound by the chaperonin, which is where its effect is lost.",
-    "D": "Chaperonins do not make or break disulfide bonds, and the form that lacks a disulfide altogether is still helped by the chaperonin, which it could not be if the chaperonin acted on disulfides."
+    "D": "Chaperonins do not make or break disulfide bonds, and the form that lacks a disulfide altogether is still helped by the chaperonin, which it could not be if the chaperonin acted on disulfides.",
+    "B": "The native fold is already the most stable state of the sequence; the problem is kinetic, since aggregated chains cannot reach it, and no external energy source changes the stability of the fold."
    },
    "category": "1A",
    "skill": "skill-2",
@@ -176,19 +176,19 @@
   {
    "id": "bb5-p1-q2",
    "passageId": "bb5-p1",
-   "stem": "Removing the ion pair lowers the melting temperature by 8 °C, while removing one disulfide lowers it by 13 °C. Which explanation best accounts for the larger effect of losing the disulfide?",
+   "stem": "Removing the ion pair lowers the melting temperature by 8 \u00b0C, while removing one disulfide lowers it by 13 \u00b0C. Which explanation best accounts for the larger effect of losing the disulfide?",
    "choices": {
     "A": "a disulfide is the strongest single interaction in a folded protein, so its loss removes most of the stabilising energy",
-    "B": "replacing two cysteines with serines leaves part of the hydrophobic core exposed to water in the folded state",
+    "B": "a covalent cross-link holds the unfolded chain to far fewer conformations, so losing it makes unfolding more favourable",
     "C": "serine side chains cannot form hydrogen bonds, so the secondary structure around them is lost",
-    "D": "a covalent cross-link holds the unfolded chain to far fewer conformations, so losing it makes unfolding more favourable"
+    "D": "replacing two cysteines with serines leaves part of the hydrophobic core exposed to water in the folded state"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Stability is the difference in free energy between the folded and the unfolded state, so anything that raises the entropy of the unfolded state destabilises the protein. The passage makes this point directly: a chain tethered at two points can adopt far fewer conformations than a free chain. Cutting the tether frees the unfolded state, and the melting temperature falls further than removing one surface interaction can account for.",
    "wrong": {
     "A": "This treats stability as a sum of bond strengths in the folded state alone, which ignores the unfolded state the folded one is being compared with.",
-    "B": "The cysteines removed formed a cross-link, and serine is a near-isosteric substitution; the passage reports the same specific activity and mass, so the core is not laid open.",
-    "C": "Serine carries a hydroxyl group and hydrogen bonds readily; the loss here is the covalent cross-link, not the capacity to hydrogen bond."
+    "C": "Serine carries a hydroxyl group and hydrogen bonds readily; the loss here is the covalent cross-link, not the capacity to hydrogen bond.",
+    "D": "The cysteines removed formed a cross-link, and serine is a near-isosteric substitution; the passage reports the same specific activity and mass, so the core is not laid open."
    },
    "category": "1A",
    "skill": "skill-2",
@@ -228,9 +228,9 @@
     "D": "I, II and III"
    },
    "correct": "D",
-   "explanation": "All three are read from the table. The wild type recovers 45% of its activity refolded alone, so folding does not require a chaperonin, which supports I. Its melting temperature is 62 °C against 49 °C for the form lacking a disulfide, which supports II. That form puts 85% of its protein into the insoluble fraction when refolded alone, more than any other fate, which supports III.",
+   "explanation": "All three are read from the table. The wild type recovers 45% of its activity refolded alone, so folding does not require a chaperonin, which supports I. Its melting temperature is 62 \u00b0C against 49 \u00b0C for the form lacking a disulfide, which supports II. That form puts 85% of its protein into the insoluble fraction when refolded alone, more than any other fate, which supports III.",
    "wrong": {
-    "A": "This accepts chaperonin-free folding but overlooks the melting temperatures, which differ by 13 °C between the two forms.",
+    "A": "This accepts chaperonin-free folding but overlooks the melting temperatures, which differ by 13 \u00b0C between the two forms.",
     "B": "This accepts the thermostability comparison alone, although the first column of recoveries is measured with no chaperonin present at all.",
     "C": "This stops short of the aggregation column, where 85% of the protein lacking a disulfide is recovered as insoluble material."
    },
@@ -244,17 +244,17 @@
    "passageId": "bb5-p2",
    "stem": "For the construct carrying the partially complementary site, reporter protein falls to 25% while reporter messenger RNA is still 70%. Which explanation best accounts for that pattern?",
    "choices": {
-    "A": "the complex blocks translation of the messages it binds and destabilises them only modestly",
+    "A": "the message is held in the nucleus, so only a part of it is available to ribosomes",
     "B": "the Argonaute protein cuts the message, so less of it survives to be translated",
     "C": "the microRNA reduces transcription of the reporter gene at its promoter",
-    "D": "the message is held in the nucleus, so only a part of it is available to ribosomes"
+    "D": "the complex blocks translation of the messages it binds and destabilises them only modestly"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Partial pairing is the usual case in animals, and the passage says what the complex does with it: translation is repressed and the poly(A) tail is shortened, so decay is somewhat faster. Protein therefore falls much further than the message does. The 70% of message that remains is being translated badly rather than being destroyed.",
    "wrong": {
     "B": "Cutting the message would lower message and protein together, which is the pattern of the fully complementary construct, at 10% and 8%.",
     "C": "The four constructs differ only in the untranslated region placed after the coding sequence, and they share a promoter, so transcription is not what is being changed.",
-    "D": "Nothing here blocks export, and a message trapped in the nucleus would still be counted by an assay that measures messenger RNA in the whole cell."
+    "A": "Nothing here blocks export, and a message trapped in the nucleus would still be counted by an assay that measures messenger RNA in the whole cell."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -268,15 +268,15 @@
    "choices": {
     "A": "the seed sequence is not required when the rest of the microRNA pairs",
     "B": "repression of translation initiation becomes stronger as pairing becomes more complete",
-    "C": "the fully complementary site is bound by two silencing complexes rather than one",
-    "D": "complete pairing lets the Argonaute protein cut the message, so it is destroyed rather than merely silenced"
+    "C": "complete pairing lets the Argonaute protein cut the message, so it is destroyed rather than merely silenced",
+    "D": "the fully complementary site is bound by two silencing complexes rather than one"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "When message and protein fall by the same large factor, the protein is low because the template is gone. The passage reserves cleavage for targets that pair along the whole length of the microRNA, and this construct was built to do exactly that, so the two numbers falling together is the signature of cleavage rather than of translational repression.",
    "wrong": {
     "A": "A fully complementary site includes the seed positions, so this result says nothing about whether the seed can be dispensed with; the seed-mutated construct shows that it cannot.",
     "B": "Stronger repression of initiation would lower protein while leaving the message largely intact, which is what the partially complementary site does.",
-    "C": "Nothing in the experiment counts complexes on a message, and a second complex would not explain why the message itself disappears."
+    "D": "Nothing in the experiment counts complexes on a message, and a second complex would not explain why the message itself disappears."
    },
    "category": "1B",
    "skill": "skill-2",
@@ -355,16 +355,16 @@
    "stem": "The son's daughter carries none of the variant, although her father carries it in a quarter of his leucocytes. Which explanation is correct?",
    "choices": {
     "A": "her father's variant molecules were diluted below the limit of detection as she grew",
-    "B": "the variant is inactivated in females by the same mechanism that inactivates one X chromosome",
-    "C": "the mitochondria of the zygote come from the oocyte, and those contributed by the sperm are destroyed",
+    "B": "the mitochondria of the zygote come from the oocyte, and those contributed by the sperm are destroyed",
+    "C": "the variant is inactivated in females by the same mechanism that inactivates one X chromosome",
     "D": "the variant was repaired in her germ line by the nuclear mismatch repair system"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Mitochondrial inheritance is maternal. The passage states that the few paternal mitochondria that enter at fertilisation are destroyed soon afterwards, so a father transmits none of his mitochondrial genomes. Nothing about the son's own share of 25% in blood and 35% in muscle bears on what his daughter received, because he contributed no mitochondrial DNA to her at all.",
    "wrong": {
     "A": "Dilution during growth would lower the share rather than abolish it, and her muscle, which has not divided since childhood, is also at zero.",
-    "B": "X inactivation silences genes on one of two X chromosomes in a nucleus and has nothing to do with the mitochondrial genome.",
-    "D": "Nuclear mismatch repair does not act on mitochondrial DNA in this way, and a repaired variant would not reappear in the next generation of the maternal line."
+    "D": "Nuclear mismatch repair does not act on mitochondrial DNA in this way, and a repaired variant would not reappear in the next generation of the maternal line.",
+    "C": "X inactivation silences genes on one of two X chromosomes in a nucleus and has nothing to do with the mitochondrial genome."
    },
    "category": "1C",
    "skill": "skill-1",
@@ -376,17 +376,17 @@
    "passageId": "bb5-p3",
    "stem": "The daughter's two children carry the variant in 75% and 20% of their blood leucocytes, although both were born to the same mother. Which explanation best accounts for the difference?",
    "choices": {
-    "A": "only a small sample of the mother's mitochondrial genomes is set aside for each oocyte, so the share differs between her oocytes",
+    "A": "the variant arose independently in one of the two children after fertilisation",
     "B": "recombination between mitochondrial genomes during meiosis redistributes the variant",
     "C": "nondisjunction sent an extra copy of the mitochondrial genome to one of the two oocytes",
-    "D": "the variant arose independently in one of the two children after fertilisation"
+    "D": "only a small sample of the mother's mitochondrial genomes is set aside for each oocyte, so the share differs between her oocytes"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The passage describes the bottleneck directly: each oocyte receives a small sample of the mother's mitochondrial genomes, so the share that is variant varies from oocyte to oocyte and sibling to sibling. Sampling a small number of molecules from a mixture is enough to produce a difference of this size without any difference in the mother herself, whose own blood share is 55%.",
    "wrong": {
     "B": "Human mitochondrial genomes do not undergo meiotic recombination with one another, and recombination between identical regions would not change the share that carries the variant.",
     "C": "The mitochondrial genome is not a chromosome segregated by a spindle, and copy number per cell differed by less than 15% between these family members.",
-    "D": "A variant arising after fertilisation would not be shared by the grandmother and the maternal uncle, who both carry it."
+    "A": "A variant arising after fertilisation would not be shared by the grandmother and the maternal uncle, who both carry it."
    },
    "category": "1C",
    "skill": "skill-2",
@@ -398,17 +398,17 @@
    "passageId": "bb5-p3",
    "stem": "The daughter's daughter, who carries the variant in 20% of her leucocytes, later has three children. Which prediction is best supported?",
    "choices": {
-    "A": "none of the three will carry the variant, because she has no symptoms herself",
+    "A": "all three will carry the variant, in shares that may be higher or lower than her own",
     "B": "about half will carry the variant, as they would for a dominant nuclear allele",
     "C": "only her daughters will carry the variant, since her sons receive none",
-    "D": "all three will carry the variant, in shares that may be higher or lower than her own"
+    "D": "none of the three will carry the variant, because she has no symptoms herself"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "A mother transmits her mitochondrial genomes to every child, so all three inherit the variant. The bottleneck means the share each receives is drawn afresh, and it can exceed hers: her own mother carried 55% in blood yet had a son at 75%. The absence of symptoms in a carrier says only that her tissues are below threshold, not that she carries nothing to pass on.",
    "wrong": {
-    "A": "Carriage and symptoms are different things: the grandmother carries 30% in blood with no symptoms, and transmission does not depend on whether the mother is affected.",
     "B": "A one-half transmission ratio belongs to a nuclear allele carried on one of two homologues; the mitochondrial genome is present in every oocyte in many copies.",
-    "C": "Sex of the child does not affect what it receives; it affects only whether the child can transmit it onward."
+    "C": "Sex of the child does not affect what it receives; it affects only whether the child can transmit it onward.",
+    "D": "Carriage and symptoms are different things: the grandmother carries 30% in blood with no symptoms, and transmission does not depend on whether the mother is affected."
    },
    "category": "1C",
    "skill": "skill-2",
@@ -442,17 +442,17 @@
    "passageId": "bb5-p4",
    "stem": "Donor A's cells cannot make up for the low activity of glucose 6-phosphate dehydrogenase by making NADPH another way. Which statement explains why?",
    "choices": {
-    "A": "the red cell's hexokinase cannot supply glucose 6-phosphate quickly enough for any second pathway",
+    "A": "the red cell has no mitochondrion, so the oxidative branch of the pentose phosphate pathway is its only source of NADPH",
     "B": "transketolase and transaldolase, which generate NADPH in other cells, are absent from the red cell",
     "C": "NADPH leaves the red cell for the plasma almost as fast as it is made",
-    "D": "the red cell has no mitochondrion, so the oxidative branch of the pentose phosphate pathway is its only source of NADPH"
+    "D": "the red cell's hexokinase cannot supply glucose 6-phosphate quickly enough for any second pathway"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The passage states both halves of this: a mature red cell has no mitochondrion, and all of its NADPH comes from the oxidative branch of the pentose phosphate pathway. The reactions that supply NADPH in other cells are not available, so the activity of the first enzyme of that branch sets the ceiling on the whole supply.",
    "wrong": {
-    "A": "Glucose 6-phosphate is plentiful, as the normal lactate release of 5.0 mmol/L cells shows; the limit is the dehydrogenase, not the supply of its substrate.",
     "B": "Transketolase and transaldolase belong to the non-oxidative branch, which rearranges sugars and generates no NADPH at all.",
-    "C": "NADPH is a charged dinucleotide that does not cross the membrane, and loss to the plasma would not explain why the healthy donor's cells are protected."
+    "C": "NADPH is a charged dinucleotide that does not cross the membrane, and loss to the plasma would not explain why the healthy donor's cells are protected.",
+    "D": "Glucose 6-phosphate is plentiful, as the normal lactate release of 5.0 mmol/L cells shows; the limit is the dehydrogenase, not the supply of its substrate."
    },
    "category": "1D",
    "skill": "skill-1",
@@ -465,16 +465,16 @@
    "stem": "Donor B's activity of glucose 6-phosphate dehydrogenase is 7.8 U/g haemoglobin, close to the healthy donor's. That donor was included in order to:",
    "choices": {
     "A": "provide the healthy comparison against which the other two donors are read",
-    "B": "test whether NADPH gives protection only through the glutathione that carries its reducing power onward",
+    "B": "measure the greatest activity the dehydrogenase can reach in a red cell",
     "C": "show that the oxidant drug cannot lyse red cells by acting on the membrane directly",
-    "D": "measure the greatest activity the dehydrogenase can reach in a red cell"
+    "D": "test whether NADPH gives protection only through the glutathione that carries its reducing power onward"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Donor A fails at the first step of the relay and donor B at the second, with the first intact. That 28% of donor B's cells lyse, with an almost normal enzyme, shows that NADPH is of no use unless there is glutathione to carry its reducing power to the peroxidase. The two donors together test the relay rather than either enzyme alone.",
    "wrong": {
     "A": "The healthy comparison is donor C, whose enzyme activity is 8.0 U/g haemoglobin and whose cells lyse at 2%.",
     "C": "A direct action on the membrane is excluded instead by the incubations in buffer alone, where fewer than 2% of the cells of any donor lysed.",
-    "D": "A maximal activity would be measured on a purified enzyme at saturating substrate, not inferred from a donor with an inherited defect elsewhere."
+    "B": "A maximal activity would be measured on a purified enzyme at saturating substrate, not inferred from a donor with an inherited defect elsewhere."
    },
    "category": "1D",
    "skill": "skill-3",
@@ -530,17 +530,17 @@
    "passageId": "bb5-p4",
    "stem": "Donor A is later given a drug of the same kind by mouth and destroys a large number of red cells over two days. Which set of findings in the blood would be expected?",
    "choices": {
-    "A": "haemoglobin concentration falls while plasma unconjugated bilirubin rises",
-    "B": "plasma haptoglobin rises as it binds the haemoglobin released from the cells",
+    "A": "plasma haptoglobin rises as it binds the haemoglobin released from the cells",
+    "B": "haemoglobin concentration falls while plasma unconjugated bilirubin rises",
     "C": "the reticulocyte count falls as the marrow is suppressed by the free haemoglobin",
     "D": "plasma conjugated bilirubin rises because the released haem is conjugated in the circulation"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Cells destroyed faster than they are replaced lower the haemoglobin concentration, and the haem they release is catabolised to bilirubin that has not yet been conjugated in the liver, so unconjugated bilirubin in plasma rises. Both follow from the destruction of red cells rather than from anything specific to the enzyme defect.",
    "wrong": {
-    "B": "Haptoglobin binds free haemoglobin and the complex is cleared, so haemolysis lowers the concentration of haptoglobin in plasma rather than raising it.",
     "C": "Loss of red cells stimulates erythropoiesis, so the reticulocyte count rises; free haemoglobin does not suppress the marrow.",
-    "D": "Conjugation of bilirubin takes place in the hepatocyte, so the fraction that rises first in haemolysis is the unconjugated one."
+    "D": "Conjugation of bilirubin takes place in the hepatocyte, so the fraction that rises first in haemolysis is the unconjugated one.",
+    "A": "Haptoglobin binds free haemoglobin and the complex is cleared, so haemolysis lowers the concentration of haptoglobin in plasma rather than raising it."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -576,15 +576,15 @@
    "choices": {
     "A": "it is the amino acid released when muscle protein is broken down to supply energy",
     "B": "it is an intermediate of the urea cycle immediately before the blocked step",
-    "C": "glutamine synthetase adds ammonia to glutamate, so glutamine holds nitrogen that the cycle cannot dispose of",
-    "D": "it is the only amino acid the liver can take up when the urea cycle is slow"
+    "C": "it is the only amino acid the liver can take up when the urea cycle is slow",
+    "D": "glutamine synthetase adds ammonia to glutamate, so glutamine holds nitrogen that the cycle cannot dispose of"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Glutamine carries ammonia as its amide nitrogen, and glutamine synthetase is what puts it there. When the urea cycle cannot keep pace with the nitrogen arriving, that nitrogen is held as glutamine instead, which is why the passage says glutamine rises before ammonia itself does. The drug exploits exactly this, excreting the nitrogen as phenylacetylglutamine.",
    "wrong": {
     "A": "The child gained weight on every regimen, so no net breakdown of the child's own protein was taking place.",
     "B": "The intermediates of the cycle are ornithine, citrulline, argininosuccinate and arginine; glutamine is a carrier of nitrogen to the liver, not a member of the cycle.",
-    "D": "The liver takes up many amino acids, alanine prominent among them, and the passage names alanine alongside glutamine as a carrier of nitrogen."
+    "C": "The liver takes up many amino acids, alanine prominent among them, and the passage names alanine alongside glutamine as a carrier of nitrogen."
    },
    "category": "1D",
    "skill": "skill-1",
@@ -602,7 +602,7 @@
     "D": "14 g"
    },
    "correct": "B",
-   "explanation": "Protein is about 16% nitrogen, so 14 g of protein carries 14 × 0.16 = 2.24 g of nitrogen, which is 2.24/14 = 0.16 mol of nitrogen atoms. Urea carries two nitrogen atoms per molecule, so that nitrogen fits into 0.08 mol of urea, and at 60 g/mol that is 4.8 g of urea a day. The measured urea nitrogen of 1.6 g/day is well below the 2.24 g available, which is the point of the regimen.",
+   "explanation": "Protein is about 16% nitrogen, so 14 g of protein carries 14 \u00d7 0.16 = 2.24 g of nitrogen, which is 2.24/14 = 0.16 mol of nitrogen atoms. Urea carries two nitrogen atoms per molecule, so that nitrogen fits into 0.08 mol of urea, and at 60 g/mol that is 4.8 g of urea a day. The measured urea nitrogen of 1.6 g/day is well below the 2.24 g available, which is the point of the regimen.",
    "wrong": {
     "A": "This is the mass of nitrogen in the diet, reported as though it were the mass of urea; urea also contains carbon, oxygen and hydrogen.",
     "C": "This counts one nitrogen atom per urea molecule instead of two, which doubles the number of molecules needed.",
@@ -641,16 +641,16 @@
    "stem": "Which structure generates the force that bends a cilium?",
    "choices": {
     "A": "the central pair of microtubules, which stores energy as it is compressed and releases it as a bend",
-    "B": "dynein arms, which hydrolyse ATP and walk along the neighbouring doublet towards its minus end",
-    "C": "kinesin motors, which walk towards the plus end of each doublet and so push the tip outwards",
+    "B": "kinesin motors, which walk towards the plus end of each doublet and so push the tip outwards",
+    "C": "dynein arms, which hydrolyse ATP and walk along the neighbouring doublet towards its minus end",
     "D": "the basal body, which rotates and twists the axoneme anchored in it"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The passage names the motor and its direction: dynein arms project from one doublet towards the next and walk along it towards its minus end, using the energy of ATP hydrolysis. The force is therefore generated between adjacent doublets. That the axonemes of culture D, which lacks a dynein heavy chain, neither bend nor slide when given ATP confirms it.",
    "wrong": {
     "A": "The central pair, with the radial spokes, regulates and coordinates the beat; it is not a store of mechanical energy and generates no force.",
-    "C": "Kinesins carry cargo along microtubules elsewhere in the cell; the axonemal motor that drives the beat is dynein, and loss of a dynein heavy chain leaves the cilium immotile.",
-    "D": "The basal body anchors the axoneme and templates its doublets; a bend that travels from base to tip cannot be produced by rotating the anchor."
+    "D": "The basal body anchors the axoneme and templates its doublets; a bend that travels from base to tip cannot be produced by rotating the anchor.",
+    "B": "Kinesins carry cargo along microtubules elsewhere in the cell; the axonemal motor that drives the beat is dynein, and loss of a dynein heavy chain leaves the cilium immotile."
    },
    "category": "2A",
    "skill": "skill-1",
@@ -662,17 +662,17 @@
    "passageId": "bb5-p6",
    "stem": "Axonemes from culture N telescope into separate filaments when given ATP, while control axonemes bend. Which conclusion is best supported?",
    "choices": {
-    "A": "dynein in culture N walks in the opposite direction along the neighbouring doublet",
+    "A": "the nexin links restrain sliding, and it is that restraint which turns sliding into a bend",
     "B": "the nexin links are what hold the doublets in register while the central pair bends them",
-    "C": "the nexin links restrain sliding, and it is that restraint which turns sliding into a bend",
+    "C": "dynein in culture N walks in the opposite direction along the neighbouring doublet",
     "D": "ATP hydrolysis in culture N is uncoupled from movement of the dynein head"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "The motor is working in culture N: the doublets slide, which is what dynein does. What is missing is the restraint that converts sliding into bending, and the passage assigns that to the nexin links and radial spokes. Hence the intact cilia of culture N beat at 11 Hz but stiffly, and clear mucus at 1.0 mm/min against the control's 6.0.",
    "wrong": {
-    "A": "Reversed walking would still bend the axoneme, in the opposite sense, rather than letting the doublets separate along their length.",
     "B": "The central pair does not bend the doublets; the force comes from dynein between adjacent doublets, and the nexin links are what the sliding works against.",
-    "D": "Uncoupled hydrolysis would leave the axoneme motionless, as in culture D, not sliding apart."
+    "D": "Uncoupled hydrolysis would leave the axoneme motionless, as in culture D, not sliding apart.",
+    "C": "Reversed walking would still bend the axoneme, in the opposite sense, rather than letting the doublets separate along their length."
    },
    "category": "2A",
    "skill": "skill-2",
@@ -728,17 +728,17 @@
    "passageId": "bb5-p7",
    "stem": "Fewer than one cell in a thousand lysed when the lysogen was superinfected at 5 phage per cell. Which explanation is correct?",
    "choices": {
-    "A": "repressor already in the cytoplasm binds the operators of the incoming genome and keeps its lytic genes silent",
+    "A": "a lysogen has lost the surface receptor to which the phage must adsorb before it can inject",
     "B": "the prophage occupies the only site in the host chromosome at which the incoming genome could integrate",
-    "C": "a lysogen has lost the surface receptor to which the phage must adsorb before it can inject",
+    "C": "repressor already in the cytoplasm binds the operators of the incoming genome and keeps its lytic genes silent",
     "D": "the incoming genome is degraded by the host enzymes that the resident prophage induces"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Immunity to superinfection follows from the repressor being a diffusible protein. It is already present in a lysogen, so it binds the operators of any newly injected genome of the same kind and holds its lytic genes off, as the passage states. The genome enters but goes nowhere, which is why the titre of free phage did not rise.",
    "wrong": {
     "B": "Occupancy of the integration site would prevent a second integration, not lytic growth, which needs no integration at all.",
-    "C": "Adsorption was measured separately and did not differ between cultures, and a lysogen that could not adsorb phage could not be scored by its immunity.",
-    "D": "The passage names the repressor, not a nuclease, as the agent of immunity; degradation of incoming DNA is the work of restriction systems, which a prophage does not induce here."
+    "D": "The passage names the repressor, not a nuclease, as the agent of immunity; degradation of incoming DNA is the work of restriction systems, which a prophage does not induce here.",
+    "A": "Adsorption was measured separately and did not differ between cultures, and a lysogen that could not adsorb phage could not be scored by its immunity."
    },
    "category": "2B",
    "skill": "skill-1",
@@ -751,16 +751,16 @@
    "stem": "Which statement is best supported by the three conditions in Table 1?",
    "choices": {
     "A": "the phage integrates only in a host that cannot support any lytic growth at all",
-    "B": "starvation of the host prevents the phage from adsorbing, so fewer cells are infected",
+    "B": "lysogeny is favoured both by a high ratio of phage to cells and by starvation of the host",
     "C": "the share of cells going lytic is fixed, and only the burst size responds to the conditions",
-    "D": "lysogeny is favoured both by a high ratio of phage to cells and by starvation of the host"
+    "D": "starvation of the host prevents the phage from adsorbing, so fewer cells are infected"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "At 0.1 phage per cell in rich medium 5% of infected cells become lysogens; raising the ratio to 5 per cell takes it to 60%, and starving the cells at the low ratio takes it to 35%. Both changes push the decision the same way, which fits a phage that integrates when the host is a poor factory or when many phage have found the same cell.",
    "wrong": {
-    "A": "Lytic growth continued in every condition: free phage reached 3.9 × 10⁷ PFU/mL even in the starved culture, where 35% became lysogens.",
-    "B": "Adsorption was measured separately and did not differ between the rich and the starved cultures, as the passage states.",
-    "C": "The share going lytic is precisely what changes, from 95% at the low ratio in rich medium to 40% at the high ratio."
+    "A": "Lytic growth continued in every condition: free phage reached 3.9 \u00d7 10\u2077 PFU/mL even in the starved culture, where 35% became lysogens.",
+    "C": "The share going lytic is precisely what changes, from 95% at the low ratio in rich medium to 40% at the high ratio.",
+    "D": "Adsorption was measured separately and did not differ between the rich and the starved cultures, as the passage states."
    },
    "category": "2B",
    "skill": "skill-2",
@@ -770,15 +770,15 @@
   {
    "id": "bb5-p7-q3",
    "passageId": "bb5-p7",
-   "stem": "A culture at 2 × 10⁷ cells/mL is infected at an average of 0.1 phage per cell. If every infected cell lysed and released 80 particles, what titre of free phage would result?",
+   "stem": "A culture at 2 \u00d7 10\u2077 cells/mL is infected at an average of 0.1 phage per cell. If every infected cell lysed and released 80 particles, what titre of free phage would result?",
    "choices": {
-    "A": "1.6 × 10⁹ PFU/mL",
-    "B": "1.6 × 10⁸ PFU/mL",
-    "C": "1.6 × 10⁷ PFU/mL",
-    "D": "2.0 × 10⁶ PFU/mL"
+    "A": "1.6 \u00d7 10\u2079 PFU/mL",
+    "B": "1.6 \u00d7 10\u2078 PFU/mL",
+    "C": "1.6 \u00d7 10\u2077 PFU/mL",
+    "D": "2.0 \u00d7 10\u2076 PFU/mL"
    },
    "correct": "B",
-   "explanation": "At 0.1 phage per cell, a tenth of the 2 × 10⁷ cells in each millilitre is infected, which is 2 × 10⁶ infected cells. Each of those releasing 80 particles gives a titre of 1.6 × 10⁸ PFU/mL. The measured value in that condition, 1.5 × 10⁸, is slightly lower because 5% of the infected cells became lysogens instead of lysing.",
+   "explanation": "At 0.1 phage per cell, a tenth of the 2 \u00d7 10\u2077 cells in each millilitre is infected, which is 2 \u00d7 10\u2076 infected cells. Each of those releasing 80 particles gives a titre of 1.6 \u00d7 10\u2078 PFU/mL. The measured value in that condition, 1.5 \u00d7 10\u2078, is slightly lower because 5% of the infected cells became lysogens instead of lysing.",
    "wrong": {
     "A": "This multiplies the burst size by every cell in the culture rather than by the one cell in ten that was infected.",
     "C": "This takes the multiplicity as 0.01 rather than 0.1, so it starts from ten times too few infected cells.",
@@ -794,17 +794,17 @@
    "passageId": "bb5-p7",
    "stem": "Which change would be LEAST likely to drive a lysogen of this phage into lytic growth?",
    "choices": {
-    "A": "exposure to a chemical that damages the host's DNA",
-    "B": "a plasmid that supplies extra repressor protein to the cell",
+    "A": "a plasmid that supplies extra repressor protein to the cell",
+    "B": "exposure to a chemical that damages the host's DNA",
     "C": "a mutation that stops the repressor from binding its operators",
     "D": "a mutation that makes the repressor a better substrate for the protease"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Every route into lytic growth from the lysogenic state runs through the loss of repressor from the operators. Supplying more repressor protein does the opposite: it holds the lytic genes off more firmly, and is the one change among the four that would stabilise lysogeny rather than end it.",
    "wrong": {
-    "A": "Damage to the host DNA activates the protease that destroys the repressor, which is how the passage induces the prophage, and almost every cell in that culture lysed.",
     "C": "A repressor that cannot bind its operators leaves the lytic genes free to be expressed, which is induction by another route.",
-    "D": "A repressor degraded more readily by the protease is lost from the operators sooner, so induction becomes easier rather than harder."
+    "D": "A repressor degraded more readily by the protease is lost from the operators sooner, so induction becomes easier rather than harder.",
+    "B": "Damage to the host DNA activates the protease that destroys the repressor, which is how the passage induces the prophage, and almost every cell in that culture lysed."
    },
    "category": "2B",
    "skill": "skill-2",
@@ -816,17 +816,17 @@
    "passageId": "bb5-p8",
    "stem": "The drug holds 62% of the parental cells in mitosis at 16 hours. Which account of that arrest is correct?",
    "choices": {
-    "A": "kinetochores that are never attached keep the checkpoint signalling, the anaphase-promoting complex stays inactive, and cohesin is not cleaved",
+    "A": "cyclin B cannot be synthesised without a spindle, so the cells never acquire the activity mitosis requires",
     "B": "the drug prevents the nuclear envelope from breaking down, so the cells cannot leave prophase",
-    "C": "cyclin B cannot be synthesised without a spindle, so the cells never acquire the activity mitosis requires",
+    "C": "kinetochores that are never attached keep the checkpoint signalling, the anaphase-promoting complex stays inactive, and cohesin is not cleaved",
     "D": "separase cleaves cohesin prematurely, and the cells are held while the damage is repaired"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "With no spindle, no kinetochore is attached, so the checkpoint signal never stops. The anaphase-promoting complex stays inactive, securin and cyclin B are not destroyed, separase is not released, and the cohesin holding the sister chromatids together is never cleaved. The cells therefore accumulate in mitosis, which is what a mitotic index of 62% records.",
    "wrong": {
     "B": "The arrest is after the envelope has broken down; the parental cells had entered mitosis, which is why they are counted as mitotic at all.",
-    "C": "Cyclin B accumulates before the spindle forms, and the arrest is maintained by preventing its destruction rather than its synthesis.",
-    "D": "Premature cleavage of cohesin would start anaphase, not prevent it, and it is what the checkpoint-deficient line does."
+    "D": "Premature cleavage of cohesin would start anaphase, not prevent it, and it is what the checkpoint-deficient line does.",
+    "A": "Cyclin B accumulates before the spindle forms, and the arrest is maintained by preventing its destruction rather than its synthesis."
    },
    "category": "2C",
    "skill": "skill-1",
@@ -840,15 +840,15 @@
    "choices": {
     "A": "the drug depolymerises microtubules, so chromosomes cannot be counted in those cells",
     "B": "the parental line and its derivative were filmed for different lengths of time",
-    "C": "those cells were still arrested in mitosis when filming ended, so the culture produced no daughter cells to score",
-    "D": "the parental line's chromosome number was not established before the drug was added"
+    "C": "the parental line's chromosome number was not established before the drug was added",
+    "D": "those cells were still arrested in mitosis when filming ended, so the culture produced no daughter cells to score"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "An outcome measured in daughter cells can only be measured where daughters are produced. The passage states that the arrested parental cells were still in mitosis when filming ended, so that row of the table reports no daughters formed. The drug's effect on missegregation can therefore be read only in the line whose cells divide despite the absent spindle.",
    "wrong": {
     "A": "Chromosome number is counted in the daughter cells after division, not during the arrest, and the table counts lagging chromatin in anaphases where anaphases occur.",
     "B": "Both lines were followed to the same 16-hour mitotic count and filmed through mitosis; the difference is in whether mitosis was completed.",
-    "D": "The passage states that the two lines had the same chromosome number at the start, which is what makes the abnormal daughters interpretable."
+    "C": "The passage states that the two lines had the same chromosome number at the start, which is what makes the abnormal daughters interpretable."
    },
    "category": "2C",
    "skill": "skill-3",
@@ -904,17 +904,17 @@
    "passageId": "bb5-p9",
    "stem": "Why does a flash of light hyperpolarise a rod?",
    "choices": {
-    "A": "the activated pigment opens potassium channels in the outer segment membrane",
+    "A": "cyclic GMP is hydrolysed, so the channels carrying the inward dark current close",
     "B": "transducin carries current out of the cell as it is activated by the pigment",
-    "C": "cyclic GMP is hydrolysed, so the channels carrying the inward dark current close",
+    "C": "the activated pigment opens potassium channels in the outer segment membrane",
     "D": "calcium entering through the cyclic GMP-gated channels is pumped out against its gradient"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "The rod is depolarised in darkness because cyclic GMP holds cation channels open and the inward current through them, the dark current, keeps the membrane near -40 mV. Light activates a phosphodiesterase through transducin, cyclic GMP falls, those channels close, and the inward current is withdrawn, which leaves the membrane more negative than before.",
    "wrong": {
-    "A": "No potassium channel is opened by the pigment; the hyperpolarisation comes from closing a channel that was carrying inward current, not from opening a new one.",
     "B": "Transducin is a G protein that carries no current; it activates the phosphodiesterase that hydrolyses cyclic GMP.",
-    "D": "The pump moves a small charge compared with the dark current, and the channels in question are closing rather than admitting calcium during a response."
+    "D": "The pump moves a small charge compared with the dark current, and the channels in question are closing rather than admitting calcium during a response.",
+    "C": "No potassium channel is opened by the pigment; the hyperpolarisation comes from closing a channel that was carrying inward current, not from opening a new one."
    },
    "category": "3A",
    "skill": "skill-1",
@@ -926,17 +926,17 @@
    "passageId": "bb5-p9",
    "stem": "With the phosphodiesterase inhibitor the dark current is 55 pA and the dim flash reduces it by only 1 pA. Which explanation accounts for both findings?",
    "choices": {
-    "A": "cyclic GMP is no longer hydrolysed, so it accumulates and the channels stay open whatever the pigment does",
+    "A": "guanylate cyclase is inhibited as well, so cyclic GMP cannot be rebuilt after the flash",
     "B": "the inhibitor blocks the isomerisation of retinal, so the pigment is never activated by the flash",
-    "C": "guanylate cyclase is inhibited as well, so cyclic GMP cannot be rebuilt after the flash",
+    "C": "cyclic GMP is no longer hydrolysed, so it accumulates and the channels stay open whatever the pigment does",
     "D": "the inhibitor holds the channels open directly, in place of cyclic GMP"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "The phosphodiesterase is the only step at which light lowers cyclic GMP. Inhibit it and cyclic GMP accumulates, so more channels are open in darkness, which is the raised dark current of 55 pA; and the flash, which acts by activating that enzyme, can no longer lower cyclic GMP, so almost no current is withdrawn. One lesion accounts for both numbers.",
    "wrong": {
     "B": "Isomerisation of retinal is a photochemical event that an enzyme inhibitor does not prevent, and a pigment that never activated would not explain the raised dark current.",
-    "C": "Inhibiting the cyclase would lower cyclic GMP and so lower the dark current, which is the pattern of a different lesion altogether.",
-    "D": "The non-hydrolysable analogue is what holds the channels open in place of the native nucleotide; the inhibitor acts on the enzyme that removes it."
+    "D": "The non-hydrolysable analogue is what holds the channels open in place of the native nucleotide; the inhibitor acts on the enzyme that removes it.",
+    "A": "Inhibiting the cyclase would lower cyclic GMP and so lower the dark current, which is the pattern of a different lesion altogether."
    },
    "category": "3A",
    "skill": "skill-2",
@@ -992,17 +992,17 @@
    "passageId": "bb5-p10",
    "stem": "Which description best fits subject 2's results?",
    "choices": {
-    "A": "airways that narrow during expiration, limiting flow and trapping gas behind them",
+    "A": "weakness of the muscles of expiration acting on normal airways",
     "B": "a lung so stiff that every volume is reduced in proportion",
-    "C": "weakness of the muscles of expiration acting on normal airways",
+    "C": "airways that narrow during expiration, limiting flow and trapping gas behind them",
     "D": "a reduced drive to breathe, with normal lung mechanics throughout"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Subject 2's ratio is 0.43, far below the 0.81 of the man with no complaint, so flow out of the lung is limited. His residual volume is 4.1 L and his total lung capacity 7.6 L, both the largest of the three, which is gas trapped behind airways that close before expiration is complete. Limited flow with trapped gas is the obstructive pattern.",
    "wrong": {
     "B": "A stiff lung lowers the volumes together and preserves the ratio, which is subject 3's pattern, with a total lung capacity of 3.4 L and a ratio of 0.83.",
-    "C": "Weak expiratory muscles would lower the forced vital capacity without trapping gas, so the residual volume would not rise to 4.1 L.",
-    "D": "A reduced drive to breathe does not alter a forced manoeuvre performed on command, and it would leave the ratio and the volumes normal."
+    "D": "A reduced drive to breathe does not alter a forced manoeuvre performed on command, and it would leave the ratio and the volumes normal.",
+    "A": "Weak expiratory muscles would lower the forced vital capacity without trapping gas, so the residual volume would not rise to 4.1 L."
    },
    "category": "3B",
    "skill": "skill-1",
@@ -1020,11 +1020,11 @@
     "D": "9.6 L/min"
    },
    "correct": "C",
-   "explanation": "Alveolar ventilation is the frequency multiplied by the tidal volume less the dead space. Subject 3 breathes 400 mL twenty-four times a minute, and with a dead space of 150 mL that gives 24 × 250 mL = 6.0 L/min. His alveoli are therefore better ventilated than subject 1's, even though his lung volumes are the smallest of the three.",
+   "explanation": "Alveolar ventilation is the frequency multiplied by the tidal volume less the dead space. Subject 3 breathes 400 mL twenty-four times a minute, and with a dead space of 150 mL that gives 24 \u00d7 250 mL = 6.0 L/min. His alveoli are therefore better ventilated than subject 1's, even though his lung volumes are the smallest of the three.",
    "wrong": {
-    "A": "This is the ventilation of the dead space itself, 24 × 150 mL, which is the part of each breath that takes no part in exchange.",
-    "B": "This is subject 1's alveolar ventilation, 12 × 350 mL, read from the wrong subject.",
-    "D": "This is the volume moved each minute at the mouth, 24 × 400 mL, before the dead space is subtracted."
+    "A": "This is the ventilation of the dead space itself, 24 \u00d7 150 mL, which is the part of each breath that takes no part in exchange.",
+    "B": "This is subject 1's alveolar ventilation, 12 \u00d7 350 mL, read from the wrong subject.",
+    "D": "This is the volume moved each minute at the mouth, 24 \u00d7 400 mL, before the dead space is subtracted."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1058,17 +1058,17 @@
    "passageId": "bb5-p10",
    "stem": "The transfer factor is 55% of predicted in subject 2 and 60% in subject 3. Which pair of explanations fits the two men?",
    "choices": {
-    "A": "anaemia in both men, of different severity",
-    "B": "loss of alveolar surface area in subject 2, and a thickened barrier with fewer remaining lung units in subject 3",
+    "A": "loss of alveolar surface area in subject 2, and a thickened barrier with fewer remaining lung units in subject 3",
+    "B": "anaemia in both men, of different severity",
     "C": "a shortened time for blood to spend in the capillary in subject 2, and a raised haemoglobin concentration in subject 3",
     "D": "trapped gas that dilutes the test gas in subject 2, and a reduced drive to breathe in subject 3"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The passage gives the two ways the transfer factor falls: loss of alveolar surface area and an increased distance from gas to blood. Destruction of alveolar walls in a man who has smoked for 40 years removes surface; a fibrosing disease thickens the barrier and reduces the number of units left to carry gas, which also explains why his total lung capacity is 3.4 L.",
    "wrong": {
-    "A": "Haemoglobin concentration was normal in all three men, as the passage states, so anaemia cannot account for either value.",
     "C": "Capillary transit time is not what distinguishes these two, and a raised haemoglobin concentration would raise the transfer factor rather than lower it to 60%.",
-    "D": "A reduced drive to breathe does not alter gas transfer across the alveolar wall, and the measurement does not depend on the drive to breathe."
+    "D": "A reduced drive to breathe does not alter gas transfer across the alveolar wall, and the measurement does not depend on the drive to breathe.",
+    "B": "Haemoglobin concentration was normal in all three men, as the passage states, so anaemia cannot account for either value."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1103,16 +1103,16 @@
    "stem": "Subject 3 breathes 400 mL twenty-four times a minute and subject 1 breathes 500 mL twelve times a minute. Which statement about subject 3's breathing is correct?",
    "choices": {
     "A": "he moves less air each minute at the mouth than subject 1, and ventilates his alveoli less well",
-    "B": "he moves more air each minute at the mouth than subject 1, but ventilates his alveoli less well",
-    "C": "he moves more air each minute at the mouth than subject 1, and a greater share of each breath is spent on the dead space",
+    "B": "he moves more air each minute at the mouth than subject 1, and a greater share of each breath is spent on the dead space",
+    "C": "he moves more air each minute at the mouth than subject 1, but ventilates his alveoli less well",
     "D": "he moves the same volume each minute at the mouth as subject 1, so their alveolar ventilations must be equal"
    },
-   "correct": "C",
-   "explanation": "Subject 3 moves 24 × 400 mL = 9.6 L/min at the mouth against subject 1's 12 × 500 mL = 6.0 L/min, so he moves more. Because the dead space of 150 mL is a fixed volume, it takes 150/400, or 37.5%, of each of his breaths against 150/500, or 30%, of subject 1's. His breathing is thus both greater and less efficient per litre moved, which is why 9.6 L/min at the mouth yields 6.0 L/min at the alveoli.",
+   "correct": "B",
+   "explanation": "Subject 3 moves 24 \u00d7 400 mL = 9.6 L/min at the mouth against subject 1's 12 \u00d7 500 mL = 6.0 L/min, so he moves more. Because the dead space of 150 mL is a fixed volume, it takes 150/400, or 37.5%, of each of his breaths against 150/500, or 30%, of subject 1's. His breathing is thus both greater and less efficient per litre moved, which is why 9.6 L/min at the mouth yields 6.0 L/min at the alveoli.",
    "wrong": {
     "A": "His minute volume at the mouth is 9.6 L/min against subject 1's 6.0 L/min, so he moves more air rather than less.",
-    "B": "His alveolar ventilation is 6.0 L/min against subject 1's 4.2 L/min, so his alveoli are better ventilated, not worse.",
-    "D": "The two minute volumes are not equal, and equal minute volumes would not give equal alveolar ventilation anyway, since the dead space is a fixed fraction of a smaller breath."
+    "D": "The two minute volumes are not equal, and equal minute volumes would not give equal alveolar ventilation anyway, since the dead space is a fixed fraction of a smaller breath.",
+    "C": "His alveolar ventilation is 6.0 L/min against subject 1's 4.2 L/min, so his alveoli are better ventilated, not worse."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1124,17 +1124,17 @@
    "passageId": null,
    "stem": "An enzyme loses all of its activity when it is incubated with compound X. The mixture is then dialysed overnight against a large volume of buffer, and the activity returns in full. Which description of compound X is best supported?",
    "choices": {
-    "A": "a reversible inhibitor, since removing the free compound restores the activity",
+    "A": "a denaturant that has unfolded the enzyme past the point of recovery",
     "B": "an irreversible inhibitor that has formed a covalent bond with a residue of the active site",
-    "C": "a denaturant that has unfolded the enzyme past the point of recovery",
+    "C": "a reversible inhibitor, since removing the free compound restores the activity",
     "D": "a protease that has removed a fragment from the end of the polypeptide chain"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Dialysis removes small molecules that are free in solution and leaves the protein behind. Activity that returns when the small molecule is washed out therefore shows that the inhibitor was bound non-covalently and in equilibrium with free inhibitor: that is what reversible inhibition means, whether the compound binds at the active site or away from it.",
    "wrong": {
     "B": "A covalent adduct is not removed by dialysis, so an irreversibly inhibited enzyme stays inactive however long it is dialysed.",
-    "C": "A protein unfolded past recovery does not regain activity merely because the denaturant has been washed away.",
-    "D": "Proteolysis is a covalent change to the enzyme itself, and dialysis cannot restore a fragment that has been cut off."
+    "D": "Proteolysis is a covalent change to the enzyme itself, and dialysis cannot restore a fragment that has been cut off.",
+    "A": "A protein unfolded past recovery does not regain activity merely because the denaturant has been washed away."
    },
    "category": "1A",
    "skill": "skill-2",
@@ -1147,16 +1147,16 @@
    "stem": "A protease cleaves peptide bonds on the carboxyl side of residues with large hydrophobic side chains. Which bond of the peptide Gly-Phe-Ser-Lys-Leu-Ala would this enzyme cleave?",
    "choices": {
     "A": "the bond between glycine and phenylalanine",
-    "B": "the bond between phenylalanine and serine",
+    "B": "the bond between lysine and leucine",
     "C": "the bond between serine and lysine",
-    "D": "the bond between lysine and leucine"
+    "D": "the bond between phenylalanine and serine"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Phenylalanine carries a large hydrophobic benzyl side chain, so the bond on its carboxyl side is the one this enzyme attacks. That bond joins the carbonyl carbon of phenylalanine to the nitrogen of the serine that follows it, which makes the phenylalanine-serine bond the site of cleavage.",
    "wrong": {
     "A": "This bond lies on the amino side of phenylalanine; the residue contributing its carbonyl group here is glycine, whose side chain is a single hydrogen atom.",
     "C": "Serine has a small polar side chain, so the bond on its carboxyl side is not recognised by an enzyme that reads a large hydrophobic group.",
-    "D": "Leucine does carry a large hydrophobic side chain, but this bond is on its amino side; the residue contributing its carbonyl group is lysine, whose side chain is long and positively charged."
+    "B": "Leucine does carry a large hydrophobic side chain, but this bond is on its amino side; the residue contributing its carbonyl group is lysine, whose side chain is long and positively charged."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -1169,16 +1169,16 @@
    "stem": "A plot of average side-chain hydrophobicity along a 300-residue protein is flat and mixed except for one run of 21 consecutive strongly hydrophobic residues, which is flanked on both sides by charged residues. Which conclusion is best supported?",
    "choices": {
     "A": "the run forms the hydrophobic core of a soluble globular protein",
-    "B": "the run is a stretch of beta sheet, which requires consecutive hydrophobic residues",
-    "C": "the run is long enough to cross a lipid bilayer, so the protein probably has one transmembrane segment",
+    "B": "the run is long enough to cross a lipid bilayer, so the protein probably has one transmembrane segment",
+    "C": "the run is a stretch of beta sheet, which requires consecutive hydrophobic residues",
     "D": "the run marks the active site, which in every enzyme is lined with hydrophobic residues"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "A helix needs roughly 20 residues to span the hydrocarbon interior of a bilayer, and a run of that length with no polar residue in it has nowhere else to go in an aqueous cell. Charged residues at each end are what would be expected at the two membrane surfaces, so the plot points to a single membrane-spanning segment.",
    "wrong": {
     "A": "The core of a soluble protein is built from hydrophobic residues drawn from all over the sequence and brought together by the fold, so it does not appear as one consecutive run.",
-    "B": "Beta sheets alternate between inward and outward-facing residues and occur in soluble proteins with mixed hydrophobicity, so a 21-residue hydrophobic run is not their signature.",
-    "D": "Active sites are varied and commonly contain charged and polar residues, which is what allows them to bind substrates and perform catalysis."
+    "D": "Active sites are varied and commonly contain charged and polar residues, which is what allows them to bind substrates and perform catalysis.",
+    "C": "Beta sheets alternate between inward and outward-facing residues and occur in soluble proteins with mixed hydrophobicity, so a 21-residue hydrophobic run is not their signature."
    },
    "category": "1A",
    "skill": "skill-2",
@@ -1213,16 +1213,16 @@
    "stem": "A drug is found to inhibit eukaryotic RNA polymerase III and no other nuclear polymerase. Which class of transcript falls first in a treated cell?",
    "choices": {
     "A": "messenger RNA",
-    "B": "transfer RNA",
-    "C": "the large ribosomal RNA precursor",
+    "B": "the large ribosomal RNA precursor",
+    "C": "transfer RNA",
     "D": "primary transcripts of microRNA genes"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The three nuclear polymerases divide the work by product: polymerase I makes the large ribosomal RNA precursor, polymerase II makes messenger RNA and the primary transcripts of microRNA genes, and polymerase III makes transfer RNA along with other small RNAs. A drug selective for polymerase III therefore shows first as a fall in transfer RNA.",
    "wrong": {
     "A": "Messenger RNA is the product of RNA polymerase II, which the drug does not inhibit.",
-    "C": "The large ribosomal RNA precursor is transcribed in the nucleolus by RNA polymerase I.",
-    "D": "Primary transcripts of microRNA genes are made by RNA polymerase II, like other transcripts that are capped and polyadenylated."
+    "D": "Primary transcripts of microRNA genes are made by RNA polymerase II, like other transcripts that are capped and polyadenylated.",
+    "B": "The large ribosomal RNA precursor is transcribed in the nucleolus by RNA polymerase I."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -1235,16 +1235,16 @@
    "stem": "A library is made by copying the messenger RNA of a tissue into DNA and cloning the products. Compared with a library made by cloning fragments of genomic DNA from the same tissue, every clone in it lacks:",
    "choices": {
     "A": "the codons specifying the carboxyl terminus of the protein",
-    "B": "the sequence encoding the protein's amino-terminal signal peptide",
-    "C": "the intron sequences of the gene it was copied from",
+    "B": "the intron sequences of the gene it was copied from",
+    "C": "the sequence encoding the protein's amino-terminal signal peptide",
     "D": "the three-nucleotide codon structure of the coding sequence"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Introns are removed from a transcript before it leaves the nucleus, so a mature messenger RNA holds only the exons joined together. A DNA copy of that RNA therefore carries the coding sequence without the introns, which is the difference from a clone of genomic DNA, where the introns are still present between the exons.",
    "wrong": {
     "A": "The carboxyl-terminal codons are part of the mature message, and a copy made from it retains them.",
-    "B": "A signal peptide is encoded within the message, usually at its 5' end, and so is copied along with the rest.",
-    "D": "A DNA copy preserves the sequence of the message base for base, so the codons and their boundaries are unchanged."
+    "D": "A DNA copy preserves the sequence of the message base for base, so the codons and their boundaries are unchanged.",
+    "C": "A signal peptide is encoded within the message, usually at its 5' end, and so is copied along with the rest."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -1256,17 +1256,17 @@
    "passageId": null,
    "stem": "A mutant cell line makes none of a particular protein. Its messenger RNA for that protein is present at the normal amount and of the normal length. Which experiment would best distinguish a failure to translate the message from rapid destruction of the protein after it has been made?",
    "choices": {
-    "A": "label the cells for a few minutes with a radioactive amino acid and ask whether any of the protein is made at all",
+    "A": "incubate the cells for a longer period and measure the protein again by antibody",
     "B": "measure the messenger RNA again by a second method, to confirm the first result",
     "C": "sequence the promoter of the gene in the mutant and in the parental line",
-    "D": "incubate the cells for a longer period and measure the protein again by antibody"
+    "D": "label the cells for a few minutes with a radioactive amino acid and ask whether any of the protein is made at all"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The two hypotheses differ in whether the protein is ever synthesised, so the experiment must look at synthesis over a window short enough that degradation has not yet removed the product. A brief pulse of labelled amino acid does that: label appearing in the protein means it is made and then destroyed, and no label means the message is not being translated.",
    "wrong": {
     "B": "The amount of message is already known and is the same in both hypotheses, so a second measurement of it cannot separate them.",
     "C": "A promoter defect would reduce the message, which is present at the normal amount, so the promoter is not where either hypothesis places the fault.",
-    "D": "A longer incubation gives degradation more time to act, so a protein that is made and destroyed would still be undetectable at the end of it."
+    "A": "A longer incubation gives degradation more time to act, so a protein that is made and destroyed would still be undetectable at the end of it."
    },
    "category": "1B",
    "skill": "skill-3",
@@ -1278,17 +1278,17 @@
    "passageId": null,
    "stem": "Cytosolic NADH cannot cross the inner mitochondrial membrane. A tissue that passes its electrons inward by the glycerol 3-phosphate shuttle gains less ATP per cytosolic NADH than one using the malate-aspartate shuttle. Why?",
    "choices": {
-    "A": "glycerol 3-phosphate is oxidised in the cytosol, so its electrons never reach the respiratory chain",
-    "B": "the shuttle delivers the electrons to a flavoprotein that feeds ubiquinone, bypassing the proton pumping of complex I",
+    "A": "the shuttle delivers the electrons to a flavoprotein that feeds ubiquinone, bypassing the proton pumping of complex I",
+    "B": "glycerol 3-phosphate is oxidised in the cytosol, so its electrons never reach the respiratory chain",
     "C": "the shuttle spends one ATP for every molecule of NADH whose electrons it transfers",
     "D": "the electrons are delivered to complex IV, which transfers them to oxygen without pumping any protons"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The glycerol 3-phosphate shuttle hands its electrons to a dehydrogenase on the outer face of the inner membrane that reduces ubiquinone directly. Entering the chain at ubiquinone means the electrons never pass through complex I, so the protons that complex I would have pumped are not pumped, and the yield per pair of electrons is lower than for NADH delivered inside the matrix.",
    "wrong": {
-    "A": "The cytosolic oxidation is only the first half of the shuttle; the electrons are then passed to a membrane-bound dehydrogenase that reduces ubiquinone.",
     "C": "The shuttle consumes no ATP; the difference in yield comes from the point at which the electrons enter the respiratory chain.",
-    "D": "Complex IV does pump protons as it reduces oxygen, and the shuttle delivers its electrons at ubiquinone, well before complex IV."
+    "D": "Complex IV does pump protons as it reduces oxygen, and the shuttle delivers its electrons at ubiquinone, well before complex IV.",
+    "B": "The cytosolic oxidation is only the first half of the shuttle; the electrons are then passed to a membrane-bound dehydrogenase that reduces ubiquinone."
    },
    "category": "1D",
    "skill": "skill-2",
@@ -1300,17 +1300,17 @@
    "passageId": null,
    "stem": "A large oral load of fructose is absorbed and taken up by the liver, where its carbon enters glycolysis without passing the pathway's main regulated step. Which statement explains why?",
    "choices": {
-    "A": "fructose inhibits phosphofructokinase-1 directly, so the step is bypassed",
+    "A": "fructose is phosphorylated at carbon 1 and the product is cleaved to triose phosphates, which join the pathway below phosphofructokinase-1",
     "B": "fructose is first converted to glucose 6-phosphate, which enters the pathway above hexokinase",
     "C": "fructose enters the hepatocyte on a sodium-dependent carrier that delivers it to the mitochondrion",
-    "D": "fructose is phosphorylated at carbon 1 and the product is cleaved to triose phosphates, which join the pathway below phosphofructokinase-1"
+    "D": "fructose inhibits phosphofructokinase-1 directly, so the step is bypassed"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Hepatic fructokinase phosphorylates fructose at carbon 1, and an aldolase then cleaves fructose 1-phosphate to dihydroxyacetone phosphate and glyceraldehyde, which is phosphorylated in turn. Both products are triose phosphates, and they join glycolysis downstream of phosphofructokinase-1, so the regulated step that would otherwise restrain the flux is never encountered.",
    "wrong": {
-    "A": "Fructose is not an inhibitor of phosphofructokinase-1; its carbon enters the pathway at a point beyond that enzyme.",
     "B": "Conversion to glucose 6-phosphate would place the carbon above phosphofructokinase-1, so the regulated step would still be met.",
-    "C": "Fructose crosses the hepatocyte membrane on a facilitative carrier, and its early metabolism is cytosolic rather than mitochondrial."
+    "C": "Fructose crosses the hepatocyte membrane on a facilitative carrier, and its early metabolism is cytosolic rather than mitochondrial.",
+    "D": "Fructose is not an inhibitor of phosphofructokinase-1; its carbon enters the pathway at a point beyond that enzyme."
    },
    "category": "1D",
    "skill": "skill-2",
@@ -1344,17 +1344,17 @@
    "passageId": null,
    "stem": "An antibiotic must pass the outer membrane of a Gram-negative bacterium, through a porin, before it can reach its target in the cytoplasm. Which statement about the envelope of a Gram-positive organism is correct?",
    "choices": {
-    "A": "it has no outer membrane, and its thick peptidoglycan layer is porous to small molecules",
-    "B": "its peptidoglycan is replaced by an outer membrane rich in lipopolysaccharide",
+    "A": "its peptidoglycan is replaced by an outer membrane rich in lipopolysaccharide",
+    "B": "it has no outer membrane, and its thick peptidoglycan layer is porous to small molecules",
     "C": "it is enclosed by a lipopolysaccharide layer that excludes hydrophobic drugs",
     "D": "it has two membranes separated by a periplasm, as the Gram-negative envelope does"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "A Gram-positive cell has one membrane, the plasma membrane, outside which lies a thick layer of peptidoglycan. That layer is a cross-linked mesh rather than a lipid barrier, and small molecules diffuse through it, so a drug that needs a porin in a Gram-negative organism reaches the plasma membrane here without one.",
    "wrong": {
-    "B": "Gram-positive bacteria have more peptidoglycan rather than less, and the lipopolysaccharide-bearing outer membrane is the Gram-negative feature.",
     "C": "Lipopolysaccharide belongs to the outer membrane of Gram-negative bacteria, which Gram-positive organisms lack.",
-    "D": "Two membranes with a periplasm between them describe the Gram-negative envelope; the Gram-positive cell has a single membrane."
+    "D": "Two membranes with a periplasm between them describe the Gram-negative envelope; the Gram-positive cell has a single membrane.",
+    "A": "Gram-positive bacteria have more peptidoglycan rather than less, and the lipopolysaccharide-bearing outer membrane is the Gram-negative feature."
    },
    "category": "2B",
    "skill": "skill-1",
@@ -1367,16 +1367,16 @@
    "stem": "Vasopressin and oxytocin are released into the circulation from the posterior pituitary. Where are these two hormones made?",
    "choices": {
     "A": "in the endocrine cells of the posterior pituitary, under the control of hypothalamic releasing hormones",
-    "B": "in the cell bodies of hypothalamic neurons, and carried down their axons to the terminals that release them",
+    "B": "in the median eminence, from which they diffuse into the systemic circulation",
     "C": "in the anterior pituitary, and carried back to the posterior lobe through portal vessels",
-    "D": "in the median eminence, from which they diffuse into the systemic circulation"
+    "D": "in the cell bodies of hypothalamic neurons, and carried down their axons to the terminals that release them"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The posterior pituitary is not a gland of its own but the axon terminals of hypothalamic neurons. The two hormones are synthesised in those neurons' cell bodies, transported along the axons, and stored in the terminals until an action potential arriving there releases them straight into the systemic circulation.",
    "wrong": {
     "A": "The posterior lobe contains no secretory endocrine cells of its own, and releasing hormones act on the anterior lobe rather than on it.",
     "C": "The hypothalamic portal vessels run to the anterior lobe, and they carry releasing hormones towards it rather than pituitary hormones back.",
-    "D": "The median eminence is where hypothalamic releasing hormones enter the portal circulation to the anterior lobe, not where these two hormones are made."
+    "B": "The median eminence is where hypothalamic releasing hormones enter the portal circulation to the anterior lobe, not where these two hormones are made."
    },
    "category": "3A",
    "skill": "skill-1",
@@ -1388,17 +1388,17 @@
    "passageId": null,
    "stem": "A person of blood group O is transfused with red cells of group A. Which account of the reaction that follows is correct?",
    "choices": {
-    "A": "the recipient makes antibody against the A antigen over about ten days, so the reaction is delayed",
+    "A": "antibody already present against the A antigen binds the donor cells and activates complement, which lyses them in the circulation",
     "B": "the recipient's cytotoxic T cells recognise the A antigen and kill the donor cells over several days",
-    "C": "antibody already present against the A antigen binds the donor cells and activates complement, which lyses them in the circulation",
+    "C": "the recipient makes antibody against the A antigen over about ten days, so the reaction is delayed",
     "D": "the donor cells are destroyed because they carry no antigen that the recipient's immune system recognises"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "A person of group O carries antibodies against both the A and the B antigen without ever having been transfused, and those antibodies fix complement efficiently. They bind the transfused cells at once and complement lyses them inside the vessels, which is why an incompatible transfusion of this kind causes a reaction during the transfusion rather than days later.",
    "wrong": {
-    "A": "A ten-day primary response describes a first encounter with a new antigen; antibodies against the A and B antigens are present before any transfusion.",
     "B": "Cytotoxic T cells recognise peptide displayed on MHC molecules, not the carbohydrate antigens of the blood groups.",
-    "D": "The donor cells are destroyed because they carry an antigen the recipient's antibodies do recognise, which is the whole basis of the reaction."
+    "D": "The donor cells are destroyed because they carry an antigen the recipient's antibodies do recognise, which is the whole basis of the reaction.",
+    "C": "A ten-day primary response describes a first encounter with a new antigen; antibodies against the A and B antigens are present before any transfusion."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1410,17 +1410,17 @@
    "passageId": null,
    "stem": "A patient's plasma albumin concentration falls by half while capillary hydrostatic pressures are unchanged. Which change in the forces across a systemic capillary follows, and with what result?",
    "choices": {
-    "A": "the oncotic pressure of the plasma falls, so less fluid is drawn back into the capillary and fluid accumulates in the interstitium",
-    "B": "the oncotic pressure of the interstitium rises, so fluid is drawn from the capillary into the tissue",
+    "A": "the oncotic pressure of the interstitium rises, so fluid is drawn from the capillary into the tissue",
+    "B": "the oncotic pressure of the plasma falls, so less fluid is drawn back into the capillary and fluid accumulates in the interstitium",
     "C": "the hydrostatic pressure of the capillary falls with the protein, so filtration at the arteriolar end stops",
     "D": "lymphatic return falls, because less protein is available to carry fluid back to the circulation"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Plasma albumin is what generates the oncotic pressure that opposes filtration, so halving it leaves the hydrostatic pressure driving fluid out of the capillary less opposed along the whole length of the vessel. Net filtration rises, more fluid enters the interstitium than the lymphatics can return, and oedema follows.",
    "wrong": {
-    "B": "Interstitial oncotic pressure depends on protein in the interstitium, which this change does not raise; and a raised interstitial oncotic pressure would draw fluid out of the capillary, not into it.",
     "C": "Hydrostatic pressure in the capillary is set by arterial and venous pressures and by resistance, and the question states that it is unchanged.",
-    "D": "Lymph flow rises rather than falls in this situation, because it is driven by the interstitial fluid that filtration has added."
+    "D": "Lymph flow rises rather than falls in this situation, because it is driven by the interstitial fluid that filtration has added.",
+    "A": "Interstitial oncotic pressure depends on protein in the interstitium, which this change does not raise; and a raised interstitial oncotic pressure would draw fluid out of the capillary, not into it."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1433,16 +1433,16 @@
    "stem": "Depolarisation of the T tubule membrane of a skeletal muscle fibre is followed by contraction. Which step couples the two?",
    "choices": {
     "A": "calcium entering through the T tubule membrane is by itself enough to saturate the troponin of the fibre",
-    "B": "a voltage sensor in the T tubule membrane opens a calcium release channel in the adjacent sarcoplasmic reticulum",
+    "B": "the sarcoplasmic reticulum pumps calcium into the cytosol using the energy of ATP hydrolysis",
     "C": "the depolarisation releases acetylcholine from the T tubule into the space between it and the sarcoplasmic reticulum",
-    "D": "the sarcoplasmic reticulum pumps calcium into the cytosol using the energy of ATP hydrolysis"
+    "D": "a voltage sensor in the T tubule membrane opens a calcium release channel in the adjacent sarcoplasmic reticulum"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "In skeletal muscle the two membranes are mechanically coupled. A voltage-sensing channel in the T tubule membrane changes conformation when the tubule depolarises, and that change opens the release channel facing it in the membrane of the sarcoplasmic reticulum, so stored calcium floods the cytosol and binds troponin.",
    "wrong": {
     "A": "The calcium that activates skeletal muscle comes from the sarcoplasmic reticulum; entry across the surface membrane is far too small to saturate troponin.",
     "C": "Acetylcholine acts at the neuromuscular junction on the surface membrane, and no transmitter is released inside the fibre.",
-    "D": "The pump of the sarcoplasmic reticulum moves calcium from the cytosol into the store, which is how a contraction is ended rather than begun."
+    "B": "The pump of the sarcoplasmic reticulum moves calcium from the cytosol into the store, which is how a contraction is ended rather than begun."
    },
    "category": "3B",
    "skill": "skill-1",

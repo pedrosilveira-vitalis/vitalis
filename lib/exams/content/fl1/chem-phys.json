@@ -230,17 +230,17 @@
    "passageId": "cp-p1",
    "stem": "The passage argues that a buffer is most effective when the solution pH equals the buffer pKa, yet the CO\u2082/HCO\u2083\u207b pair buffers plasma well at pH 7.40. The best explanation is that:",
    "choices": {
-    "A": "ventilation removes the acid member of the pair, so its concentration does not rise as acid is added",
+    "A": "plasma proteins and phosphate buffer the pH instead, leaving the CO\u2082/HCO\u2083\u207b pair unused",
     "B": "the apparent pKa of the pair rises to 7.4 at body temperature",
     "C": "bicarbonate is present at a far higher concentration than any other plasma buffer",
-    "D": "plasma proteins and phosphate buffer the pH instead, leaving the CO\u2082/HCO\u2083\u207b pair unused"
+    "D": "ventilation removes the acid member of the pair, so its concentration does not rise as acid is added"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The passage makes exactly this point: the system is open, and the respiratory centre holds the CO\u2082 term down rather than letting it climb. Closed-system buffer reasoning, which is where the pKa rule comes from, does not apply when one member is continuously vented.",
    "wrong": {
     "B": "The passage gives the apparent pKa as 6.1 and does not describe it shifting with temperature; invoking an unstated shift is unnecessary once the open system is recognised.",
     "C": "Bicarbonate's concentration contributes to buffer capacity, but a high concentration of a buffer far from its pKa still buffers poorly. Concentration alone does not resolve the paradox the passage raises.",
-    "D": "Both do contribute, but the passage identifies the CO\u2082/HCO\u2083\u207b pair as dominant, so an explanation that sidelines it contradicts the text."
+    "A": "Both do contribute, but the passage identifies the CO\u2082/HCO\u2083\u207b pair as dominant, so an explanation that sidelines it contradicts the text."
    },
    "category": "5E",
    "skill": "skill-2",
@@ -252,17 +252,17 @@
    "passageId": "cp-p2",
    "stem": "What does the gradient of a plot of ln k against 1/T give for the uncatalysed reaction?",
    "choices": {
-    "A": "-E\u2090/R, so a gradient of about -4.2 \u00d7 10\u00b2 K",
+    "A": "-E\u2090/R, so a gradient of about -6.0 \u00d7 10\u00b3 K",
     "B": "+E\u2090/R, so a gradient of about +6.0 \u00d7 10\u00b3 K",
     "C": "ln A, which is independent of temperature",
-    "D": "-E\u2090/R, so a gradient of about -6.0 \u00d7 10\u00b3 K"
+    "D": "-E\u2090/R, so a gradient of about -4.2 \u00d7 10\u00b2 K"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The passage gives the gradient as -E\u2090/R. With E\u2090 = 50 000 J/mol and R = 8.314 J/(mol K), E\u2090/R = 6.0 \u00d7 10\u00b3 K, so the gradient is -6.0 \u00d7 10\u00b3 K. The sign is negative because the rate rises as 1/T falls.",
    "wrong": {
-    "A": "4.2 \u00d7 10\u00b2 K comes from dividing 50 000 by 120 or similar; dividing by 8.314 gives roughly 6000, not 420.",
     "B": "The magnitude is right but the sign is wrong. Rearranged, ln k = ln A - E\u2090/(RT), so the coefficient of 1/T carries a minus sign.",
-    "C": "ln A is the intercept of this plot, not its gradient."
+    "C": "ln A is the intercept of this plot, not its gradient.",
+    "D": "4.2 \u00d7 10\u00b2 K comes from dividing 50 000 by 120 or similar; dividing by 8.314 gives roughly 6000, not 420."
    },
    "category": "5E",
    "skill": "skill-4",
@@ -275,16 +275,16 @@
    "stem": "By approximately what factor does the uncatalysed rate constant increase on warming from 298 K to 310 K?",
    "choices": {
     "A": "1.04",
-    "B": "12",
+    "B": "2.2",
     "C": "it falls, because entropy increases",
-    "D": "2.2"
+    "D": "12"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "The ratio is exp[-(E\u2090/R)(1/310\u20131/298)]. The bracket is about -1.30 \u00d7 10\u207b\u2074 K\u207b\u00b9, and multiplying by E\u2090/R = 6.0 \u00d7 10\u00b3 K gives an exponent of about +0.78, so the ratio is e\u2070.78, roughly 2.2. The familiar rule of thumb that rates roughly double over a 10 degree rise is doing the same arithmetic.",
    "wrong": {
     "A": "1.04 is the ratio of the temperatures themselves, 310/298. Rate depends exponentially on 1/T, not linearly on T.",
-    "B": "12 would require an activation energy several times larger than 50 kJ/mol over this interval.",
-    "C": "Raising the temperature increases the fraction of collisions carrying at least E\u2090, so the rate constant of an uncatalysed step rises."
+    "C": "Raising the temperature increases the fraction of collisions carrying at least E\u2090, so the rate constant of an uncatalysed step rises.",
+    "D": "12 would require an activation energy several times larger than 50 kJ/mol over this interval."
    },
    "category": "5E",
    "skill": "skill-4",
@@ -341,16 +341,16 @@
    "stem": "Independently of the case described, if disease narrowed a vessel's radius by 20% at a fixed pressure difference, flow through it would fall to approximately:",
    "choices": {
     "A": "20% of its original value",
-    "B": "64% of its original value",
-    "C": "80% of its original value",
-    "D": "41% of its original value"
+    "B": "41% of its original value",
+    "C": "64% of its original value",
+    "D": "80% of its original value"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Flow goes as r\u2074, so the fraction remaining is 0.8\u2074 = 0.41, or 41%. This is the single most useful consequence of Poiseuille's relation: a fifth off the radius costs nearly 60% of the flow.",
    "wrong": {
     "A": "20% confuses the fraction taken off the radius with the fraction of flow left behind.",
-    "B": "64% is 0.8\u00b3, which would be the answer if flow went as the cube of the radius.",
-    "C": "80% treats flow as proportional to radius. The fourth power is the whole point of the relation."
+    "C": "64% is 0.8\u00b3, which would be the answer if flow went as the cube of the radius.",
+    "D": "80% treats flow as proportional to radius. The fourth power is the whole point of the relation."
    },
    "category": "4B",
    "skill": "skill-2",
@@ -472,17 +472,17 @@
    "passageId": "cp-p4",
    "stem": "The image the objective of the microscope forms is best described as:",
    "choices": {
-    "A": "real and inverted",
+    "A": "virtual and upright",
     "B": "real and upright",
     "C": "virtual and inverted",
-    "D": "virtual and upright"
+    "D": "real and inverted"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The objective is a converging lens with the specimen just outside its focal length, so it forms a real, inverted image inside the tube. That real image then serves as the object for the eyepiece, which magnifies it as a virtual image.",
    "wrong": {
     "B": "A single converging lens forming a real image always inverts it.",
     "C": "The image is formed inside the tube where it can act as a real object for the eyepiece, so it is real rather than virtual.",
-    "D": "Virtual and upright describes what the eyepiece produces, not the objective."
+    "A": "Virtual and upright describes what the eyepiece produces, not the objective."
    },
    "category": "4D",
    "skill": "skill-1",
@@ -496,15 +496,15 @@
    "choices": {
     "A": "40x",
     "B": "100x",
-    "C": "400x",
-    "D": "4000x"
+    "C": "4000x",
+    "D": "400x"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "The objective contributes image distance over focal length, 160 / 4.0 = 40x. The eyepiece acts as a magnifier contributing 250 / 25 = 10x with both lengths in millimetres. Multiplying gives about 400x.",
    "wrong": {
     "A": "40x is the objective's contribution alone, and ignores the eyepiece.",
     "B": "100x would need an eyepiece contributing 2.5x rather than the 10x its 25 mm focal length gives.",
-    "D": "4000x is a factor-of-ten slip, most often from mixing millimetres and centimetres in the eyepiece term."
+    "C": "4000x is a factor-of-ten slip, most often from mixing millimetres and centimetres in the eyepiece term."
    },
    "category": "4D",
    "skill": "skill-4",
@@ -626,17 +626,17 @@
    "passageId": "cp-p6",
    "stem": "After the first extraction, where is the drug, and why?",
    "choices": {
-    "A": "In the ether layer, because carboxylic acids are more soluble in organic solvents",
+    "A": "In the aqueous layer, because bicarbonate deprotonates it to a charged carboxylate",
     "B": "In the aqueous layer, because bicarbonate protonates it to a charged species",
     "C": "Distributed evenly, because its pKa is close to the pH of bicarbonate solution",
-    "D": "In the aqueous layer, because bicarbonate deprotonates it to a charged carboxylate"
+    "D": "In the ether layer, because carboxylic acids are more soluble in organic solvents"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Sodium bicarbonate solution sits near pH 8, well above the drug's pKa of 4.4, so the acid is almost entirely deprotonated. The resulting carboxylate carries a charge and partitions into the water. Acidifying afterwards reprotonates it, which is why the solid then precipitates.",
    "wrong": {
-    "A": "The neutral acid would favour ether, but bicarbonate converts it to its charged conjugate base first.",
     "B": "Bicarbonate is a base in this reaction; it removes a proton rather than adding one.",
-    "C": "PH 8 is more than three units above the pKa, so the ratio of base to acid is over a thousand to one - not an even split."
+    "C": "PH 8 is more than three units above the pKa, so the ratio of base to acid is over a thousand to one - not an even split.",
+    "D": "The neutral acid would favour ether, but bicarbonate converts it to its charged conjugate base first."
    },
    "category": "5C",
    "skill": "skill-2",
@@ -648,17 +648,17 @@
    "passageId": "cp-p6",
    "stem": "The very broad absorption from 2500 to 3300 wavenumbers is best assigned to:",
    "choices": {
-    "A": "the O-H stretch of a carboxylic acid",
+    "A": "the C-H stretch of an aromatic ring",
     "B": "the N-H stretch of a primary amine",
-    "C": "the C-H stretch of an aromatic ring",
+    "C": "the O-H stretch of a carboxylic acid",
     "D": "the C=O stretch of an ester"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "A carboxylic acid O-H gives an unusually broad band over roughly this range because of strong hydrogen-bonded dimers, and it appears alongside the carbonyl band at 1710. Together those two features are close to diagnostic.",
    "wrong": {
     "B": "A primary amine gives two comparatively sharp bands near 3300, not a band hundreds of wavenumbers wide.",
-    "C": "Aromatic C-H stretches are sharp and sit just above 3000.",
-    "D": "A C=O stretch is the sharp band at 1710, a different feature of the same spectrum."
+    "D": "A C=O stretch is the sharp band at 1710, a different feature of the same spectrum.",
+    "A": "Aromatic C-H stretches are sharp and sit just above 3000."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -692,17 +692,17 @@
    "passageId": "cp-p6",
    "stem": "The one-proton signal that disappears on shaking with D\u2082O is:",
    "choices": {
-    "A": "the methine proton",
-    "B": "the carboxylic acid proton",
+    "A": "the carboxylic acid proton",
+    "B": "the methine proton",
     "C": "one of the methyl protons",
     "D": "an aromatic proton"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Protons on oxygen exchange rapidly with deuterium from D\u2082O, so the signal vanishes. The acid proton is the only exchangeable one here, and it is also the furthest downfield, which matches the description.",
    "wrong": {
-    "A": "A methine proton is bound to carbon and does not exchange.",
     "C": "Methyl protons are bound to carbon, do not exchange, and would integrate for six rather than one.",
-    "D": "Aromatic protons are bound to carbon and do not exchange."
+    "D": "Aromatic protons are bound to carbon and do not exchange.",
+    "B": "A methine proton is bound to carbon and does not exchange."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -803,16 +803,16 @@
    "stem": "All of the following are true of the solubility product of calcium oxalate EXCEPT:",
    "choices": {
     "A": "it is the equilibrium constant for dissolution of the solid",
-    "B": "its value changes when a common ion is added to the solution",
+    "B": "its value changes with temperature",
     "C": "it carries no term for the undissolved solid",
-    "D": "its value changes with temperature"
+    "D": "its value changes when a common ion is added to the solution"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "A common ion shifts the position of the equilibrium and so changes the solubility, but it does not change the constant. That is the distinction the earlier calculation rests on: Ksp stayed at 2.3 \u00d7 10\u207b\u2079 while the solubility fell by more than two hundredfold.",
    "wrong": {
     "A": "This is true: a solubility product is simply the equilibrium constant written for the dissolution reaction.",
     "C": "This is true: a pure solid has no meaningful concentration term, so it is omitted from the expression.",
-    "D": "This is true. Equilibrium constants are temperature-dependent, which is why the passage quotes a value at 37 degrees."
+    "B": "This is true. Equilibrium constants are temperature-dependent, which is why the passage quotes a value at 37 degrees."
    },
    "category": "5A",
    "skill": "skill-1",
@@ -1000,17 +1000,17 @@
    "passageId": "cp-p9",
    "stem": "A mutation makes folding more exothermic without changing the entropy of folding. Compared with the original protein, the mutant will:",
    "choices": {
-    "A": "unfold at a lower temperature",
+    "A": "unfold at a higher temperature",
     "B": "unfold at the same temperature, because \u0394S is unchanged",
     "C": "not fold at all",
-    "D": "unfold at a higher temperature"
+    "D": "unfold at a lower temperature"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The unfolding temperature is \u0394H / \u0394S. Making \u0394H more negative increases the magnitude of that ratio, so the temperature at which the entropy term finally wins is higher. A more exothermic folding reaction buys thermal stability.",
    "wrong": {
-    "A": "That would follow from a smaller enthalpy magnitude, not a larger one.",
     "B": "The temperature depends on both terms, so changing either moves it.",
-    "C": "A more favourable enthalpy makes folding more spontaneous, not less."
+    "C": "A more favourable enthalpy makes folding more spontaneous, not less.",
+    "D": "That would follow from a smaller enthalpy magnitude, not a larger one."
    },
    "category": "5E",
    "skill": "skill-1",
@@ -1067,16 +1067,16 @@
    "stem": "Three identical resistors are connected in parallel. The resistance of the combination is:",
    "choices": {
     "A": "three times that of one resistor",
-    "B": "one third that of one resistor",
+    "B": "the square root of that of one resistor",
     "C": "equal to that of one resistor",
-    "D": "the square root of that of one resistor"
+    "D": "one third that of one resistor"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Parallel paths add conductance, so n identical resistors in parallel give R/n. Physically, opening more channels across a membrane gives current more routes and so lowers resistance - which is exactly what channel opening does.",
    "wrong": {
     "A": "Three times is the series result.",
     "C": "Adding a parallel path always lowers resistance below that of the single path.",
-    "D": "No combination rule produces a square root."
+    "B": "No combination rule produces a square root."
    },
    "category": "4C",
    "skill": "skill-1",
@@ -1088,17 +1088,17 @@
    "passageId": "cp-p10",
    "stem": "Two synaptic inputs arriving 5 ms apart sum more effectively in this unmyelinated patch than two arriving 50 ms apart because:",
    "choices": {
-    "A": "the second input arrives before the first has decayed appreciably",
+    "A": "an input arriving sooner produces a larger postsynaptic potential",
     "B": "the membrane resistance falls between the two arriving inputs",
     "C": "the capacitance of the membrane rises with stimulation frequency",
-    "D": "an input arriving sooner produces a larger postsynaptic potential"
+    "D": "the second input arrives before the first has decayed appreciably"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "With a time constant of 10 ms, 5 ms is half a time constant and the first input has lost only a fraction of its effect, so the two potentials add. After 50 ms, five time constants have passed and almost nothing of the first remains. This is temporal summation, and the membrane time constant sets its window.",
    "wrong": {
     "B": "Nothing in the passage changes resistance between inputs, and a fall in resistance would shorten the summation window rather than widen it.",
     "C": "Membrane capacitance is fixed by the bilayer at about 1 \u03bcF/cm\u00b2 and does not vary with how often the cell is stimulated.",
-    "D": "The size of a postsynaptic potential is set by the synapse, not by when the input happens to arrive."
+    "A": "The size of a postsynaptic potential is set by the synapse, not by when the input happens to arrive."
    },
    "category": "4C",
    "skill": "skill-2",
@@ -1110,17 +1110,17 @@
    "passageId": null,
    "stem": "Which compound has the LOWEST boiling point?",
    "choices": {
-    "A": "CH\u2083OCH\u2083",
+    "A": "CH\u2083CH\u2082CH\u2083",
     "B": "CH\u2083CH\u2082CH\u2082CH\u2083",
     "C": "CH\u2083CH\u2082OH",
-    "D": "CH\u2083CH\u2082CH\u2083"
+    "D": "CH\u2083OCH\u2083"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Propane is the smallest molecule here and has only dispersion forces holding it together, so it needs the least energy to boil. Dimethyl ether adds dipole-dipole attraction, butane has a larger electron cloud and so stronger dispersion, and ethanol hydrogen bonds, which costs far more again.",
    "wrong": {
-    "A": "Dimethyl ether has a permanent dipole as well as dispersion forces, so it boils above propane.",
     "B": "Butane has more electrons than propane and so stronger dispersion forces, which raises its boiling point.",
-    "C": "Ethanol donates hydrogen bonds, the strongest intermolecular force here, so it boils far above the rest."
+    "C": "Ethanol donates hydrogen bonds, the strongest intermolecular force here, so it boils far above the rest.",
+    "D": "Dimethyl ether has a permanent dipole as well as dispersion forces, so it boils above propane."
    },
    "category": "5B",
    "skill": "skill-1",
@@ -1176,17 +1176,17 @@
    "passageId": null,
    "stem": "At pH 7.0, glycine (pKa values 2.3 and 9.6) exists predominantly as:",
    "choices": {
-    "A": "a zwitterion with a deprotonated carboxyl and a protonated amine",
+    "A": "a neutral molecule with a protonated carboxyl and a neutral amine",
     "B": "a cation with a protonated amine and a protonated carboxyl",
     "C": "an anion with a deprotonated carboxyl and a neutral amine",
-    "D": "a neutral molecule with a protonated carboxyl and a neutral amine"
+    "D": "a zwitterion with a deprotonated carboxyl and a protonated amine"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "At pH 7.0 the solution sits well above the carboxyl pKa of 2.3, so that group is deprotonated, and well below the amino pKa of 9.6, so that group is still protonated. The result carries both a negative and a positive charge with no net charge: the zwitterion.",
    "wrong": {
     "B": "A protonated carboxyl would need a pH below 2.3, more than four units lower than this.",
     "C": "A neutral amine would need a pH above 9.6. At pH 7.0 the amine is still holding its proton.",
-    "D": "This combination requires a pH both below 2.3 and above 9.6 at once, which is impossible."
+    "A": "This combination requires a pH both below 2.3 and above 9.6 at once, which is impossible."
    },
    "category": "5D",
    "skill": "skill-2",
@@ -1199,16 +1199,16 @@
    "stem": "The peptide bond shows restricted rotation because:",
    "choices": {
     "A": "the carbonyl oxygen hydrogen bonds to the amide hydrogen",
-    "B": "delocalisation gives the C-N bond partial double-bond character",
+    "B": "the nitrogen is sp3 hybridised and therefore rigid",
     "C": "the adjacent side chains are too bulky to allow rotation",
-    "D": "the nitrogen is sp3 hybridised and therefore rigid"
+    "D": "delocalisation gives the C-N bond partial double-bond character"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The nitrogen lone pair delocalises into the carbonyl, so the C-N bond carries partial double-bond character. Double bonds do not rotate freely, which is why the peptide unit is planar and why proteins have a limited set of backbone conformations.",
    "wrong": {
     "A": "That hydrogen bond forms between different residues in secondary structure and does not fix rotation about the bond itself.",
     "C": "Glycine has only a hydrogen for a side chain and its peptide bonds are just as restricted, so bulk is not the cause.",
-    "D": "Delocalisation makes the nitrogen effectively sp2, and sp3 hybridisation would permit rotation rather than prevent it."
+    "B": "Delocalisation makes the nitrogen effectively sp2, and sp3 hybridisation would permit rotation rather than prevent it."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1242,17 +1242,17 @@
    "passageId": null,
    "stem": "A substitution on a tertiary alkyl halide in a polar protic solvent proceeds with racemisation. This is most consistent with:",
    "choices": {
-    "A": "an SN2 mechanism, because the nucleophile attacks from the back",
-    "B": "an SN1 mechanism, because a planar carbocation can be attacked from either face",
+    "A": "an SN1 mechanism, because a planar carbocation can be attacked from either face",
+    "B": "an SN2 mechanism, because the nucleophile attacks from the back",
     "C": "an E1 mechanism, because elimination destroys the stereocentre",
     "D": "an SN2 mechanism, because the solvent stabilises the transition state"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "A tertiary centre in a protic solvent favours ionisation to a carbocation, which is trigonal planar. A nucleophile can then attack either face with roughly equal probability, giving both configurations. Racemisation is the signature of a planar intermediate.",
    "wrong": {
-    "A": "Back-side attack inverts configuration cleanly rather than racemising it, and a tertiary centre is too hindered for SN2 anyway.",
     "C": "Elimination produces an alkene, not a substitution product, so it cannot be the pathway for the product described.",
-    "D": "The solvent description is accurate but the mechanism is not: protic solvents stabilise carbocations and hinder SN2 by caging the nucleophile."
+    "D": "The solvent description is accurate but the mechanism is not: protic solvents stabilise carbocations and hinder SN2 by caging the nucleophile.",
+    "B": "Back-side attack inverts configuration cleanly rather than racemising it, and a tertiary centre is too hindered for SN2 anyway."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1266,15 +1266,15 @@
    "choices": {
     "A": "proteins are separated by size rather than by charge",
     "B": "small proteins enter the pores of the beads and so travel a longer path",
-    "C": "proteins bind to the resin and are released by a salt gradient",
-    "D": "the largest proteins leave the column first"
+    "C": "the largest proteins leave the column first",
+    "D": "proteins bind to the resin and are released by a salt gradient"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Binding followed by elution with a salt gradient describes ion exchange, not size exclusion. The whole design of a size-exclusion column is to avoid binding: proteins travel through it unretained, and the only thing that differs between them is the length of the path they take.",
    "wrong": {
     "A": "This is true, and it is the defining feature of the method.",
     "B": "This is true, and it is why small proteins come off last rather than first.",
-    "D": "This is true: large proteins are excluded from the pores and so take the shorter route between the beads."
+    "C": "This is true: large proteins are excluded from the pores and so take the shorter route between the beads."
    },
    "category": "5C",
    "skill": "skill-1",
@@ -1286,17 +1286,17 @@
    "passageId": null,
    "stem": "A researcher separates proteins by SDS-PAGE and finds a single band. To test whether the sample is genuinely one protein rather than two of equal mass, the most informative additional experiment is:",
    "choices": {
-    "A": "repeating the gel with a longer run time",
-    "B": "running the sample on an isoelectric focusing gel, which separates by charge rather than mass",
+    "A": "running the sample on an isoelectric focusing gel, which separates by charge rather than mass",
+    "B": "repeating the gel with a longer run time",
     "C": "increasing the SDS concentration to ensure complete denaturation",
     "D": "staining the gel with a more sensitive dye"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Two proteins of the same mass are indistinguishable by a method that separates on mass alone, however carefully it is run. Isoelectric focusing separates by isoelectric point, so it would resolve them unless they happened to match on both properties, which is far less likely.",
    "wrong": {
-    "A": "A longer run spreads the lane but cannot separate species that migrate identically, because the property being separated on is the same for both.",
     "C": "More SDS does not help: the problem is not incomplete denaturation but that mass is the only variable being measured.",
-    "D": "A more sensitive dye reveals fainter bands, not bands hidden underneath one another at the same position."
+    "D": "A more sensitive dye reveals fainter bands, not bands hidden underneath one another at the same position.",
+    "B": "A longer run spreads the lane but cannot separate species that migrate identically, because the property being separated on is the same for both."
    },
    "category": "5C",
    "skill": "skill-3",
@@ -1309,16 +1309,16 @@
    "stem": "A student measures the osmotic pressure of a 0.10 M solution of an unknown salt and wants to determine how many ions it releases per formula unit. The control that makes the measurement interpretable is:",
    "choices": {
     "A": "pure water measured in the same apparatus at the same temperature",
-    "B": "a 0.10 M glucose solution measured in the same apparatus",
+    "B": "a 0.10 M solution of a strong acid measured in the same apparatus",
     "C": "a 0.20 M solution of the same unknown salt, measured identically",
-    "D": "a 0.10 M solution of a strong acid measured in the same apparatus"
+    "D": "a 0.10 M glucose solution measured in the same apparatus"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Osmotic pressure depends on the total concentration of dissolved particles. Glucose does not dissociate, so a 0.10 M glucose solution gives the pressure expected from one particle per formula unit. The ratio of the salt's reading to that reference is the number of ions released. Without it the measurement is a number with nothing to compare against.",
    "wrong": {
     "A": "Pure water sets the instrument's zero but gives no scale, so it cannot distinguish a reading from two particles from one from three.",
     "C": "Doubling the concentration of the same unknown confirms the response is linear, but leaves the particle count per formula unit unknown.",
-    "D": "A strong acid is itself an electrolyte of unknown particle count for this purpose, so it is not a reference for one particle per formula unit."
+    "B": "A strong acid is itself an electrolyte of unknown particle count for this purpose, so it is not a reference for one particle per formula unit."
    },
    "category": "5A",
    "skill": "skill-3",
@@ -1332,15 +1332,15 @@
    "choices": {
     "A": "0.01 M acetic acid and 0.01 M sodium acetate, pKa 4.8",
     "B": "0.50 M acetic acid and 0.50 M sodium acetate, pKa 4.8",
-    "C": "0.01 M dihydrogen phosphate and 0.01 M hydrogen phosphate, pKa 7.2",
-    "D": "0.50 M dihydrogen phosphate and 0.50 M hydrogen phosphate, pKa 7.2"
+    "C": "0.50 M dihydrogen phosphate and 0.50 M hydrogen phosphate, pKa 7.2",
+    "D": "0.01 M dihydrogen phosphate and 0.01 M hydrogen phosphate, pKa 7.2"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Buffer capacity rises with concentration and is greatest when the pH is near the pKa. The phosphate pair has a pKa of 7.2, close to 7.4, and the concentrated pair has fifty times the material of the dilute one, so it resists added acid or base best on both counts.",
    "wrong": {
     "A": "This loses on both counts: a pKa two and a half units away and a low concentration.",
     "B": "Concentrated, but a pKa of 4.8 is far from 7.4, so the pair is almost entirely in its basic form and has little acid left to neutralise added base.",
-    "C": "The right pKa but fifty times less material, so it is exhausted by a much smaller addition."
+    "D": "The right pKa but fifty times less material, so it is exhausted by a much smaller addition."
    },
    "category": "5A",
    "skill": "skill-2",
@@ -1374,17 +1374,17 @@
    "passageId": null,
    "stem": "Of the noble gases, xenon has the highest boiling point because:",
    "choices": {
-    "A": "its larger electron cloud is more easily polarised, giving stronger dispersion forces",
-    "B": "it is the most electronegative",
+    "A": "it is the most electronegative",
+    "B": "its larger electron cloud is more easily polarised, giving stronger dispersion forces",
     "C": "it forms the strongest hydrogen bonds",
     "D": "it has permanent dipoles that the lighter noble gases lack"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Dispersion forces arise from momentary fluctuations in an electron cloud, and a larger, more loosely held cloud distorts more readily. Xenon has the most electrons of the common noble gases, so its dispersion forces are strongest and it holds together to the highest temperature.",
    "wrong": {
-    "B": "Noble gases are not meaningfully electronegative, and electronegativity decreases down a group in any case.",
     "C": "Hydrogen bonding requires hydrogen bound to nitrogen, oxygen or fluorine. Noble gases have no hydrogen at all.",
-    "D": "A single atom cannot have a permanent dipole; what it has are instantaneous, fluctuating ones."
+    "D": "A single atom cannot have a permanent dipole; what it has are instantaneous, fluctuating ones.",
+    "A": "Noble gases are not meaningfully electronegative, and electronegativity decreases down a group in any case."
    },
    "category": "5B",
    "skill": "skill-1",

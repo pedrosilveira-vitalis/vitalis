@@ -149,15 +149,15 @@
    "choices": {
     "A": "attention, because the three videos differed in how closely the model was watched",
     "B": "retention, because criticism interferes with storing a sequence of twelve steps",
-    "C": "reproduction, because criticism makes the motor sequence harder to execute",
-    "D": "motivation, because the observed consequence alters what the behaviour seems worth"
+    "C": "motivation, because the observed consequence alters what the behaviour seems worth",
+    "D": "reproduction, because criticism makes the motor sequence harder to execute"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The final column records whether a child chose to pick up the blocks when nothing was asked. All three model conditions reproduced the sequence at a similar level, 8.7 to 9.6 steps, so what the children had taken in and could execute was much the same. What differed was willingness to do it unprompted, which is the motivational sub-process: a consequence seen to fall on the model changes the observer's estimate of the behaviour's value.",
    "wrong": {
     "A": "The three conditions watched the same three-minute video, and the comment was made after it, so viewing was equated by design.",
     "B": "Retention is indexed by how much of the sequence was produced, and that was within 0.9 steps across the three model conditions.",
-    "C": "A difficulty in executing the sequence would show up in steps reproduced, which barely differed between the praised and criticised conditions."
+    "D": "A difficulty in executing the sequence would show up in steps reproduced, which barely differed between the praised and criticised conditions."
    },
    "category": "7C",
    "skill": "skill-1",
@@ -169,17 +169,17 @@
    "passageId": "ps4-p1",
    "stem": "A child watches a classmate be scolded for climbing on a desk and never climbs on a desk herself. Which account of this outcome is most consistent with the pattern in Table 1?",
    "choices": {
-    "A": "She did not learn the behaviour, since nothing reinforced her for watching it.",
+    "A": "She learned the behaviour but withholds it, since the consequence lowers its apparent value.",
     "B": "Her own climbing responses were extinguished by the scolding the classmate received.",
     "C": "The scolding punished her directly, since she was present when it was delivered.",
-    "D": "She learned the behaviour but withholds it, since the consequence lowers its apparent value."
+    "D": "She did not learn the behaviour, since nothing reinforced her for watching it."
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Table 1 separates acquisition from performance: criticism of the model left reproduction almost intact while cutting free-choice contact from 80 to 30 percent. The parallel account of the classroom case is that the child has acquired the behaviour and is declining to perform it, because the consequence she observed lowers the value she places on doing it.",
    "wrong": {
-    "A": "Observational learning in Table 1 occurred without any reinforcement of the observer, since all three model conditions reproduced far more steps than the no-model condition.",
     "B": "Extinction is the withholding of reinforcement from the learner's own responses; the child in this example has made no desk-climbing responses to extinguish.",
-    "C": "Punishment acts on the responses of the individual punished, and it was the classmate, not the observer, who climbed and was scolded."
+    "C": "Punishment acts on the responses of the individual punished, and it was the classmate, not the observer, who climbed and was scolded.",
+    "D": "Observational learning in Table 1 occurred without any reinforcement of the observer, since all three model conditions reproduced far more steps than the no-model condition."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -193,15 +193,15 @@
    "choices": {
     "A": "Each condition watched a video of the same length, so total viewing time was equal.",
     "B": "A scorer who did not know the condition counted the steps, so scoring was unbiased.",
-    "C": "The comment was made only after the whole assembly had been shown.",
-    "D": "Children were assigned to conditions at random, so the groups began equivalent."
+    "C": "Children were assigned to conditions at random, so the groups began equivalent.",
+    "D": "The comment was made only after the whole assembly had been shown."
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "The reviewer's suggestion requires the criticism to have reduced attention to the demonstration. The procedure rules that out directly: the adult's work was praised or criticised only once the twelve-step assembly had been shown in full, so no child could have disengaged from the demonstration in response to a comment that had not yet been made.",
    "wrong": {
     "A": "Equal video length equates the opportunity to watch but not the use made of it, so it does not address whether attention was withdrawn part-way through.",
     "B": "Blind scoring protects the measurement of reproduction from the scorer's expectations and says nothing about where the children were looking.",
-    "D": "Random assignment equates the groups before the manipulation; the suggestion concerns something the manipulation itself is said to have done afterwards."
+    "C": "Random assignment equates the groups before the manipulation; the suggestion concerns something the manipulation itself is said to have done afterwards."
    },
    "category": "7C",
    "skill": "skill-3",
@@ -214,16 +214,16 @@
    "stem": "Which measure in the experiment is the better index of what the children learned, as distinct from what they chose to do?",
    "choices": {
     "A": "whether the child picked up the blocks during the free-play period",
-    "B": "how warmly the adult in the video was treated by the second adult",
-    "C": "the number of the twelve steps produced in the correct order",
+    "B": "the number of the twelve steps produced in the correct order",
+    "C": "how warmly the adult in the video was treated by the second adult",
     "D": "how many of the eight other playroom activities the child tried"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Learning is what the observer has taken in and can produce; performance is what the observer elects to do when free to choose. Asking a child to build what they could, and counting the steps produced in order, measures the first. The playroom measure, taken when nothing was asked, is a measure of the second.",
    "wrong": {
     "A": "Picking up the blocks when nothing was required is an elective act, which is precisely the performance measure the question asks to be set aside.",
-    "B": "The treatment of the model is the manipulation rather than an outcome, and it was fixed by condition rather than measured in the child.",
-    "D": "The number of other activities tried indexes how the child spent free time and carries no information about the assembly sequence."
+    "D": "The number of other activities tried indexes how the child spent free time and carries no information about the assembly sequence.",
+    "C": "The treatment of the model is the manipulation rather than an outcome, and it was fixed by condition rather than measured in the child."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -435,15 +435,15 @@
    "choices": {
     "A": "It shows that patching one eye lowers the total light reaching the retinas.",
     "B": "It removes convergence while leaving disparity intact, isolating convergence.",
-    "C": "It confirms that the retinal image size of the diode carries the distance information.",
-    "D": "It leaves convergence nearly intact while halving disparity, separating the two cues."
+    "C": "It leaves convergence nearly intact while halving disparity, separating the two cues.",
+    "D": "It confirms that the retinal image size of the diode carries the distance information."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Patching an eye removes disparity and convergence together, so a monocular deficit cannot be assigned to either. The prism halves disparity while the eyes still turn inward by almost the same amount, so the near loss it produces is attributable to disparity. That the prism curve lies nearer the monocular curve than the binocular one is what the investigators read as evidence that disparity does most of the near work.",
    "wrong": {
     "A": "Total light is not the variable of interest, and a brightness difference would not explain why near judgements suffer more than far ones.",
     "B": "The prism works the other way around: it reduces disparity and leaves the convergence demand nearly unchanged.",
-    "C": "The diode is a single small point of fixed physical size, so its image size was not manipulated and carries no distance information here."
+    "D": "The diode is a single small point of fixed physical size, so its image size was not manipulated and carries no distance information here."
    },
    "category": "6A",
    "skill": "skill-2",
@@ -457,15 +457,15 @@
    "choices": {
     "A": "the partial reinforcement extinction effect, which slows the decline of a response",
     "B": "secondary reinforcement, in which a neutral token acquires reinforcing power",
-    "C": "the overjustification effect, in which an external reason displaces an internal one",
-    "D": "learned industriousness, in which effort itself comes to be reinforcing"
+    "C": "learned industriousness, in which effort itself comes to be reinforcing",
+    "D": "the overjustification effect, in which an external reason displaces an internal one"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "A child who already drew for its own sake is given an announced reward for drawing, and afterwards draws less when no reward is on offer. The standard account is overjustification: the external reason is salient enough to be taken as the reason for drawing, and once it is withdrawn the activity has lost the reason it previously had.",
    "wrong": {
     "A": "The partial reinforcement extinction effect concerns how quickly a response declines after intermittent rather than continuous reinforcement, and no schedule was varied here.",
     "B": "Secondary reinforcement would predict that the certificate maintains or raises drawing, which is the opposite of the 4.2-minute fall observed.",
-    "D": "Learned industriousness predicts that rewarded effort generalises to further effort, again the opposite of what the expected-certificate group did."
+    "C": "Learned industriousness predicts that rewarded effort generalises to further effort, again the opposite of what the expected-certificate group did."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -477,17 +477,17 @@
    "passageId": "ps4-p4",
    "stem": "Why did free-choice drawing in the unexpected-certificate group not decline?",
    "choices": {
-    "A": "The certificate was not valuable enough to function as a reward at all.",
-    "B": "A reward the child did not anticipate cannot be the reason the child drew.",
+    "A": "A reward the child did not anticipate cannot be the reason the child drew.",
+    "B": "The certificate was not valuable enough to function as a reward at all.",
     "C": "One week is too short an interval for a change in drawing to appear.",
     "D": "A reward delivered after an activity strengthens it by sheer contiguity."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "On the overjustification account the damage is done by the child's reading of why the drawing happened. A certificate announced in advance can be taken as that reason; one that appears only after the drawing is finished cannot, because at the time of drawing it did not exist. The two groups received the same certificate and differed only in whether it had been announced, and only the announced group fell.",
    "wrong": {
-    "A": "The same certificate was given to both groups, so a lack of value cannot explain why only the announced group changed.",
     "C": "The interval was the same for all three groups, and the expected-certificate group changed by 4.2 minutes within it.",
-    "D": "Contiguity alone would predict a rise in both certificate groups, and the unexpected group was essentially unchanged at a fall of 0.5 minutes."
+    "D": "Contiguity alone would predict a rise in both certificate groups, and the unexpected group was essentially unchanged at a fall of 0.5 minutes.",
+    "B": "The same certificate was given to both groups, so a lack of value cannot explain why only the announced group changed."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -521,17 +521,17 @@
    "passageId": "ps4-p4",
    "stem": "The results of this study are LEAST consistent with which claim?",
    "choices": {
-    "A": "A tangible reward announced in advance reliably strengthens an activity already enjoyed.",
+    "A": "Interest measured in free choice can change while the activity itself is unchanged.",
     "B": "Whether a reward undermines interest depends on whether it had been anticipated.",
     "C": "A reward may act on an activity differently from a reinforcer that merely follows it.",
-    "D": "Interest measured in free choice can change while the activity itself is unchanged."
+    "D": "A tangible reward announced in advance reliably strengthens an activity already enjoyed."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The children selected were already enthusiastic drawers, and the group told in advance about the certificate halved its free-choice drawing, from 8.4 minutes to 4.2. That is the direct contradiction of a claim that an announced tangible reward strengthens an already-enjoyed activity.",
    "wrong": {
     "B": "This is what the contrast between the two certificate groups shows, the announced group falling by 4.2 minutes and the unannounced by 0.5.",
     "C": "The unexpected certificate followed the drawing without changing later drawing, which is exactly the distinction this claim draws.",
-    "D": "The drawing activity itself was identical across groups, and only the free-choice measure moved, which this claim describes."
+    "A": "The drawing activity itself was identical across groups, and only the free-choice measure moved, which this claim describes."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -588,16 +588,16 @@
    "stem": "Collecting friend ratings on the reworded items addresses which property of the inventory that neither the consistency column nor the retest column can?",
    "choices": {
     "A": "whether the five-factor structure replicates in a second sample of adults",
-    "B": "whether the scales are free of items that almost every respondent endorses",
+    "B": "whether the scores agree with an assessment made from a different source",
     "C": "whether the eight-week interval was long enough to test stability at all",
-    "D": "whether the scores agree with an assessment made from a different source"
+    "D": "whether the scales are free of items that almost every respondent endorses"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Internal consistency and retest correlation are both computed entirely from the respondent's own reports, so a respondent who describes herself in a consistent and stable way will score well on both whether or not the description is accurate. A rating by a friend is a second source, so agreement with it is evidence that the scale tracks something observable beyond self-description.",
    "wrong": {
     "A": "Replication of the factor structure would require a factor analysis in a new sample, not ratings of the same respondents by someone else.",
-    "B": "Near-universally endorsed items were removed at the item-selection stage, before any of those columns was computed.",
-    "C": "Whether eight weeks is a suitable interval is a question about the retest design, and a friend's rating supplies no information about it."
+    "C": "Whether eight weeks is a suitable interval is a question about the retest design, and a friend's rating supplies no information about it.",
+    "D": "Near-universally endorsed items were removed at the item-selection stage, before any of those columns was computed."
    },
    "category": "7A",
    "skill": "skill-3",
@@ -609,17 +609,17 @@
    "passageId": "ps4-p5",
    "stem": "Emotional stability shows the LOWEST self-friend agreement of the five scales. Which explanation does the passage most directly support?",
    "choices": {
-    "A": "Its twelve items have the weakest internal consistency of any scale.",
-    "B": "Its defining statements concern states a friend has little chance to observe.",
+    "A": "Its defining statements concern states a friend has little chance to observe.",
+    "B": "Its twelve items have the weakest internal consistency of any scale.",
     "C": "Its scores are the least stable of the five across the eight-week interval.",
     "D": "Its items account for the smallest share of the total item variance."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The passage states that the scales on which friends agreed least are those whose defining statements refer to states that are mostly not visible from outside. Emotional stability is described by internal states such as worry and tension, which a friend can infer only indirectly, so the self-friend figure of 0.33 reflects the limits of what an observer can see.",
    "wrong": {
-    "A": "Emotional stability has an internal consistency of 0.81, higher than openness at 0.77 and agreeableness at 0.79.",
     "C": "Its retest correlation is 0.76, higher than openness at 0.74, so it is not the least stable scale.",
-    "D": "Its 8 percent of item variance is larger than openness at 6 percent, and openness nonetheless agreed better with friends at 0.38."
+    "D": "Its 8 percent of item variance is larger than openness at 6 percent, and openness nonetheless agreed better with friends at 0.38.",
+    "B": "Emotional stability has an internal consistency of 0.81, higher than openness at 0.77 and agreeableness at 0.79."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -631,17 +631,17 @@
    "passageId": "ps4-p6",
    "stem": "A diagnosis of a major depressive episode requires, among other criteria, that for most of at least a two-week period the person show:",
    "choices": {
-    "A": "either persistently low mood or a loss of interest in nearly all activities",
+    "A": "excessive worry about several different domains, occurring more days than not",
     "B": "a period of elevated or irritable mood together with reduced need for sleep",
-    "C": "excessive worry about several different domains, occurring more days than not",
+    "C": "either persistently low mood or a loss of interest in nearly all activities",
     "D": "recurrent unexpected surges of fear accompanied by palpitations or dizziness"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "The episode is defined by a two-week period in which the person shows either depressed mood most of the day or markedly diminished interest or pleasure in almost all activities, with a required number of further symptoms such as changes in sleep, appetite, energy, concentration or self-worth. At least one of those two cardinal symptoms must be present.",
    "wrong": {
     "B": "Elevated or irritable mood with reduced need for sleep describes a manic or hypomanic episode, which belongs to the bipolar disorders.",
-    "C": "Excessive worry across domains on more days than not for months is the core of generalised anxiety disorder.",
-    "D": "Recurrent unexpected surges of fear with physical symptoms describes panic attacks and, if they recur with apprehension about further attacks, panic disorder."
+    "D": "Recurrent unexpected surges of fear with physical symptoms describes panic attacks and, if they recur with apprehension about further attacks, panic disorder.",
+    "A": "Excessive worry across domains on more days than not for months is the core of generalised anxiety disorder."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -763,17 +763,17 @@
    "passageId": "ps4-p7",
    "stem": "Which mechanism best accounts for the shift observed in the discussion groups?",
    "choices": {
-    "A": "Members heard arguments for their own side that they had not themselves thought of.",
+    "A": "Members were rewarded by the experimenter for stating a more extreme position.",
     "B": "Members abandoned their private views under pressure from a hostile majority.",
     "C": "Members' second judgements regressed toward the midpoint of the nine-point scale.",
-    "D": "Members were rewarded by the experimenter for stating a more extreme position."
+    "D": "Members heard arguments for their own side that they had not themselves thought of."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Because every member of a group was on the same side, discussion supplied a pool of arguments all pointing one way, and each member encountered reasons for their own position that had not occurred to them. The accumulation of one-sided arguments is the standard informational account of why like-minded discussion produces a more extreme private judgement afterwards.",
    "wrong": {
     "B": "No group contained a member arguing the other side, so there was no majority opposed to any member's view to apply pressure.",
     "C": "Regression toward the midpoint would move ratings from 6.4 and 3.6 toward 5, whereas both kinds of group moved away from the midpoint.",
-    "D": "Nothing was offered for any particular rating, and the second ratings were made privately and without consultation."
+    "A": "Nothing was offered for any particular rating, and the second ratings were made privately and without consultation."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -785,17 +785,17 @@
    "passageId": "ps4-p7",
    "stem": "The silent re-reading condition was included in order to establish that:",
    "choices": {
-    "A": "fifteen minutes is long enough for a group to arrive at a shared position",
-    "B": "the drift requires discussion rather than merely more time with the scenario",
+    "A": "the drift requires discussion rather than merely more time with the scenario",
+    "B": "fifteen minutes is long enough for a group to arrive at a shared position",
     "C": "the nine-point scale is used in the same way on both administrations",
     "D": "members were allocated to the two conditions without the experimenter choosing"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Re-reading controls everything that discussion shares with it: the same fifteen minutes, the same room, the same scenario and the same second rating. The only thing it lacks is talk. Because the re-reading groups moved a tenth of a point while the discussion groups moved about a full point, the drift can be attributed to the discussion rather than to further reflection or to the passage of time.",
    "wrong": {
-    "A": "The discussion groups were explicitly not asked to reach a position, so nothing in the design tests whether fifteen minutes is sufficient to reach one.",
     "C": "Consistent use of the scale is a measurement question that would require a reliability check, and both conditions used the same scale in any case.",
-    "D": "Allocation without the experimenter choosing is random assignment, which the design provides separately and which needs no control condition."
+    "D": "Allocation without the experimenter choosing is random assignment, which the design provides separately and which needs no control condition.",
+    "B": "The discussion groups were explicitly not asked to reach a position, so nothing in the design tests whether fifteen minutes is sufficient to reach one."
    },
    "category": "8C",
    "skill": "skill-3",
@@ -873,17 +873,17 @@
    "passageId": "ps4-p8",
    "stem": "An adolescent's sense of herself as an honest person is said to form partly from imagining how her parents and friends regard her. This idea is known as:",
    "choices": {
-    "A": "the looking-glass self, in which self-concept forms from imagined appraisals",
-    "B": "the self-serving bias, in which credit is kept and blame assigned outward",
+    "A": "the self-serving bias, in which credit is kept and blame assigned outward",
+    "B": "the looking-glass self, in which self-concept forms from imagined appraisals",
     "C": "the just-world belief, in which outcomes are assumed to be deserved",
     "D": "impression management, in which conduct is tailored to an audience"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "The looking-glass self is the idea that a person's view of herself is assembled from her reading of how others see her, so that the appraisals she attributes to parents and friends become part of her own self-description. The two disapproval measures in this study are exactly such imagined appraisals.",
    "wrong": {
-    "B": "The self-serving bias concerns how a person explains outcomes, taking credit for successes and attributing failures elsewhere, not how a self-concept is built.",
     "C": "The just-world belief is an assumption about fairness in the world at large and says nothing about where a self-concept comes from.",
-    "D": "Impression management is the shaping of the self one displays to an audience, which is the outward direction rather than the inward one described here."
+    "D": "Impression management is the shaping of the self one displays to an audience, which is the outward direction rather than the inward one described here.",
+    "A": "The self-serving bias concerns how a person explains outcomes, taking credit for successes and attributing failures elsewhere, not how a self-concept is built."
    },
    "category": "8A",
    "skill": "skill-2",
@@ -940,16 +940,16 @@
    "stem": "The hours reported for unpaid household and care work bear on the interpretation of Table 1 because:",
    "choices": {
     "A": "unpaid care work is counted as employment in national participation rates",
-    "B": "work the participation rate does not count is distributed unequally by sex",
-    "C": "the participation rate is calculated from hours worked rather than from status",
+    "B": "the participation rate is calculated from hours worked rather than from status",
+    "C": "work the participation rate does not count is distributed unequally by sex",
     "D": "a respondent counts as participating only if paid hours exceed a threshold"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Participation counts only paid employment and active job search, so the 26 hours of unpaid household and care work that employed women reported, against 14 for men, fall entirely outside the measure. Table 1 therefore records a gap in counted work while leaving a comparable quantity of uncounted work out of view, and the women's total of 59 hours and the men's of 55 are much closer than the participation gap suggests.",
    "wrong": {
     "A": "Unpaid care work is specifically not counted as employment, which is why the participation rate can miss it entirely.",
-    "C": "Participation is a matter of status, being employed or seeking work, rather than a count of hours.",
-    "D": "No hours threshold is applied; a respondent working a small number of paid hours still counts as participating."
+    "D": "No hours threshold is applied; a respondent working a small number of paid hours still counts as participating.",
+    "B": "Participation is a matter of status, being employed or seeking work, rather than a count of hours."
    },
    "category": "9A",
    "skill": "skill-1",
@@ -983,17 +983,17 @@
    "passageId": "ps4-p9",
    "stem": "Which inference about women's lower participation where a young child is present is best supported by the data reported?",
    "choices": {
-    "A": "Women with young children prefer unpaid work to paid work.",
+    "A": "The shortfall is concentrated where unpaid care demands are greatest.",
     "B": "Employers refuse to hire women whose youngest child is under 6.",
     "C": "Women with young children are less able to work than men of the same age.",
-    "D": "The shortfall is concentrated where unpaid care demands are greatest."
+    "D": "Women with young children prefer unpaid work to paid work."
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The gap is 7 points with no child under 18, 16 points with a school-age child and 32 points with a child under 6, so it grows with the care demands of the household, while men's participation is slightly higher among fathers of young children than among childless men. That pattern locates the shortfall in the distribution of care rather than in anything about women as workers.",
    "wrong": {
-    "A": "The survey recorded nothing about what respondents would have preferred, so a claim about preference is unsupported by anything measured.",
     "B": "Nothing in the survey observed hiring decisions, and a participation rate includes those actively seeking work as well as the employed.",
-    "C": "Capacity to work was not measured, and the data show the gap tracking the age of the youngest child rather than any attribute of the women themselves."
+    "C": "Capacity to work was not measured, and the data show the gap tracking the age of the youngest child rather than any attribute of the women themselves.",
+    "D": "The survey recorded nothing about what respondents would have preferred, so a claim about preference is unsupported by anything measured."
    },
    "category": "9A",
    "skill": "skill-2",
@@ -1005,17 +1005,17 @@
    "passageId": "ps4-p9",
    "stem": "An employer who assumes that any woman with a preschool child will be less committed to a job than a man with one is best described as:",
    "choices": {
-    "A": "applying a stereotype, which becomes discrimination if it changes the decision",
-    "B": "showing ethnocentrism, judging one group by the standards of another",
+    "A": "showing ethnocentrism, judging one group by the standards of another",
+    "B": "applying a stereotype, which becomes discrimination if it changes the decision",
     "C": "holding a just-world belief, treating outcomes as deserved by those who get them",
     "D": "committing the fundamental attribution error about the woman's own preferences"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "A stereotype is a belief about a category applied to an individual member of it regardless of that individual's own characteristics, which is exactly what the assumption here does. Belief becomes discrimination when it is acted on, so the distinction between the thought and the hiring decision is the one the question turns on.",
    "wrong": {
-    "B": "Ethnocentrism is the evaluation of another culture by the standards of one's own, and no cultural comparison is being made.",
     "C": "The just-world belief concerns a conviction that people get what they deserve, which is a claim about fairness rather than about commitment to a job.",
-    "D": "The fundamental attribution error is the overweighting of disposition over situation in explaining an observed act, and the employer has observed no act to explain."
+    "D": "The fundamental attribution error is the overweighting of disposition over situation in explaining an observed act, and the employer has observed no act to explain.",
+    "A": "Ethnocentrism is the evaluation of another culture by the standards of one's own, and no cultural comparison is being made."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -1027,17 +1027,17 @@
    "passageId": "ps4-p10",
    "stem": "On the figures in Table 1, the country in 1980 is best placed in which stage of the demographic transition?",
    "choices": {
-    "A": "the stage in which mortality has fallen but fertility has not, so growth is fastest",
+    "A": "the stage in which fertility has fallen below mortality, so the population shrinks",
     "B": "the stage in which both rates are high, so growth is slow and irregular",
     "C": "the stage in which both rates are low, so growth is close to zero",
-    "D": "the stage in which fertility has fallen below mortality, so the population shrinks"
+    "D": "the stage in which mortality has fallen but fertility has not, so growth is fastest"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "By 1980 the crude death rate had halved to 12 per thousand while the birth rate was still 38, close to its 1960 level of 44. The gap between them, and so the rate of natural increase, was at its maximum of 26 per thousand. A death rate that has fallen while the birth rate has not is the defining feature of the stage in which a population grows most quickly.",
    "wrong": {
     "B": "Both rates were high in 1960, when the death rate was 24, but by 1980 it had fallen to 12, which is no longer high.",
     "C": "Low rates on both sides describe the country in 2020, with a birth rate of 15, and even then natural increase was 7 per thousand rather than zero.",
-    "D": "Fertility never fell below mortality in these data; the birth rate of 15 in 2020 still exceeded the death rate of 8."
+    "A": "Fertility never fell below mortality in these data; the birth rate of 15 in 2020 still exceeded the death rate of 8."
    },
    "category": "9B",
    "skill": "skill-1",
@@ -1116,16 +1116,16 @@
    "stem": "Extensive bilateral damage to the hippocampus and adjacent medial temporal cortex characteristically leaves a patient still able to:",
    "choices": {
     "A": "recall a list of unrelated words studied twenty minutes earlier",
-    "B": "describe in order the events of the week following the injury",
-    "C": "improve at tracing a figure seen only in a mirror over several days",
+    "B": "improve at tracing a figure seen only in a mirror over several days",
+    "C": "describe in order the events of the week following the injury",
     "D": "learn and use the names of people met for the first time afterwards"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The medial temporal lobe is required to lay down new declarative memories, the kind that can be deliberately brought to mind and stated. Motor skill learning does not depend on it, so a patient with dense anterograde amnesia improves at a tracing task session after session, typically while denying having done it before.",
    "wrong": {
     "A": "Recall of a word list after twenty minutes is a declarative task requiring new consolidation, and it is severely impaired by such damage.",
-    "B": "Describing the events of the following week requires new episodic memories, which is precisely what anterograde amnesia prevents.",
-    "D": "Learning new names is the acquisition of new semantic and episodic material and is characteristically lost."
+    "D": "Learning new names is the acquisition of new semantic and episodic material and is characteristically lost.",
+    "C": "Describing the events of the following week requires new episodic memories, which is precisely what anterograde amnesia prevents."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -1160,16 +1160,16 @@
    "stem": "A student told that one examination will decide her place on a competitive course first judges whether the examination threatens something she cares about, and then judges whether her preparation is equal to it. The second judgement is best described as:",
    "choices": {
     "A": "a primary appraisal, which classifies an event as benign or as threatening",
-    "B": "habituation, in which a stimulus repeated often elicits a weaker response",
+    "B": "a secondary appraisal, which weighs the resources available for coping",
     "C": "an attribution, which assigns an outcome to an internal or external cause",
-    "D": "a secondary appraisal, which weighs the resources available for coping"
+    "D": "habituation, in which a stimulus repeated often elicits a weaker response"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "On appraisal accounts of stress, the question of whether an event matters and could do harm is settled first, and the question of whether one has the means to deal with it is settled second. Weighing preparation, skill, time and support against the demand is the secondary appraisal, and it is what determines whether a threatening event is experienced as manageable or overwhelming.",
    "wrong": {
     "A": "The primary appraisal is the first of the two judgements described, which asks whether anything the person values is at stake.",
-    "B": "Habituation is a decline in responding to a repeated stimulus and is not a judgement about an event at all.",
-    "C": "An attribution explains why an outcome occurred and is made after the event, whereas both appraisals here precede the examination."
+    "C": "An attribution explains why an outcome occurred and is made after the event, whereas both appraisals here precede the examination.",
+    "D": "Habituation is a decline in responding to a repeated stimulus and is not a judgement about an event at all."
    },
    "category": "6C",
    "skill": "skill-2",
@@ -1203,17 +1203,17 @@
    "passageId": null,
    "stem": "The gradual acquisition of a motor skill across repeated sessions depends most directly on:",
    "choices": {
-    "A": "the hippocampus together with the adjacent entorhinal cortex",
-    "B": "the basal ganglia together with the cerebellum",
+    "A": "the basal ganglia together with the cerebellum",
+    "B": "the hippocampus together with the adjacent entorhinal cortex",
     "C": "the prefrontal cortex and its dorsolateral connections",
     "D": "the amygdala and its projections to the hypothalamus"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Procedural learning is supported by the basal ganglia, which tune the selection and sequencing of movements through practice, and by the cerebellum, which refines their timing and accuracy against feedback. Damage to either disrupts skill acquisition while leaving the ability to report facts and events intact.",
    "wrong": {
-    "A": "The hippocampus and entorhinal cortex are required for new declarative memory, and skill learning survives their loss.",
     "C": "The dorsolateral prefrontal cortex supports working memory and the control of ongoing action rather than the slow consolidation of a motor habit.",
-    "D": "The amygdala and its hypothalamic projections mediate emotional learning and autonomic responses rather than motor skill."
+    "D": "The amygdala and its hypothalamic projections mediate emotional learning and autonomic responses rather than motor skill.",
+    "B": "The hippocampus and entorhinal cortex are required for new declarative memory, and skill learning survives their loss."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -1225,17 +1225,17 @@
    "passageId": null,
    "stem": "A worker reports that a demanding project no longer gives her the pounding heart it gave her in its first week, but that she is now sleeping badly and catching every cold in the office. Within the general adaptation syndrome this is best described as:",
    "choices": {
-    "A": "an alarm reaction, with sympathetic arousal still at its initial peak",
-    "B": "a move from resistance toward exhaustion, as reserves are drawn down",
+    "A": "a move from resistance toward exhaustion, as reserves are drawn down",
+    "B": "an alarm reaction, with sympathetic arousal still at its initial peak",
     "C": "habituation, the stressor having ceased to register with her at all",
     "D": "a secondary appraisal that the project can in fact be managed"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The general adaptation syndrome runs from an alarm reaction, through a resistance stage in which arousal is sustained at a raised but less dramatic level, to exhaustion, in which the capacity to go on mounting that response is depleted. The settling of the acute cardiac response marks the resistance stage, and the disturbed sleep and frequent infections are the signs of a system being worn down.",
    "wrong": {
-    "A": "The alarm reaction is the abrupt initial surge of sympathetic arousal, and the worker reports that the pounding heart has subsided.",
     "C": "Habituation would mean the stressor no longer produces any response, which the disturbed sleep and repeated infections contradict.",
-    "D": "A secondary appraisal is a judgement about coping resources, and the report describes bodily consequences rather than a conclusion that the project is manageable."
+    "D": "A secondary appraisal is a judgement about coping resources, and the report describes bodily consequences rather than a conclusion that the project is manageable.",
+    "B": "The alarm reaction is the abrupt initial surge of sympathetic arousal, and the worker reports that the pounding heart has subsided."
    },
    "category": "6C",
    "skill": "skill-2",
@@ -1248,16 +1248,16 @@
    "stem": "A first-year medical student who judges her own progress by comparison with the residents she works beside, rather than with other first-year students, is treating the residents as:",
    "choices": {
     "A": "an out-group, against which her own group defines itself",
-    "B": "a total institution, regulating her conduct in every sphere",
-    "C": "a reference group, supplying the standard for her self-appraisal",
+    "B": "a reference group, supplying the standard for her self-appraisal",
+    "C": "a total institution, regulating her conduct in every sphere",
     "D": "a primary group, small and bound together by durable personal ties"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "A reference group is the set of people whose standards a person adopts in evaluating herself, whether or not she belongs to it. Choosing the residents rather than her own cohort changes the yardstick and so changes the self-appraisal, which is what makes the concept useful.",
    "wrong": {
     "A": "An out-group is one a person defines herself against rather than measures herself by, and she is using the residents as a standard to aspire to.",
-    "B": "A total institution administers every sphere of a member's life, which describes a setting such as a barracks rather than a group used for comparison.",
-    "D": "A primary group is characterised by intimate and enduring ties, which is a description of the relationship rather than of a comparison standard."
+    "D": "A primary group is characterised by intimate and enduring ties, which is a description of the relationship rather than of a comparison standard.",
+    "C": "A total institution administers every sphere of a member's life, which describes a setting such as a barracks rather than a group used for comparison."
    },
    "category": "8A",
    "skill": "skill-1",
@@ -1292,16 +1292,16 @@
    "stem": "Most students in a residence privately dislike a hazing custom, but each believes that the others approve of it, and so none objects. This situation is best described as:",
    "choices": {
     "A": "the false-consensus effect, in which one's own view is projected onto others",
-    "B": "pluralistic ignorance, in which everyone misreads what others privately think",
+    "B": "in-group favouritism, in which one's own group receives preferential treatment",
     "C": "the fundamental attribution error, in which disposition is overweighted",
-    "D": "in-group favouritism, in which one's own group receives preferential treatment"
+    "D": "pluralistic ignorance, in which everyone misreads what others privately think"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Pluralistic ignorance is a state in which a view is in fact held by most of a group yet voiced by none of them, so that each person, seeing only the silence of the others, infers a consensus that does not exist. The silence then sustains the misreading, which is why a custom nobody endorses can persist.",
    "wrong": {
     "A": "The false-consensus effect is the opposite inference, assuming others agree with one's own view, whereas these students assume others disagree with them.",
     "C": "The fundamental attribution error concerns explaining an observed action by disposition rather than situation, and no action is being explained here.",
-    "D": "In-group favouritism concerns how a group treats its own members relative to outsiders, which is not what these students are doing."
+    "B": "In-group favouritism concerns how a group treats its own members relative to outsiders, which is not what these students are doing."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -1379,17 +1379,17 @@
    "passageId": null,
    "stem": "A sociologist describes paid employment and the family as two social institutions. Which feature does that description claim the two share?",
    "choices": {
-    "A": "each is a durable pattern of roles and norms organising a basic social need",
+    "A": "each is a position a person is given at birth and cannot subsequently change",
     "B": "each is a formally incorporated body with named officers and written rules",
     "C": "each is a group whose members are all personally acquainted with one another",
-    "D": "each is a position a person is given at birth and cannot subsequently change"
+    "D": "each is a durable pattern of roles and norms organising a basic social need"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "An institution in this sense is not a building or a firm but a settled arrangement of statuses, roles and expectations through which a society handles a recurring requirement: production and distribution in the case of the economy, reproduction and the care of dependants in the case of the family. Its durability and its organisation of a basic need are what the term picks out.",
    "wrong": {
     "B": "Formal incorporation describes particular organisations, and the family is an institution without being incorporated anywhere.",
     "C": "Mutual acquaintance describes a small group, whereas an institution spans a whole society and far more people than any one of them can know.",
-    "D": "A position given at birth is an ascribed status, which is a feature of an individual's placement rather than of an institution."
+    "A": "A position given at birth is an ascribed status, which is a feature of an individual's placement rather than of an institution."
    },
    "category": "9A",
    "skill": "skill-1",
@@ -1402,16 +1402,16 @@
    "stem": "The part of a gender pay gap that remains after hours, experience and years of schooling have been held constant is most often attributed to:",
    "choices": {
     "A": "differences in the average number of paid hours worked each week",
-    "B": "the concentration of women and men in differently paid occupations",
-    "C": "differences in the number of years of completed formal schooling",
+    "B": "differences in the number of years of completed formal schooling",
+    "C": "the concentration of women and men in differently paid occupations",
     "D": "differences in the proportion of workers holding a second paid job"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Occupational segregation is the leading candidate because it is not removed by the adjustments described: women and men with the same hours, experience and schooling are still distributed unevenly across occupations, and occupations differ systematically in pay. Explaining the residual therefore requires a factor that the adjustment left in place.",
    "wrong": {
     "A": "Hours have already been held constant, so differences in hours cannot account for what remains after that adjustment.",
-    "C": "Years of schooling have already been held constant and so are no longer available as an explanation of the residual.",
-    "D": "Second jobs are held by a small minority of workers and could not account for a gap observed across the whole distribution."
+    "D": "Second jobs are held by a small minority of workers and could not account for a gap observed across the whole distribution.",
+    "B": "Years of schooling have already been held constant and so are no longer available as an explanation of the residual."
    },
    "category": "10A",
    "skill": "skill-1",
@@ -1423,17 +1423,17 @@
    "passageId": null,
    "stem": "Urban growth that outruns the extension of piped water, transport and clinics produces a form of inequality best described as:",
    "choices": {
-    "A": "spatial inequality, in which life chances vary with where a person lives",
-    "B": "status inconsistency, in which a person's several statuses do not match",
+    "A": "status inconsistency, in which a person's several statuses do not match",
+    "B": "spatial inequality, in which life chances vary with where a person lives",
     "C": "social mobility, in which position changes between the generations",
     "D": "meritocracy, in which position is allocated by measured achievement"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "When services are unevenly extended across a growing city, two households of identical income and education face different access to water, transport and care according to the district they live in. Inequality attached to location rather than to the attributes of individuals is what spatial inequality names, and it is a standard consequence of rapid urbanisation.",
    "wrong": {
-    "B": "Status inconsistency describes a mismatch among one person's own statuses, such as high education with low income, not a difference between places.",
     "C": "Social mobility is movement in position across generations or within a career and is not itself a form of inequality.",
-    "D": "Meritocracy is a principle for allocating positions and does not describe the uneven distribution of infrastructure."
+    "D": "Meritocracy is a principle for allocating positions and does not describe the uneven distribution of infrastructure.",
+    "A": "Status inconsistency describes a mismatch among one person's own statuses, such as high education with low income, not a difference between places."
    },
    "category": "10A",
    "skill": "skill-1",

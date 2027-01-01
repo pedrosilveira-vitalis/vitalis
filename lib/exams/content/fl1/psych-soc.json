@@ -96,7 +96,7 @@
    "title": "Message quality, personal relevance and vaccination intention",
    "paragraphs": [
     "Models of persuasion distinguish two routes to attitude change. On the central route a person weighs the content of the argument, and the strength of that content decides the outcome. On the peripheral route the person relies on cues outside the argument, such as the number of reasons offered or the appeal of the speaker. Which route operates is held to depend on how motivated and able the person is to think about the message.",
-    "Four hundred adults were assigned at random to a 2 × 2 design. Argument quality was varied by giving either a strong message, in which each claim about a seasonal vaccine was supported by named evidence, or a weak message of the same length, in which the claims were supported only by assertion and anecdote. Personal relevance was varied by telling participants either that the vaccine was under consideration for their own age group, or that it was under consideration for an age group they did not belong to. Intention to accept the vaccine was reported on a 1 to 7 scale immediately afterwards. Participants were recruited from a standing online panel and were told only that the study concerned health communication.",
+    "Four hundred adults were assigned at random to a 2 \u00d7 2 design. Argument quality was varied by giving either a strong message, in which each claim about a seasonal vaccine was supported by named evidence, or a weak message of the same length, in which the claims were supported only by assertion and anecdote. Personal relevance was varied by telling participants either that the vaccine was under consideration for their own age group, or that it was under consideration for an age group they did not belong to. Intention to accept the vaccine was reported on a 1 to 7 scale immediately afterwards. Participants were recruited from a standing online panel and were told only that the study concerned health communication.",
     "Mean intention is given in Table 1. Wording was counterbalanced within each cell so that half of each group read the message phrased as a gain and half as a loss; that variation produced a small overall difference, 4.9 against 4.6. Two weeks later participants reported intention again. In the high-relevance strong-argument cell the mean was 5.6, while in the two low-relevance cells the means had converged at 4.5. No participant was offered or given a vaccine as part of the study. Attrition by the two-week follow-up was 7% and did not differ across the four cells."
    ],
    "figure": {
@@ -161,16 +161,16 @@
    "stem": "Which element of the acquisition procedure served as the conditioned stimulus?",
    "choices": {
     "A": "the sweet snack",
-    "B": "the craving rating",
+    "B": "the tone",
     "C": "the room used in phase 2",
-    "D": "the tone"
+    "D": "the craving rating"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "The tone began as a neutral stimulus and acquired the power to elicit craving only because it reliably preceded the snack, which is what makes it the conditioned stimulus. The snack is the unconditioned stimulus, since wanting it required no training.",
    "wrong": {
     "A": "The snack elicited appetite before any pairing, which makes it the unconditioned stimulus rather than the conditioned one.",
-    "B": "The craving rating is the measure of the response, not a stimulus the investigators presented to participants.",
-    "C": "The room is background context during phase 2; it was never paired with the snack on a trial-by-trial basis the way the tone was."
+    "C": "The room is background context during phase 2; it was never paired with the snack on a trial-by-trial basis the way the tone was.",
+    "D": "The craving rating is the measure of the response, not a stimulus the investigators presented to participants."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -226,17 +226,17 @@
    "passageId": "ps-p1",
    "stem": "The standard extinction group's rise from 24 on day 1 to 41 two weeks later, with no further trials in between, is best described as:",
    "choices": {
-    "A": "stimulus discrimination",
+    "A": "spontaneous recovery",
     "B": "higher-order conditioning",
-    "C": "spontaneous recovery",
+    "C": "stimulus discrimination",
     "D": "negative reinforcement"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Spontaneous recovery is the return of an extinguished conditioned response after a period in which neither the conditioned nor the unconditioned stimulus is presented. The passage of two weeks without further trials is exactly the condition under which it appears.",
    "wrong": {
-    "A": "Discrimination is learning to respond to one stimulus and not to a similar one, which requires differential training the study never gave.",
     "B": "Higher-order conditioning requires a second neutral stimulus to be paired with the established conditioned stimulus, and none was introduced.",
-    "D": "Negative reinforcement is an operant process in which removing something unpleasant makes a behaviour more frequent; no behaviour was reinforced here."
+    "D": "Negative reinforcement is an operant process in which removing something unpleasant makes a behaviour more frequent; no behaviour was reinforced here.",
+    "C": "Discrimination is learning to respond to one stimulus and not to a similar one, which requires differential training the study never gave."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -250,15 +250,15 @@
    "choices": {
     "A": "a group given 40 rather than 20 tone-alone trials in the acquisition room",
     "B": "a group whose craving was rated before rather than after each tone",
-    "C": "a group tested in the extinction room rather than the acquisition room",
-    "D": "a group given 20 trials in which tone and snack occurred on separate, unpaired occasions"
+    "C": "a group given 20 trials in which tone and snack occurred on separate, unpaired occasions",
+    "D": "a group tested in the extinction room rather than the acquisition room"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Presenting the tone and the snack the same number of times but never together holds exposure to both stimuli constant while removing only the predictive relation between them. A fall in craving confined to the paired-then-unpaired comparison is then attributable to the loss of predictiveness rather than to familiarity with the tone.",
    "wrong": {
     "A": "More tone-alone trials vary the amount of the same treatment and leave exposure and predictiveness confounded exactly as before.",
     "B": "Rating before the tone would remove the measure of the conditioned response itself, since the craving of interest is the one the tone elicits.",
-    "C": "Testing in the extinction room addresses where the suppression transfers to, which is a different question from why craving fell."
+    "D": "Testing in the extinction room addresses where the suppression transfers to, which is a different question from why craving fell."
    },
    "category": "7A",
    "skill": "skill-3",
@@ -292,17 +292,17 @@
    "passageId": "ps-p2",
    "stem": "Digit recall itself fell from 97% under the low load to 82% under the high load. What does this add to the interpretation of the results?",
    "choices": {
-    "A": "It shows the digit lists were too easy to interfere with the search task.",
+    "A": "It shows the interference ran in both directions, as a shared-capacity account predicts.",
     "B": "It shows the digits were rehearsed only after the search response was made.",
-    "C": "It shows the interference ran in both directions, as a shared-capacity account predicts.",
+    "C": "It shows the digit lists were too easy to interfere with the search task.",
     "D": "It shows the two tasks interfered only on trials where the target was absent."
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "If a single limited pool were being divided, loading it should degrade both tasks rather than protect one at the expense of the other. Finding a cost to the digit task as well as to the search task is the symmetrical interference that the account predicts.",
    "wrong": {
-    "A": "A fall of 15 percentage points in recall is evidence that the digit task was demanding, not that it was too easy to matter.",
     "B": "Rehearsal after the response would leave recall unaffected by the search; recall instead worsened as the load on the search grew.",
-    "D": "Target-present and target-absent trials were not reported separately, so the data cannot single out either kind of trial."
+    "D": "Target-present and target-absent trials were not reported separately, so the data cannot single out either kind of trial.",
+    "C": "A fall of 15 percentage points in recall is evidence that the digit task was demanding, not that it was too easy to matter."
    },
    "category": "6B",
    "skill": "skill-2",
@@ -336,17 +336,17 @@
    "passageId": "ps-p2",
    "stem": "The fall in high-load reaction time over five sessions of practice is best understood as a shift toward:",
    "choices": {
-    "A": "automatic processing of the search task",
+    "A": "top-down expectancy about the digit load",
     "B": "iconic storage of the digit lists",
     "C": "state-dependent retrieval of the digits",
-    "D": "top-down expectancy about the digit load"
+    "D": "automatic processing of the search task"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Repeated practice on a consistent task makes its performance progressively less dependent on controlled attention, which is why the same digit load cost less by the fifth session. The hallmark of automaticity is exactly this reduced vulnerability to a concurrent load.",
    "wrong": {
     "B": "Iconic storage is a visual store lasting a fraction of a second and has nothing to do with retaining a spoken digit list over seconds.",
     "C": "State-dependent retrieval concerns matching internal states at encoding and recall, which the study did not manipulate.",
-    "D": "An expectancy about the load would not explain why the single-task time stayed at about 615 ms while the loaded time improved."
+    "A": "An expectancy about the load would not explain why the single-task time stayed at about 615 ms while the loaded time improved."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -424,17 +424,17 @@
    "passageId": "ps-p3",
    "stem": "A participant who chose the stop sign and reported having seen it in the video has made an error of:",
    "choices": {
-    "A": "encoding specificity",
-    "B": "source monitoring",
+    "A": "source monitoring",
+    "B": "encoding specificity",
     "C": "proactive interference",
     "D": "state-dependent memory"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The detail was genuinely in memory, but its origin has been assigned to the video rather than to the written summary, which is a failure to monitor the source of a remembered detail. The 68% who reported seeing it illustrate how confidently such a misattribution is held.",
    "wrong": {
-    "A": "Encoding specificity concerns how well retrieval cues match the conditions of learning, not where a remembered detail came from.",
     "C": "Proactive interference would mean the video disrupted memory for the summary, which is the opposite of what happened.",
-    "D": "State-dependent memory concerns the physiological or mood state at learning and retrieval, which was not manipulated."
+    "D": "State-dependent memory concerns the physiological or mood state at learning and retrieval, which was not manipulated.",
+    "B": "Encoding specificity concerns how well retrieval cues match the conditions of learning, not where a remembered detail came from."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -447,16 +447,16 @@
    "stem": "The results are consistent with each of the following statements EXCEPT:",
    "choices": {
     "A": "misleading information encountered after an event can enter a witness's report",
-    "B": "some errors occur even when the information read afterwards is accurate",
+    "B": "a well-encoded event is protected against a detail suggested afterwards",
     "C": "the influence of misleading information grew as the delay before testing grew",
-    "D": "a well-encoded event is protected against a detail suggested afterwards"
+    "D": "some errors occur even when the information read afterwards is accurate"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Participants who read the accurate summary identified the sign correctly at both delays, so the video was well encoded, and yet 48% of the misleading group adopted the false detail at one week. Good encoding therefore did not protect the memory from later suggestion.",
    "wrong": {
     "A": "This is the central result: the false detail was adopted at a far higher rate by those who read it.",
-    "B": "The accurate-summary rows show errors of 9% and 14%, so some error occurs without any misleading information.",
-    "C": "The misleading figure rises from 29% to 48% between the two delays, which is the growth described."
+    "C": "The misleading figure rises from 29% to 48% between the two delays, which is the growth described.",
+    "D": "The accurate-summary rows show errors of 9% and 14%, so some error occurs without any misleading information."
    },
    "category": "6B",
    "skill": "skill-2",
@@ -474,7 +474,7 @@
     "D": "62.5 g"
    },
    "correct": "C",
-   "explanation": "The youngest band needed 4 g to tell a difference from a 100 g standard, so the Weber fraction is 4/100 = 0.04. Holding that fraction constant, a 250 g standard requires 0.04 × 250 = 10 g.",
+   "explanation": "The youngest band needed 4 g to tell a difference from a 100 g standard, so the Weber fraction is 4/100 = 0.04. Holding that fraction constant, a 250 g standard requires 0.04 \u00d7 250 = 10 g.",
    "wrong": {
     "A": "4 g treats the difference threshold as a fixed amount, which is the assumption Weber's law replaces with a fixed proportion.",
     "B": "6.5 g comes from adding the ratio of the standards, 2.5, to the original 4 g instead of multiplying by it.",
@@ -491,16 +491,16 @@
    "stem": "What does the oldest band's d' of 1.1, taken with its false-alarm rate, indicate?",
    "choices": {
     "A": "They heard the tone as well as the youngest band but misremembered the trials.",
-    "B": "Their sensitivity to the tone was poorer, with a response criterion much like the others'.",
+    "B": "The noise masked the tone less for them, which made the task easier.",
     "C": "They detected less because they were unwilling to report a tone they had heard.",
-    "D": "The noise masked the tone less for them, which made the task easier."
+    "D": "Their sensitivity to the tone was poorer, with a response criterion much like the others'."
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "d' measures how far apart the signal and noise distributions lie and is therefore a measure of sensitivity rather than of willingness to respond. Since the false-alarm rates are close across the three bands, the fall in d' from 2.4 to 1.1 reflects poorer sensitivity rather than a more conservative criterion.",
    "wrong": {
     "A": "Hearing the tone equally well would produce an equal d'; memory for trials does not enter the computation.",
     "C": "An unwillingness to report would show up as a lower false-alarm rate, yet the oldest band's rate of 0.09 is close to the youngest band's 0.08.",
-    "D": "Less effective masking would make the signal easier to detect and so raise d' rather than lower it."
+    "B": "Less effective masking would make the signal easier to detect and so raise d' rather than lower it."
    },
    "category": "6A",
    "skill": "skill-2",
@@ -512,17 +512,17 @@
    "passageId": "ps-p4",
    "stem": "Which explanation of the rise in absolute threshold at 4 kHz across the three bands is best supported?",
    "choices": {
-    "A": "an increase in the Weber fraction for sound intensity with age",
+    "A": "loss of hair cells in the cochlea, which raises the intensity needed for detection",
     "B": "reduced movement of the tympanic membrane, which affects all frequencies alike",
-    "C": "loss of hair cells in the cochlea, which raises the intensity needed for detection",
+    "C": "an increase in the Weber fraction for sound intensity with age",
     "D": "slower conduction in the auditory nerve, which alters latency rather than threshold"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Detection of a high-frequency tone depends on the hair cells at the base of the cochlea, which are lost progressively with age and noise exposure, so more intensity is needed before a response is generated. A sensory loss of this kind raises the absolute threshold directly.",
    "wrong": {
-    "A": "The Weber fraction describes discrimination between two stimuli, not the weakest stimulus that can be detected at all.",
     "B": "A conductive problem of this sort would raise thresholds across the frequency range rather than selectively at high frequencies.",
-    "D": "Slower conduction changes how quickly a response arrives, which the adaptive threshold procedure does not measure."
+    "D": "Slower conduction changes how quickly a response arrives, which the adaptive threshold procedure does not measure.",
+    "C": "The Weber fraction describes discrimination between two stimuli, not the weakest stimulus that can be detected at all."
    },
    "category": "6A",
    "skill": "skill-1",
@@ -534,17 +534,17 @@
    "passageId": "ps-p4",
    "stem": "Which conclusion is LEAST supported by Table 1?",
    "choices": {
-    "A": "Older adults are more reluctant than younger adults to report a faint tone.",
+    "A": "Discrimination between two weights becomes coarser with age.",
     "B": "The weakest detectable tone at 4 kHz becomes more intense with age.",
-    "C": "Discrimination between two weights becomes coarser with age.",
+    "C": "Older adults are more reluctant than younger adults to report a faint tone.",
     "D": "Sensitivity to a tone presented in noise declines with age."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Reluctance to report is a matter of response criterion, which shows up in the false-alarm rate, and those rates are 0.08, 0.10 and 0.09 across the bands. With no systematic change there, the table gives no support for a difference in willingness to respond.",
    "wrong": {
     "B": "Thresholds of 8, 16 and 29 dB SPL across the bands support this conclusion directly.",
-    "C": "Difference thresholds of 4, 5 and 7 g at a 100 g standard show coarser discrimination in the older bands.",
-    "D": "Values of d' falling from 2.4 to 1.1 are exactly a decline in sensitivity in noise."
+    "D": "Values of d' falling from 2.4 to 1.1 are exactly a decline in sensitivity in noise.",
+    "A": "Difference thresholds of 4, 5 and 7 g at a 100 g standard show coarser discrimination in the older bands."
    },
    "category": "6A",
    "skill": "skill-2",
@@ -557,16 +557,16 @@
    "stem": "Which inference about the instructions is best supported by the three cortisol curves in Figure 1?",
    "choices": {
     "A": "They determined whether a cortisol response occurred at all.",
-    "B": "They shifted the time at which cortisol reached its maximum.",
+    "B": "They changed the size of the response while leaving its timing alone.",
     "C": "They took effect only after the task had been completed.",
-    "D": "They changed the size of the response while leaving its timing alone."
+    "D": "They shifted the time at which cortisol reached its maximum."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "All three groups rise from the same baseline, peak at the 30-minute sample and are falling by 60 minutes, so the shape and timing of the curve are common to them. What differs is height: the threat group peaks at 18 nmol/L against 11 in the challenge group.",
    "wrong": {
     "A": "Every group's cortisol rose above its baseline, so no instruction abolished the response.",
-    "B": "The maximum falls at the 30-minute sample in all three groups, so the timing of the peak did not move.",
-    "C": "The groups already differ at the 10-minute sample, which was drawn while the task was still under way or had only just ended."
+    "C": "The groups already differ at the 10-minute sample, which was drawn while the task was still under way or had only just ended.",
+    "D": "The maximum falls at the 30-minute sample in all three groups, so the timing of the peak did not move."
    },
    "category": "6C",
    "skill": "skill-2",
@@ -578,17 +578,17 @@
    "passageId": "ps-p5",
    "stem": "Release of the cortisol measured in this study is governed by which system?",
    "choices": {
-    "A": "the hypothalamic-pituitary-adrenal axis",
+    "A": "the anterior pituitary acting directly on the kidney",
     "B": "the sympathetic chain acting on the adrenal medulla",
     "C": "the parasympathetic fibres carried in the vagus nerve",
-    "D": "the anterior pituitary acting directly on the kidney"
+    "D": "the hypothalamic-pituitary-adrenal axis"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Cortisol is released from the adrenal cortex under the control of pituitary corticotropin, which is itself driven by hypothalamic releasing hormone. The delay inherent in this hormonal chain is why the peak arrives tens of minutes after the stressor rather than within seconds.",
    "wrong": {
     "B": "The sympathetic pathway to the adrenal medulla releases adrenaline within seconds and does not produce cortisol.",
     "C": "Parasympathetic activity in the vagus slows the heart and supports digestion rather than driving adrenal steroid release.",
-    "D": "The pituitary hormone involved acts on the adrenal cortex; the kidney is not the gland that makes cortisol."
+    "A": "The pituitary hormone involved acts on the adrenal cortex; the kidney is not the gland that makes cortisol."
    },
    "category": "6C",
    "skill": "skill-1",
@@ -688,17 +688,17 @@
    "passageId": "ps-p6",
    "stem": "A dissenter who named a wrong line other than the majority's also reduced conformity, to 14%. What does this indicate?",
    "choices": {
-    "A": "Participants were copying whichever answer they heard last.",
-    "B": "What mattered was the break in unanimity rather than the accuracy of the dissent.",
+    "A": "What mattered was the break in unanimity rather than the accuracy of the dissent.",
+    "B": "Participants were copying whichever answer they heard last.",
     "C": "Two wrong answers in the room made the correct line easier to see.",
     "D": "The dissenter was treated as an authority on the length of the lines."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "If the benefit came from hearing the right answer, a dissenter who was also wrong should not have helped, yet conformity fell from 36% to 14%. What the two dissent conditions share is that the participant was no longer facing a group that agreed with itself.",
    "wrong": {
-    "A": "Copying the last answer heard would have raised agreement with whichever confederate spoke immediately before the participant, including the majority's final member.",
     "C": "The lines were clearly different in length, so the task's perceptual difficulty was not what the dissenter changed.",
-    "D": "A confederate who gives a visibly wrong answer is a poor candidate for authority, and none was described as expert."
+    "D": "A confederate who gives a visibly wrong answer is a poor candidate for authority, and none was described as expert.",
+    "B": "Copying the last answer heard would have raised agreement with whichever confederate spoke immediately before the participant, including the majority's final member."
    },
    "category": "7B",
    "skill": "skill-2",
@@ -710,17 +710,17 @@
    "passageId": "ps-p6",
    "stem": "The design as described does NOT support which of the following conclusions?",
    "choices": {
-    "A": "Participants who conformed came to believe the majority's line was the match.",
+    "A": "A single dissenting voice lowered the rate of wrong answers.",
     "B": "Answering in front of the group raised the rate of wrong answers.",
-    "C": "A single dissenting voice lowered the rate of wrong answers.",
+    "C": "Participants who conformed came to believe the majority's line was the match.",
     "D": "The majority's answers on the critical trials were wrong by design."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "The study measured only the answers participants gave, which records compliance and leaves private belief unmeasured. The interviews point away from belief change, since most of those who conformed said they had seen which line matched.",
    "wrong": {
     "B": "The 36% public rate against the 11% private rate, with random assignment, supports this conclusion.",
-    "C": "Both dissent conditions produced lower rates than the unanimous condition, which is the conclusion stated.",
-    "D": "The passage states that the confederates named a clearly wrong line on 12 trials chosen in advance."
+    "D": "The passage states that the confederates named a clearly wrong line on 12 trials chosen in advance.",
+    "A": "Both dissent conditions produced lower rates than the unanimous condition, which is the conclusion stated."
    },
    "category": "7B",
    "skill": "skill-3",
@@ -820,17 +820,17 @@
    "passageId": "ps-p7",
    "stem": "Two weeks later the high-relevance strong-argument advantage remained while the low-relevance difference had vanished. Which principle does this best illustrate?",
    "choices": {
-    "A": "Attitudes formed through elaboration of the argument are more durable.",
+    "A": "Repeated measurement by itself strengthens a reported attitude.",
     "B": "Attitudes always return to their starting point once a message is forgotten.",
-    "C": "Repeated measurement by itself strengthens a reported attitude.",
+    "C": "Attitudes formed through elaboration of the argument are more durable.",
     "D": "Loss-framed wording produces longer-lasting change than gain-framed wording."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "An attitude that a person has reasoned their way to is supported by the reasons themselves, which remain available later; one based on a peripheral cue has nothing to rest on once the cue has faded. The durability of the high-relevance strong cell against the convergence of the low-relevance cells is exactly that contrast.",
    "wrong": {
     "B": "The high-relevance strong cell stayed at 5.6 two weeks later, which is well above its own low-relevance comparison, so no general return occurred.",
-    "C": "Repeated measurement cannot explain why one cell held its position while others moved, since every cell was measured twice.",
-    "D": "The framing variation was counterbalanced within cells and produced only a small overall difference, which was not followed up separately."
+    "D": "The framing variation was counterbalanced within cells and produced only a small overall difference, which was not followed up separately.",
+    "A": "Repeated measurement cannot explain why one cell held its position while others moved, since every cell was measured twice."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -866,15 +866,15 @@
    "choices": {
     "A": "holding two incompatible personality traits at once",
     "B": "showing an external locus of control over his social life",
-    "C": "activating a different role identity in each setting",
-    "D": "experiencing a loss of self-esteem in the newer setting"
+    "C": "experiencing a loss of self-esteem in the newer setting",
+    "D": "activating a different role identity in each setting"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "A self-concept is organised into role identities, each tied to a set of relationships and expectations, and the one a person draws on depends on which audience is present. Describing oneself differently to two groups is the ordinary working of that structure rather than a sign of instability.",
    "wrong": {
     "A": "Traits are defined by consistency across situations, so situational variation in self-description is not a statement about traits at all.",
     "B": "Locus of control concerns whether outcomes are seen as following from one's own actions, which is a separate matter from self-description.",
-    "D": "Self-esteem is how favourably a person evaluates themselves, and the interviews describe a change in content rather than in favourability."
+    "C": "Self-esteem is how favourably a person evaluates themselves, and the interviews describe a change in content rather than in favourability."
    },
    "category": "8A",
    "skill": "skill-1",
@@ -909,16 +909,16 @@
    "stem": "Movers and stayers were not formed by random assignment. Which step would most strengthen a causal claim about the effect of moving?",
    "choices": {
     "A": "recruiting enough movers to equal the number of stayers",
-    "B": "measuring school engagement with a longer questionnaire",
+    "B": "adjusting for the baseline family circumstances that prompted the move",
     "C": "interviewing all 1,200 participants rather than only 40",
-    "D": "adjusting for the baseline family circumstances that prompted the move"
+    "D": "measuring school engagement with a longer questionnaire"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "The threat to the causal claim is that job loss or housing cost affects the outcomes directly as well as causing the move, so the comparison is between families that differ in more than moving. Measuring those circumstances at baseline and adjusting for them removes the part of the difference they explain.",
    "wrong": {
     "A": "Equal group sizes improve precision but do nothing about a systematic difference between the kinds of family in each group.",
-    "B": "A longer questionnaire would sharpen the measure of the outcome and leave the comparability of the groups untouched.",
-    "C": "More interviews would enrich the description of what moving is like without making the two groups equivalent."
+    "C": "More interviews would enrich the description of what moving is like without making the two groups equivalent.",
+    "D": "A longer questionnaire would sharpen the measure of the outcome and leave the comparability of the groups untouched."
    },
    "category": "8A",
    "skill": "skill-3",
@@ -931,16 +931,16 @@
    "stem": "Respondents who had lost a job attributed their own loss to shortcomings 12% of the time but the distant target's loss 48% of the time. This contrast illustrates:",
    "choices": {
     "A": "the just-world hypothesis",
-    "B": "the actor-observer difference",
-    "C": "the self-fulfilling prophecy",
+    "B": "the self-fulfilling prophecy",
+    "C": "the actor-observer difference",
     "D": "the false-consensus effect"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "People explaining their own conduct have the pressures of their situation in view and lean on them, while explaining someone else's they see mainly the person. The same respondents applying the two standards within one sitting is the clearest form of that asymmetry.",
    "wrong": {
     "A": "A belief that the world is just would push toward blaming anyone who suffers, including oneself, rather than producing the split seen here.",
-    "C": "A self-fulfilling prophecy requires an expectation to change the behaviour it concerns, and no behaviour of the target was affected.",
-    "D": "False consensus is overestimating how far others share one's own views, which the study did not measure."
+    "D": "False consensus is overestimating how far others share one's own views, which the study did not measure.",
+    "B": "A self-fulfilling prophecy requires an expectation to change the behaviour it concerns, and no behaviour of the target was affected."
    },
    "category": "8B",
    "skill": "skill-1",
@@ -974,17 +974,17 @@
    "passageId": "ps-p9",
    "stem": "Respondents who had themselves lost a job blamed both targets less than other respondents did. Which explanation of this pattern is best supported?",
    "choices": {
-    "A": "They had less information about the targets, so they judged more cautiously.",
+    "A": "Direct experience had made the situational constraints on job loss salient to them.",
     "B": "They identified with the targets and so wished to appear generous to the researchers.",
-    "C": "Direct experience had made the situational constraints on job loss salient to them.",
+    "C": "They had less information about the targets, so they judged more cautiously.",
     "D": "They were more likely than other respondents to live in distant neighbourhoods."
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Having been through a redundancy makes the forces outside the worker's control concrete and easy to call to mind, and an explanation reaches for whatever is most available. The shift appears for both targets, which is what an account based on the respondent rather than on the target predicts.",
    "wrong": {
-    "A": "Every respondent read the same 150-word account, so information about the target was held constant by design.",
     "B": "A wish to appear generous would be expected to operate on respondents in general and does not explain why experience in particular mattered.",
-    "D": "Where respondents lived was not reported to differ by their own job history, and the target's neighbourhood was assigned at random."
+    "D": "Where respondents lived was not reported to differ by their own job history, and the target's neighbourhood was assigned at random.",
+    "C": "Every respondent read the same 150-word account, so information about the target was held constant by design."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -998,15 +998,15 @@
    "choices": {
     "A": "a stereotype, because it is a belief about a category of people",
     "B": "prejudice, because it is a feeling directed at a group",
-    "C": "ethnocentrism, because it ranks one group above another",
-    "D": "discrimination, because it concerns how she would act"
+    "C": "discrimination, because it concerns how she would act",
+    "D": "ethnocentrism, because it ranks one group above another"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Stereotype, prejudice and discrimination map onto belief, feeling and action, and a statement about whom one would accept as a neighbour is a statement about conduct. It is the behavioural component that is being reported here.",
    "wrong": {
     "A": "A stereotype would be a claim about what unemployed people are like, which this respondent has not been asked to give.",
     "B": "Prejudice is the affective component, and a preference about action is a step beyond reporting how one feels.",
-    "C": "Ethnocentrism concerns judging other cultures by the standards of one's own, which is not what unemployment status is."
+    "D": "Ethnocentrism concerns judging other cultures by the standards of one's own, which is not what unemployment status is."
    },
    "category": "8C",
    "skill": "skill-1",
@@ -1018,17 +1018,17 @@
    "passageId": "ps-p9",
    "stem": "Respondents reported the cause of their own past job loss in the same sitting, immediately after judging the vignette. Which objection does this raise?",
    "choices": {
-    "A": "An account of one's own past may be adjusted to fit the judgement just made.",
+    "A": "Respondents may not remember the city they were living in at the time.",
     "B": "The 190 respondents with past job loss are too few to compare with the others.",
     "C": "Assigning the target's neighbourhood at random is undermined by the later question.",
-    "D": "Respondents may not remember the city they were living in at the time."
+    "D": "An account of one's own past may be adjusted to fit the judgement just made."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Asking about one's own case straight after judging someone else's invites consistency, or a correction for having been harsh, so the two reports are not independent. Collecting the respondent's own history at a separate session, or before the vignette, would remove the problem.",
    "wrong": {
     "B": "A subgroup of 190 is ample for a comparison of this size, and the concern raised by the ordering is bias rather than sample size.",
     "C": "Random assignment of the vignette detail happened before any of this and is unaffected by a question asked afterwards.",
-    "D": "Nothing in the study turns on where the respondent lived when the earlier job loss occurred."
+    "A": "Nothing in the study turns on where the respondent lived when the earlier job loss occurred."
    },
    "category": "8B",
    "skill": "skill-3",
@@ -1063,16 +1063,16 @@
    "stem": "Northvale's profile corresponds most closely to which stage of the demographic transition?",
    "choices": {
     "A": "the first stage, with high birth rates and high death rates",
-    "B": "the second stage, with high birth rates and falling death rates",
+    "B": "the fourth stage, with low birth rates and low death rates",
     "C": "the third stage, with birth rates beginning to fall and low death rates",
-    "D": "the fourth stage, with low birth rates and low death rates"
+    "D": "the second stage, with high birth rates and falling death rates"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Northvale has a crude birth rate of 11 and a crude death rate of 9 per 1,000, both low, with growth coming mainly from in-migration. The resulting age structure, 16% under 15 against 19% aged 65 or over, is the top-heavy profile of a population at the end of the transition.",
    "wrong": {
     "A": "The first stage pairs a high birth rate with a high death rate, and Northvale's rates are low on both counts.",
-    "B": "A birth rate of 26 with a death rate of 8, as in Southmere, is the second-stage pattern; Northvale's is not.",
-    "C": "The third stage still shows a clear excess of births over deaths and a young age structure, which Northvale does not have."
+    "C": "The third stage still shows a clear excess of births over deaths and a young age structure, which Northvale does not have.",
+    "D": "A birth rate of 26 with a death rate of 8, as in Southmere, is the second-stage pattern; Northvale's is not."
    },
    "category": "9B",
    "skill": "skill-1",
@@ -1084,17 +1084,17 @@
    "passageId": "ps-p10",
    "stem": "How do the dependency burdens of the two districts differ?",
    "choices": {
-    "A": "Southmere's dependents are mainly children, Northvale's mainly older adults.",
+    "A": "The two burdens are equivalent, since both districts hold similar populations.",
     "B": "Southmere has the heavier burden because it has fewer physicians per resident.",
     "C": "Northvale has almost no dependent population, since its birth rate is low.",
-    "D": "The two burdens are equivalent, since both districts hold similar populations."
+    "D": "Southmere's dependents are mainly children, Northvale's mainly older adults."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "In Southmere 38% are under 15 and 6% are 65 or over, while in Northvale the figures are 16% and 19%. The two districts therefore carry dependents of different kinds, which call on schooling in one case and on long-term health and pension provision in the other.",
    "wrong": {
     "B": "Physician supply describes the service available rather than the share of the population that is dependent.",
     "C": "Northvale's dependent share is substantial once the 19% aged 65 or over are counted alongside the 16% under 15.",
-    "D": "Equal total populations say nothing about age structure, which is precisely where the two districts differ."
+    "A": "Equal total populations say nothing about age structure, which is precisely where the two districts differ."
    },
    "category": "9B",
    "skill": "skill-2",
@@ -1108,15 +1108,15 @@
    "choices": {
     "A": "Insurance entitlement differs between the richest and poorest fifths.",
     "B": "The poorest fifth lives too far from the district's physicians to reach them.",
-    "C": "Life expectancy figures are unreliable when a population is divided into fifths.",
-    "D": "Material conditions and chronic stress vary with income across the same district."
+    "C": "Material conditions and chronic stress vary with income across the same district.",
+    "D": "Life expectancy figures are unreliable when a population is divided into fifths."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The report notes that both fifths hold the same entitlement and live inside the same boundary, which leaves the conditions of daily life as the difference between them. Housing, work, the food available nearby and the strain of low income form a gradient that tracks position in the income distribution.",
    "wrong": {
     "A": "The report states explicitly that both fifths hold the same insurance entitlement, so entitlement cannot be the difference.",
     "B": "The comparison is within one district, and nothing in the report describes the poorest fifth as living further from care.",
-    "C": "Dividing a population into fifths is standard practice and does not make the resulting estimates unreliable."
+    "D": "Dividing a population into fifths is standard practice and does not make the resulting estimates unreliable."
    },
    "category": "10A",
    "skill": "skill-2",
@@ -1151,16 +1151,16 @@
    "stem": "A clinician's notes describe a patient as low in conscientiousness and high in neuroticism. This description belongs to which approach to personality?",
    "choices": {
     "A": "the psychoanalytic approach, which looks to unconscious conflict",
-    "B": "the humanistic approach, which looks to growth and self-regard",
-    "C": "the trait approach, which places people on continuous dimensions",
+    "B": "the trait approach, which places people on continuous dimensions",
+    "C": "the humanistic approach, which looks to growth and self-regard",
     "D": "the behaviourist approach, which looks only to learning history"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Describing a person by their position on named dimensions such as conscientiousness and neuroticism is the defining move of trait theory. The dimensions are continuous, so the description locates the patient on a scale rather than assigning a type.",
    "wrong": {
     "A": "A psychoanalytic description would appeal to defences and to conflict between unconscious structures, not to rated dimensions.",
-    "B": "A humanistic description would concern self-concept, conditions of worth and movement toward one's potential.",
-    "D": "A behaviourist description would specify the reinforcement history that established the conduct, without reference to internal dimensions."
+    "D": "A behaviourist description would specify the reinforcement history that established the conduct, without reference to internal dimensions.",
+    "C": "A humanistic description would concern self-concept, conditions of worth and movement toward one's potential."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -1172,17 +1172,17 @@
    "passageId": null,
    "stem": "A man collapses in a crowded station concourse and dozens of commuters walk past without stopping. Which process best explains the inaction?",
    "choices": {
-    "A": "deindividuation in a crowd, which loosens personal restraint",
+    "A": "diffusion of responsibility among many available helpers",
     "B": "social loafing, which reduces effort on a shared group task",
     "C": "group polarisation, which pushes a group toward its leaning",
-    "D": "diffusion of responsibility among many available helpers"
+    "D": "deindividuation in a crowd, which loosens personal restraint"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "When many people could act, the obligation each person feels is divided among them, so the chance that any given bystander intervenes falls as the number present rises. The presence of others also makes it easier to read the situation as one that does not require help.",
    "wrong": {
-    "A": "Deindividuation describes loss of self-awareness leading to behaviour a person would not otherwise perform, not failure to act at all.",
     "B": "Social loafing applies to a group working together toward a shared product, which a concourse of strangers is not.",
-    "C": "Group polarisation concerns the hardening of an opinion through discussion, and no discussion took place."
+    "C": "Group polarisation concerns the hardening of an opinion through discussion, and no discussion took place.",
+    "D": "Deindividuation describes loss of self-awareness leading to behaviour a person would not otherwise perform, not failure to act at all."
    },
    "category": "7B",
    "skill": "skill-1",
@@ -1196,15 +1196,15 @@
    "choices": {
     "A": "compliance with a demand made by someone in authority",
     "B": "an attitude acquired by pairing study with physical fatigue",
-    "C": "dissonance reduction by revising the less costly belief",
-    "D": "persuasion by a strong argument processed centrally"
+    "C": "persuasion by a strong argument processed centrally",
+    "D": "dissonance reduction by revising the less costly belief"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Holding a belief that contradicts one's own repeated conduct is uncomfortable, and the discomfort is relieved by changing whichever element is cheaper to change. Giving up the belief about sleep costs less than giving up the studying, so the belief moves.",
    "wrong": {
     "A": "No one has asked her to change her view, and compliance is agreement with a request rather than a privately revised belief.",
     "B": "Classical conditioning of this sort would require fatigue to acquire a new meaning, which is not what altered her view of sleep.",
-    "D": "No argument was presented to her; the pressure came from the mismatch between her own belief and her own behaviour."
+    "C": "No argument was presented to her; the pressure came from the mismatch between her own belief and her own behaviour."
    },
    "category": "7C",
    "skill": "skill-1",
@@ -1216,17 +1216,17 @@
    "passageId": null,
    "stem": "A patient tells her physician, \"I can manage the exercise programme, because I managed the diet you gave me.\" Which construct does this statement express most directly?",
    "choices": {
-    "A": "an external locus of control over health outcomes",
-    "B": "self-efficacy, a belief in one's capacity to carry out an action",
+    "A": "self-efficacy, a belief in one's capacity to carry out an action",
+    "B": "an external locus of control over health outcomes",
     "C": "the self-serving bias in explaining a past success",
     "D": "self-verification, the wish to be seen as one sees oneself"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Self-efficacy is a judgement about one's capability to perform a particular behaviour, and mastery of a similar task is its strongest source. The patient is reasoning from a past success to a belief that she can meet the new demand.",
    "wrong": {
-    "A": "An external locus of control attributes outcomes to luck or to other people, which is the opposite of what she claims.",
     "C": "Self-serving bias would mean claiming credit for success while blaming circumstances for failure, and no failure is being explained.",
-    "D": "Self-verification is a wish for others to confirm an existing self-view, not a judgement about future capability."
+    "D": "Self-verification is a wish for others to confirm an existing self-view, not a judgement about future capability.",
+    "B": "An external locus of control attributes outcomes to luck or to other people, which is the opposite of what she claims."
    },
    "category": "8A",
    "skill": "skill-1",
@@ -1262,15 +1262,15 @@
    "choices": {
     "A": "emotional support, which conveys care and reassurance",
     "B": "informational support, which supplies advice and facts",
-    "C": "instrumental support, which supplies practical assistance",
-    "D": "appraisal support, which helps a person judge a problem"
+    "C": "appraisal support, which helps a person judge a problem",
+    "D": "instrumental support, which supplies practical assistance"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Instrumental support is the provision of tangible help, such as transport, money or labour, that solves a practical part of the problem. Driving a patient to treatment removes a concrete barrier to care rather than changing how she feels or what she knows.",
    "wrong": {
     "A": "Emotional support consists of expressions of concern and affection, which the description does not mention.",
     "B": "Informational support would mean explaining the treatment or advising on options, not supplying the journey.",
-    "D": "Appraisal support helps a person evaluate how serious a problem is, which is again a matter of information rather than assistance."
+    "C": "Appraisal support helps a person evaluate how serious a problem is, which is again a matter of information rather than assistance."
    },
    "category": "8C",
    "skill": "skill-1",
@@ -1305,16 +1305,16 @@
    "stem": "Marked shyness, once regarded as a temperament, is now widely diagnosed and treated with medication. This change is best described as:",
    "choices": {
     "A": "the sick role, the set of expectations placed on an ill person",
-    "B": "medicalization, the recasting of a human variation as a medical problem",
+    "B": "stigma, the discrediting of a person for a devalued attribute",
     "C": "iatrogenesis, harm produced by medical treatment itself",
-    "D": "stigma, the discrediting of a person for a devalued attribute"
+    "D": "medicalization, the recasting of a human variation as a medical problem"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Medicalization is the process by which a condition previously understood in moral, legal or everyday terms is brought under medical authority and given a diagnosis and a treatment. The example describes exactly that shift in jurisdiction over shyness.",
    "wrong": {
     "A": "The sick role describes the rights and duties of someone already recognised as ill, not how a trait comes to count as illness.",
     "C": "Iatrogenesis concerns harm caused by medical care, which the example does not claim has occurred.",
-    "D": "Stigma concerns the devaluing of a person who carries an attribute, which can accompany medicalization but is a different process."
+    "B": "Stigma concerns the devaluing of a person who carries an attribute, which can accompany medicalization but is a different process."
    },
    "category": "9A",
    "skill": "skill-1",
@@ -1327,16 +1327,16 @@
    "stem": "A job seeker learns of a vacancy from a former colleague's acquaintance rather than from an advertisement. The resource he has drawn on is best described as:",
    "choices": {
     "A": "cultural capital, the tastes and credentials he has acquired",
-    "B": "human capital, the skills and training he would bring to the post",
-    "C": "social capital, the resources made available through his network",
+    "B": "social capital, the resources made available through his network",
+    "C": "human capital, the skills and training he would bring to the post",
     "D": "a social institution, the organised arrangement that allocates work"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Social capital is the value that flows to a person through the relationships they hold, including information that never reaches the open market. A vacancy learned of through a weak tie of this kind is a standard illustration.",
    "wrong": {
     "A": "Cultural capital consists of the dispositions and qualifications that mark a person as belonging, not of the contacts who tell him things.",
-    "B": "Human capital is what he could do once hired, which is separate from how he came to hear that the post existed.",
-    "D": "A social institution is a durable arrangement such as the labour market itself, not a resource an individual holds."
+    "D": "A social institution is a durable arrangement such as the labour market itself, not a resource an individual holds.",
+    "C": "Human capital is what he could do once hired, which is separate from how he came to hear that the post existed."
    },
    "category": "9A",
    "skill": "skill-2",
@@ -1371,16 +1371,16 @@
    "stem": "A district's population grows over a decade even though its deaths outnumber its births throughout. Which account fits these facts?",
    "choices": {
     "A": "a rise in the total fertility rate during the decade",
-    "B": "net in-migration larger than the natural decrease",
-    "C": "a crude death rate that has fallen below replacement level",
+    "B": "a crude death rate that has fallen below replacement level",
+    "C": "net in-migration larger than the natural decrease",
     "D": "an increase in life expectancy at birth among residents"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Population change is the sum of natural increase and net migration, so a population that loses residents to vital events can only grow if more people move in than move out. The size of the in-migration has to exceed the shortfall of births against deaths.",
    "wrong": {
     "A": "A higher fertility rate is consistent with the facts only if births came to exceed deaths, which the question rules out.",
-    "C": "Replacement level is defined for fertility, the births per woman needed to replace a generation, and does not apply to a death rate.",
-    "D": "Longer life expectancy slows deaths but cannot by itself make a population grow while deaths still outnumber births."
+    "D": "Longer life expectancy slows deaths but cannot by itself make a population grow while deaths still outnumber births.",
+    "B": "Replacement level is defined for fertility, the births per woman needed to replace a generation, and does not apply to a death rate."
    },
    "category": "9B",
    "skill": "skill-2",
@@ -1392,17 +1392,17 @@
    "passageId": null,
    "stem": "Two neighbourhoods in one city differ by six years in life expectancy although their residents hold the same insurance. Which explanation is best supported by work on the social determinants of health?",
    "choices": {
-    "A": "differences in built environment, food access and chronic stress",
+    "A": "differences in how often residents claim the benefits they hold",
     "B": "inherited genetic differences between the two populations",
     "C": "random variation, since life expectancy always differs somewhat",
-    "D": "differences in how often residents claim the benefits they hold"
+    "D": "differences in built environment, food access and chronic stress"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Health follows a gradient set by the conditions in which people live and work, which operate whether or not care is paid for. Housing quality, what food is sold nearby, exposure to pollution and the sustained strain of insecurity all vary between neighbourhoods and all affect mortality.",
    "wrong": {
     "B": "Neighbourhoods within a city are not genetically distinct populations, and gaps of this size appear and close too quickly for inheritance.",
     "C": "A six-year gap between adjacent neighbourhoods is far larger than sampling variation and is reproduced year after year.",
-    "D": "Claiming behaviour concerns take-up of entitlements, and the question already holds insurance coverage constant."
+    "A": "Claiming behaviour concerns take-up of entitlements, and the question already holds insurance coverage constant."
    },
    "category": "10A",
    "skill": "skill-2",
@@ -1414,17 +1414,17 @@
    "passageId": null,
    "stem": "Which measure best captures a household's position in the class structure as sociologists usually define it?",
    "choices": {
-    "A": "its annual income alone",
-    "B": "its income, education and occupational prestige together",
+    "A": "its income, education and occupational prestige together",
+    "B": "its annual income alone",
     "C": "how satisfied its members say they are with their standing",
     "D": "the market value of the house in which it lives"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Socioeconomic status is treated as a composite of economic, educational and occupational position, because each captures something the others miss. Combining them identifies households that an income figure alone would place wrongly, such as a well-educated trainee or a retired professional.",
    "wrong": {
-    "A": "Income alone misses education and occupation, and fluctuates year to year in a way that a household's social position does not.",
     "C": "Satisfaction with one's standing is a subjective judgement, which is a different variable from the position itself.",
-    "D": "Housing value reflects the local property market as much as the household, and tells one nothing about education or occupation."
+    "D": "Housing value reflects the local property market as much as the household, and tells one nothing about education or occupation.",
+    "B": "Income alone misses education and occupation, and fluctuates year to year in a way that a household's social position does not."
    },
    "category": "10A",
    "skill": "skill-1",
@@ -1436,17 +1436,17 @@
    "passageId": null,
    "stem": "A sociologist separates the objects a group makes from the beliefs, norms and language it holds. The second of these belongs to:",
    "choices": {
-    "A": "non-material culture: shared beliefs, norms and language",
+    "A": "cultural capital: advantages carried by taste and credential",
     "B": "material culture: the physical objects a group produces",
-    "C": "cultural capital: advantages carried by taste and credential",
+    "C": "non-material culture: shared beliefs, norms and language",
     "D": "a subculture: a group with its own variant practices"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Culture is conventionally divided into its material products and its non-material content, the latter being the ideas, rules and symbols a group shares. Beliefs, norms and language fall on the non-material side of that division.",
    "wrong": {
     "B": "Material culture is the category the question has set aside, namely the objects themselves.",
-    "C": "Cultural capital is an individual's stock of valued dispositions and qualifications, not a component of culture as such.",
-    "D": "A subculture is a group within a larger society, which is a unit of social organisation rather than a kind of cultural content."
+    "D": "A subculture is a group within a larger society, which is a unit of social organisation rather than a kind of cultural content.",
+    "A": "Cultural capital is an individual's stock of valued dispositions and qualifications, not a component of culture as such."
    },
    "category": "9A",
    "skill": "skill-1",

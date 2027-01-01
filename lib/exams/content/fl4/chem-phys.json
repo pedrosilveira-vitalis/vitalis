@@ -229,17 +229,17 @@
    "passageId": "cp4-p1",
    "stem": "The measured pressure of 300 torr stands above the predicted value. What does the excess indicate about the mixture?",
    "choices": {
-    "A": "Hexane and toluene attract each other more strongly than each attracts its own kind, which drives extra molecules out.",
+    "A": "Hexane and toluene attract each other less strongly than each attracts its own kind, which lets molecules escape more readily.",
     "B": "The sample cannot have reached equilibrium, because a mixture at equilibrium is bound to obey Raoult's law exactly.",
-    "C": "Hexane and toluene attract each other less strongly than each attracts its own kind, which lets molecules escape more readily.",
+    "C": "Hexane and toluene attract each other more strongly than each attracts its own kind, which drives extra molecules out.",
     "D": "The pure vapour pressures in Table 1 must have been measured too low, since the excess is about 8 percent of the prediction."
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Raoult's law assumes a molecule is held in the liquid as firmly by unlike neighbours as by its own kind. If the unlike attraction is the weaker one, molecules in the mixture are held less firmly than Raoult assumes, more of them escape, and the measured pressure runs above the prediction. That is a positive deviation, and it is what the 23 torr excess reports.",
    "wrong": {
-    "A": "A stronger attraction between unlike neighbours holds molecules in the liquid more firmly, which lowers the pressure below the prediction rather than raising it.",
     "B": "Raoult's law describes an ideal mixture, not an equilibrium condition. A real mixture at equilibrium departs from it whenever the two kinds of attraction differ.",
-    "D": "Both pure values can be checked independently against the pure liquids. Blaming them leaves the mixture's own behaviour, which is what the excess is about, unexplained."
+    "D": "Both pure values can be checked independently against the pure liquids. Blaming them leaves the mixture's own behaviour, which is what the excess is about, unexplained.",
+    "C": "A stronger attraction between unlike neighbours holds molecules in the liquid more firmly, which lowers the pressure below the prediction rather than raising it."
    },
    "category": "5B",
    "skill": "skill-2",
@@ -252,16 +252,16 @@
    "stem": "Which of the four candidate structures accounts for the spectrum in Table 1?",
    "choices": {
     "A": "butanoic acid, CH\u2083CH\u2082CH\u2082COOH",
-    "B": "propyl formate, HCOOCH\u2082CH\u2082CH\u2083",
+    "B": "ethyl acetate, CH\u2083COOCH\u2082CH\u2083",
     "C": "methyl propanoate, CH\u2083CH\u2082COOCH\u2083",
-    "D": "ethyl acetate, CH\u2083COOCH\u2082CH\u2083"
+    "D": "propyl formate, HCOOCH\u2082CH\u2082CH\u2083"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "The 2-proton quartet at 4.12 ppm is a methylene with three neighbours, and its shift of 4.12 ppm places its carbon on the single-bonded oxygen. The 3-proton triplet at 1.26 ppm is the methyl of that same ethyl group. The 3-proton singlet at 2.04 ppm has no neighbours at all and sits at the shift expected for a methyl attached to a carbonyl carbon. An acetyl group and an ethyl ester group together make CH\u2083COOCH\u2082CH\u2083.",
    "wrong": {
     "A": "A carboxylic acid would show a broad one-proton signal well downfield of 10 ppm, and Table 1 records nothing beyond 4.12 ppm.",
-    "B": "Propyl formate would show a one-proton formate singlet near 8 ppm, and its propyl chain would give a six-line methylene rather than a 3-proton singlet.",
-    "C": "Methyl propanoate has its 3-proton singlet on the oxygen, which would place it near 3.7 ppm, and its methylene next to the carbonyl near 2.3 ppm. Table 1 has those shifts the other way about."
+    "C": "Methyl propanoate has its 3-proton singlet on the oxygen, which would place it near 3.7 ppm, and its methylene next to the carbonyl near 2.3 ppm. Table 1 has those shifts the other way about.",
+    "D": "Propyl formate would show a one-proton formate singlet near 8 ppm, and its propyl chain would give a six-line methylene rather than a 3-proton singlet."
    },
    "category": "5D",
    "skill": "skill-2",
@@ -273,17 +273,17 @@
    "passageId": "cp4-p2",
    "stem": "Why does the 2-proton signal at 4.12 ppm appear as a quartet?",
    "choices": {
-    "A": "It couples through the ester oxygen to the three protons of the acetyl methyl group.",
-    "B": "It couples to the three equivalent protons on the adjacent carbon, which gives n + 1 = 4 lines.",
+    "A": "It couples to the three equivalent protons on the adjacent carbon, which gives n + 1 = 4 lines.",
+    "B": "It couples through the ester oxygen to the three protons of the acetyl methyl group.",
     "C": "It is split by the oxygen atom to which its own carbon is attached, giving one line per lone pair.",
     "D": "It couples to the other proton of its own methylene group, which doubles each of two lines."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Multiplicity counts the protons on neighbouring carbons. The methylene has one neighbouring carbon, the methyl of the ethyl group, carrying three equivalent protons, so the signal is split into 3 + 1 = 4 lines of intensity 1:3:3:1. The matching evidence is that the methyl itself appears as a triplet, split by the two protons of the methylene.",
    "wrong": {
-    "A": "Coupling through four bonds and an oxygen is too weak to see here, which is why the acetyl methyl appears as a clean singlet rather than as a triplet.",
     "C": "The common isotope of oxygen has no nuclear spin, so it splits nothing. An electronegative atom changes a shift, not a multiplicity.",
-    "D": "Protons within one equivalent set do not split each other, so the two methylene protons contribute nothing to the pattern of their own signal."
+    "D": "Protons within one equivalent set do not split each other, so the two methylene protons contribute nothing to the pattern of their own signal.",
+    "B": "Coupling through four bonds and an oxygen is too weak to see here, which is why the acetyl methyl appears as a clean singlet rather than as a triplet."
    },
    "category": "4D",
    "skill": "skill-1",
@@ -296,16 +296,16 @@
    "stem": "If the sample had instead been methyl propanoate, which feature of Table 1 would differ most?",
    "choices": {
     "A": "The 3-proton singlet would become a triplet and move upfield, to about 1.1 ppm.",
-    "B": "The 2-proton signal would lose its splitting and appear as a singlet near 4.1 ppm.",
-    "C": "The 3-proton singlet would move downfield, from 2.04 ppm to about 3.7 ppm.",
+    "B": "The 3-proton singlet would move downfield, from 2.04 ppm to about 3.7 ppm.",
+    "C": "The 2-proton signal would lose its splitting and appear as a singlet near 4.1 ppm.",
     "D": "The 2-proton quartet would move downfield, from 4.12 ppm to about 4.6 ppm."
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Methyl propanoate carries its methyl group on the ester oxygen rather than on the carbonyl. That methyl still has no neighbouring protons, so it stays a singlet, but an oxygen withdraws electron density more effectively than a carbonyl carbon does, so the singlet appears near 3.7 ppm instead of 2.04 ppm. The methylene, now attached to the carbonyl rather than to the oxygen, would move the other way, to about 2.3 ppm.",
    "wrong": {
     "A": "A methyl bonded to an ester oxygen has no neighbouring protons, so it remains a singlet. Only the ethyl ester of Table 1 has a methyl with a neighbour.",
-    "B": "Methyl propanoate's methylene still has the three protons of its own methyl group next door, so it stays a quartet whichever side of the carbonyl it sits on.",
-    "D": "Shifting a methylene closer to the carbonyl and away from the oxygen makes it more shielded, not less, so any move would be upfield rather than downfield."
+    "D": "Shifting a methylene closer to the carbonyl and away from the oxygen makes it more shielded, not less, so any move would be upfield rather than downfield.",
+    "C": "Methyl propanoate's methylene still has the three protons of its own methyl group next door, so it stays a quartet whichever side of the carbonyl it sits on."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -339,17 +339,17 @@
    "passageId": "cp4-p3",
    "stem": "Why is the emission maximum at 519 nm rather than at the 494 nm the dye absorbs?",
    "choices": {
-    "A": "Some of the absorbed energy is lost as vibrational energy before emission, so the emitted photon carries less.",
+    "A": "Emission comes from a state that lies above the absorbing state, so emitted photons are always the less energetic.",
     "B": "The emitted photon has to cross a larger energy gap than the absorbed one, and a larger gap means a longer wavelength.",
-    "C": "Emission comes from a state that lies above the absorbing state, so emitted photons are always the less energetic.",
+    "C": "Some of the absorbed energy is lost as vibrational energy before emission, so the emitted photon carries less.",
     "D": "The solvent scatters the emitted light, and scattering by a dense medium lengthens the wavelength of what passes."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Absorption lands the molecule in an excited electronic state with vibrational energy to spare. That vibrational energy is handed to the solvent within picoseconds, and only then does the molecule emit, so the photon that leaves is the smaller of the two: dividing 1240 eV nm by the wavelength in nanometres gives 2.51 eV absorbed against 2.39 eV emitted. The difference is the Stokes shift, and it is what allows emission to be collected without the exciting light coming with it.",
    "wrong": {
     "B": "A longer wavelength corresponds to a smaller photon energy, not a larger one, so this choice has the relation between gap and wavelength inverted.",
-    "C": "A state above the absorbing state would require energy to be added, not lost. Relaxation runs downhill, to vibrational levels below the one reached on absorption.",
-    "D": "Elastic scattering returns light at the wavelength it arrived with, and in any case the 25 nm shift appears in clear solution with no scattering medium present."
+    "D": "Elastic scattering returns light at the wavelength it arrived with, and in any case the 25 nm shift appears in clear solution with no scattering medium present.",
+    "A": "A state above the absorbing state would require energy to be added, not lost. Relaxation runs downhill, to vibrational levels below the one reached on absorption."
    },
    "category": "4E",
    "skill": "skill-1",
@@ -451,15 +451,15 @@
    "choices": {
     "A": "Bite force rises with distance from the joint, as a longer arm produces a larger torque.",
     "B": "The molar's advantage comes from a larger masseter force developed when the molars are loaded.",
-    "C": "The incisor acts as a second-class lever while the molar acts as a third-class lever on the same bone.",
-    "D": "Bite force multiplied by distance from the joint is the same at all three teeth, as one fixed muscle torque requires."
+    "C": "Bite force multiplied by distance from the joint is the same at all three teeth, as one fixed muscle torque requires.",
+    "D": "The incisor acts as a second-class lever while the molar acts as a third-class lever on the same bone."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Taking the three rows in turn: 400 multiplied by 7.0 is 2800, 311 multiplied by 9.0 is 2800, and 233 multiplied by 12.0 is 2800, all in newton centimetres. One muscle pulling with one force on one arm supplies the same torque whichever tooth meets the food, so the product of force and distance is conserved along the jaw and the force falls as the distance grows.",
    "wrong": {
     "A": "The data run the other way: the tooth furthest from the joint records the smallest force, 233 N at 12.0 cm against 400 N at 7.0 cm.",
     "B": "The masseter force was estimated once, from cross-sectional area, and does not change with the tooth used. The varying quantity in the table is the load arm.",
-    "C": "One bone with one fulcrum and one effort point is one class of lever. The effort lies between the fulcrum and the load at every tooth, which is the third-class arrangement."
+    "D": "One bone with one fulcrum and one effort point is one class of lever. The effort lies between the fulcrum and the load at every tooth, which is the third-class arrangement."
    },
    "category": "4A",
    "skill": "skill-4",
@@ -471,17 +471,17 @@
    "passageId": "cp4-p4",
    "stem": "How are the fulcrum, effort and load arranged in the jaw, and what does the arrangement cost?",
    "choices": {
-    "A": "The fulcrum lies between the effort and the load, so force is multiplied whenever the effort arm is the longer one.",
+    "A": "The effort lies between the fulcrum and the load, so the mechanical advantage is below one and force is traded for movement.",
     "B": "The load lies between the fulcrum and the effort, which gives a mechanical advantage greater than one at every tooth.",
-    "C": "The effort lies between the fulcrum and the load, so the mechanical advantage is below one and force is traded for movement.",
+    "C": "The fulcrum lies between the effort and the load, so force is multiplied whenever the effort arm is the longer one.",
     "D": "The effort and the load act at the same distance from the fulcrum, so the advantage is exactly one at every tooth."
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "The joint is the fulcrum, the masseter applies the effort 4.0 cm along the bone, and the food loads the bone further out, so the effort sits between the fulcrum and the load. That is a third-class lever, and its mechanical advantage is the ratio of the arms: 4.0 divided by 7.0, about 0.57 at the molar. What the jaw gains for the loss of force is the larger and faster excursion of the teeth that lie beyond the muscle's insertion.",
    "wrong": {
-    "A": "A fulcrum between effort and load describes a first-class lever, as in a seesaw. Here both the muscle and the food act on the same side of the joint.",
     "B": "A load between fulcrum and effort describes a second-class lever, which does multiply force. The food lies beyond the muscle's insertion, not between it and the joint.",
-    "D": "The arms are 4.0 cm and 7.0 cm, so they are not equal, and the measured bite force of 400 N against a 700 N muscle force confirms an advantage below one."
+    "D": "The arms are 4.0 cm and 7.0 cm, so they are not equal, and the measured bite force of 400 N against a 700 N muscle force confirms an advantage below one.",
+    "C": "A fulcrum between effort and load describes a first-class lever, as in a seesaw. Here both the muscle and the food act on the same side of the joint."
    },
    "category": "4A",
    "skill": "skill-1",
@@ -494,16 +494,16 @@
    "stem": "Which change would do the LEAST to alter the bite force recorded at the molar?",
    "choices": {
     "A": "Recruiting more masseter fibres, so that the muscle force rises by 10 percent.",
-    "B": "Holding the jaw so that the muscle's line of pull tilts 10\u00b0 away from the perpendicular.",
+    "B": "Moving the muscle's insertion outward from 4.0 cm to 4.4 cm from the joint.",
     "C": "Biting on a tooth 1.0 cm nearer the joint than the molar, at 6.0 cm rather than 7.0 cm.",
-    "D": "Moving the muscle's insertion outward from 4.0 cm to 4.4 cm from the joint."
+    "D": "Holding the jaw so that the muscle's line of pull tilts 10\u00b0 away from the perpendicular."
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Only the component of the muscle force perpendicular to the bone makes torque, and that component is the force multiplied by the cosine of the angle of tilt. The cosine of 10\u00b0 is 0.985, so tilting the line of pull by 10\u00b0 costs about 1.5 percent of the bite force. Each of the other three changes moves the force by 10 percent or more, because each changes a force or a lever arm directly rather than through a cosine.",
    "wrong": {
     "A": "A 10 percent rise in muscle force raises the bite force by the same 10 percent, since the two are in fixed proportion once the arms are set.",
     "C": "Moving the bite from 7.0 cm to 6.0 cm shortens the load arm, and the bite force rises in the ratio 7.0 to 6.0, about 17 percent.",
-    "D": "Moving the insertion from 4.0 cm to 4.4 cm lengthens the effort arm by a tenth, and the bite force rises by the same tenth."
+    "B": "Moving the insertion from 4.0 cm to 4.4 cm lengthens the effort arm by a tenth, and the bite force rises by the same tenth."
    },
    "category": "4A",
    "skill": "skill-2",
@@ -581,17 +581,17 @@
    "passageId": "cp4-p5",
    "stem": "Blood at 37 \u00b0C whose true pH is 7.40 is measured on this assembly, still calibrated at 25 \u00b0C. How does the reported pH compare with the true value?",
    "choices": {
-    "A": "Too high by about 0.02 pH units",
-    "B": "Too low by about 0.02 pH units",
+    "A": "Too low by about 0.02 pH units",
+    "B": "Too high by about 0.02 pH units",
     "C": "Too high by about 0.3 pH units",
     "D": "Too low by about 0.3 pH units"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "At 37 \u00b0C the electrode's real slope is 61.5 mV per pH unit, so a sample 0.40 units above the isopotential pH of 7.00 generates about -24.6 mV. The meter still divides by the calibrated 59.0 mV per pH unit, so it converts that potential into 0.42 pH units and reports 7.42. The error is about 0.02 units upward, and it would grow with the sample's distance from pH 7.00.",
    "wrong": {
-    "B": "The real slope at 37 \u00b0C is the larger one, so the potential is larger than the calibration assumes and the pH it is converted into overshoots rather than undershoots.",
     "C": "An error of 0.3 units follows from rescaling the whole pH value by the ratio of the slopes. Only the part of the reading measured from the isopotential point is affected.",
-    "D": "This both rescales the whole pH value and reverses the direction of the error, so it is wrong in size and in sign at once."
+    "D": "This both rescales the whole pH value and reverses the direction of the error, so it is wrong in size and in sign at once.",
+    "A": "The real slope at 37 \u00b0C is the larger one, so the potential is larger than the calibration assumes and the pH it is converted into overshoots rather than undershoots."
    },
    "category": "5A",
    "skill": "skill-2",
@@ -605,15 +605,15 @@
    "choices": {
     "A": "butan-2-ol, a secondary alcohol",
     "B": "2-methylbut-1-ene, an alkene",
-    "C": "pentan-3-ol, a secondary alcohol",
-    "D": "2-methylbutan-2-ol, a tertiary alcohol"
+    "C": "2-methylbutan-2-ol, a tertiary alcohol",
+    "D": "pentan-3-ol, a secondary alcohol"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The methyl group of the Grignard reagent adds as a nucleophile to the carbonyl carbon, which already carries a methyl group and an ethyl group. The carbonyl oxygen becomes an alkoxide and then, on acidic workup, a hydroxyl. The carbon bearing that hydroxyl is left with three alkyl groups, so the product is the tertiary alcohol 2-methylbutan-2-ol, with one more carbon than the ketone had.",
    "wrong": {
     "A": "A secondary alcohol with four carbons is the hydride product. A Grignard reagent brings a carbon of its own, so the product must gain a carbon.",
     "B": "An alkene would require a dehydration, which needs acid and heat. The workup here is a mild aqueous quench whose only job is to protonate the alkoxide.",
-    "C": "Pentan-3-ol has the right number of carbons but only two alkyl groups on the alcohol carbon, which would mean addition to an aldehyde rather than to a ketone."
+    "D": "Pentan-3-ol has the right number of carbons but only two alkyl groups on the alcohol carbon, which would mean addition to an aldehyde rather than to a ketone."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -626,16 +626,16 @@
    "stem": "Why does NaBH\u2084 reduce the ketone in Table 1 but leave the ester untouched?",
    "choices": {
     "A": "The alkoxy group shields the ester carbonyl from attack, and borohydride is the bulkier of the two hydride reagents.",
-    "B": "The ester carbonyl is the weaker electrophile, and borohydride is the weaker hydride donor, so the two react far too slowly to matter.",
+    "B": "The carbonyl carbon of an ester already carries an oxygen substituent, so it is at the alcohol oxidation level and cannot be reduced.",
     "C": "Borohydride is consumed by the methanol solvent before it can reach an ester, though not before it reaches a ketone.",
-    "D": "The carbonyl carbon of an ester already carries an oxygen substituent, so it is at the alcohol oxidation level and cannot be reduced."
+    "D": "The ester carbonyl is the weaker electrophile, and borohydride is the weaker hydride donor, so the two react far too slowly to matter."
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Two effects point the same way. The lone pair of the ester's alkoxy oxygen is delocalised into the carbonyl, which supplies electron density to the carbon and makes it a poorer electrophile than a ketone carbonyl. And the boron-hydrogen bond gives up hydride less readily than the aluminium-hydrogen bond of LiAlH\u2084. The weaker donor meeting the poorer electrophile is too slow to matter, which is why the ester survives NaBH\u2084 and falls to LiAlH\u2084.",
    "wrong": {
     "A": "Borohydride is the smaller of the two reagents, and the selectivity is electronic rather than steric: a tert-butyl ketone is still reduced while a methyl ester is not.",
     "C": "Borohydride does react slowly with methanol, which is why the solvent is used cold, but a reagent destroyed by the solvent would fail to reduce the ketone as well.",
-    "D": "An ester carbon is at the carboxylic acid oxidation level, two steps above an alcohol, and LiAlH\u2084 reduces it all the way down."
+    "B": "An ester carbon is at the carboxylic acid oxidation level, two steps above an alcohol, and LiAlH\u2084 reduces it all the way down."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -647,17 +647,17 @@
    "passageId": "cp4-p6",
    "stem": "A substrate carrying a free hydroxyl group consumes an equivalent of CH\u2083MgBr before any addition occurs. Why?",
    "choices": {
-    "A": "The Grignard carbon is a strong base, so it takes the hydroxyl proton and leaves as methane.",
-    "B": "The hydroxyl oxygen coordinates to magnesium and displaces the ether that keeps the reagent in solution.",
+    "A": "The hydroxyl oxygen coordinates to magnesium and displaces the ether that keeps the reagent in solution.",
+    "B": "The Grignard carbon is a strong base, so it takes the hydroxyl proton and leaves as methane.",
     "C": "The hydroxyl group oxidises the Grignard carbon, converting the reagent into a methoxide salt.",
     "D": "The hydroxyl group adds to the ketone faster than the Grignard does, giving a hemiketal that resists attack."
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "The carbon of a Grignard reagent carries substantial negative charge, which makes it a powerful base as well as a nucleophile. An oxygen-hydrogen bond is acidic enough to be deprotonated by it at once, so the reagent is converted to methane and a magnesium alkoxide and is gone. That is also why the reaction demands rigorously dry ether: water would do the same thing faster.",
    "wrong": {
-    "B": "Coordination to magnesium does occur, but it would at worst slow the reagent down. What stoichiometrically consumes an equivalent is an acid-base reaction, not a change of solvation.",
     "C": "No electrons change hands in an oxidation sense here. A proton transfer accounts for the whole equivalent consumed, and the gas evolved is methane rather than methanol.",
-    "D": "Hemiketal formation is reversible and does not remove the reagent. The loss is of the nucleophile, which is why a full equivalent must be added before addition begins."
+    "D": "Hemiketal formation is reversible and does not remove the reagent. The loss is of the nucleophile, which is why a full equivalent must be added before addition begins.",
+    "A": "Coordination to magnesium does occur, but it would at worst slow the reagent down. What stoichiometrically consumes an equivalent is an acid-base reaction, not a change of solvation."
    },
    "category": "5D",
    "skill": "skill-2",
@@ -691,17 +691,17 @@
    "passageId": "cp4-p6",
    "stem": "The chemists need the secondary alcohol as a single enantiomer. Which modification of the reduction is best justified?",
    "choices": {
-    "A": "Run the borohydride reduction at a much lower temperature, which favours attack at one face.",
-    "B": "Reduce with an enzyme or a chiral hydride reagent, so that the two faces are no longer equivalent.",
+    "A": "Reduce with an enzyme or a chiral hydride reagent, so that the two faces are no longer equivalent.",
+    "B": "Run the borohydride reduction at a much lower temperature, which favours attack at one face.",
     "C": "Reduce with LiAlH\u2084 instead, which is more reactive and delivers hydride to one face only.",
     "D": "Recrystallise the racemic product from ethanol, which leaves one enantiomer in solution."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The two faces of the carbonyl are equivalent only because everything else in the flask is achiral. A chiral reducing agent, or the chiral active site of a ketoreductase, meets the two faces as genuinely different environments, so the two transition states differ in energy and one enantiomer is formed in excess. That is the only one of these changes that introduces chirality into the reaction at all.",
    "wrong": {
-    "A": "Lowering the temperature magnifies a difference in activation energy, but here there is none to magnify: the two faces are equally accessible, so the product is racemic at any temperature.",
     "C": "LiAlH\u2084 is more reactive but equally achiral, and a more reactive achiral reagent is if anything less selective rather than more.",
-    "D": "Two enantiomers have identical solubility in an achiral solvent, so an ordinary recrystallisation cannot separate them."
+    "D": "Two enantiomers have identical solubility in an achiral solvent, so an ordinary recrystallisation cannot separate them.",
+    "B": "Lowering the temperature magnifies a difference in activation energy, but here there is none to magnify: the two faces are equally accessible, so the product is racemic at any temperature."
    },
    "category": "5D",
    "skill": "skill-3",
@@ -823,17 +823,17 @@
    "passageId": "cp4-p8",
    "stem": "Why is inulin the standard solute for measuring the glomerular filtration rate?",
    "choices": {
-    "A": "It is filtered freely and then neither reabsorbed nor secreted, so all that appears in urine was filtered.",
+    "A": "It is reabsorbed completely along the tubule, so its clearance reports the reabsorptive capacity of the nephron.",
     "B": "It is secreted by the proximal tubule in proportion to its plasma level, which amplifies the signal measured.",
     "C": "It binds plasma protein tightly, so the filtered fraction reports the protein-free fraction of plasma.",
-    "D": "It is reabsorbed completely along the tubule, so its clearance reports the reabsorptive capacity of the nephron."
+    "D": "It is filtered freely and then neither reabsorbed nor secreted, so all that appears in urine was filtered."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Clearance equals the filtration rate only when the amount in the urine is exactly the amount that crossed the glomerulus. That requires a solute small enough to pass the barrier freely, not bound to protein, and ignored by every transporter in the tubule. Inulin satisfies all three, and its clearance of 125 mL/min in Table 1 is therefore read directly as the filtration rate.",
    "wrong": {
     "B": "A secreted solute appears in urine in excess of what was filtered, so its clearance overstates filtration. Table 1 shows that for creatinine and, far more strongly, for para-aminohippurate.",
     "C": "A protein-bound solute is held back at the glomerulus, so its clearance understates filtration. Inulin circulates free in the plasma water.",
-    "D": "A completely reabsorbed solute has a clearance of zero, as glucose does in Table 1, and tells one nothing about the filtration rate."
+    "A": "A completely reabsorbed solute has a clearance of zero, as glucose does in Table 1, and tells one nothing about the filtration rate."
    },
    "category": "4B",
    "skill": "skill-1",
@@ -889,17 +889,17 @@
    "passageId": "cp4-p8",
    "stem": "How does the colloid osmotic pressure of the plasma behave as blood moves along the glomerular capillary?",
    "choices": {
-    "A": "It rises, because water leaves while the protein stays, so filtration slows along the capillary.",
+    "A": "It falls, because protein is diluted by the water retained within the capillary.",
     "B": "It rises, because protein crosses into Bowman's space and draws water back after it.",
-    "C": "It falls, because protein is diluted by the water retained within the capillary.",
+    "C": "It rises, because water leaves while the protein stays, so filtration slows along the capillary.",
     "D": "It is unchanged, because colloid osmotic pressure acts in the peritubular capillaries rather than the glomerulus."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "The barrier passes water and small solutes and holds back protein, so the plasma that continues along the capillary has lost volume without losing protein and its protein concentration climbs. Colloid osmotic pressure climbs with it, the net driving pressure falls, and filtration is slower at the efferent end than at the afferent end. In some species filtration stops before the end of the capillary altogether.",
    "wrong": {
     "B": "Protein does not normally cross the glomerular barrier at all, which is precisely why it exerts an osmotic pressure across it.",
-    "C": "Water is the component that leaves, so the protein left behind becomes more concentrated rather than less.",
-    "D": "The 28 mmHg quoted in the passage is the glomerular value and is one of the three terms in the glomerular pressure balance."
+    "D": "The 28 mmHg quoted in the passage is the glomerular value and is one of the three terms in the glomerular pressure balance.",
+    "A": "Water is the component that leaves, so the protein left behind becomes more concentrated rather than less."
    },
    "category": "5A",
    "skill": "skill-2",
@@ -955,17 +955,17 @@
    "passageId": "cp4-p9",
    "stem": "Adding the enzyme changes each of the following EXCEPT",
    "choices": {
-    "A": "the rate at which product appears from reactant.",
-    "B": "the equilibrium constant between reactant and product.",
+    "A": "the equilibrium constant between reactant and product.",
+    "B": "the rate at which product appears from reactant.",
     "C": "the rate at which reactant appears from product.",
     "D": "the energy of the arrangement at the top of the barrier."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The enzyme lowers the top of the barrier and leaves the reactant and product levels where they were. Both barriers therefore fall by 30 kJ/mol and both rates rise by the same factor, while the equilibrium constant, which is set by the 30 kJ/mol difference between the two levels, is untouched. A catalyst that could shift an equilibrium would be a way of getting work from nothing.",
    "wrong": {
-    "A": "The forward rate rises: that is what the catalyst is for, and the drop from 80 to 50 kJ/mol raises it about a hundred thousand times at body temperature.",
     "C": "The reverse rate rises by exactly the same factor, because the reverse barrier falls by the same 30 kJ/mol as the forward one.",
-    "D": "Lowering the energy of that arrangement, relative to the reactants, is the whole mechanism by which the enzyme works."
+    "D": "Lowering the energy of that arrangement, relative to the reactants, is the whole mechanism by which the enzyme works.",
+    "B": "The forward rate rises: that is what the catalyst is for, and the drop from 80 to 50 kJ/mol raises it about a hundred thousand times at body temperature."
    },
    "category": "5E",
    "skill": "skill-1",
@@ -1000,16 +1000,16 @@
    "stem": "Which description of the transition state is correct?",
    "choices": {
     "A": "A short-lived species in a shallow minimum of the profile, which could in principle be trapped at low temperature.",
-    "B": "The complex of enzyme with substrate, which is the species whose concentration the rate constant refers to.",
+    "B": "The arrangement at the maximum of the profile, with bonds part broken and part made, which cannot be isolated.",
     "C": "The most energetic reactant molecule present, drawn from the high-energy tail of the Boltzmann distribution.",
-    "D": "The arrangement at the maximum of the profile, with bonds part broken and part made, which cannot be isolated."
+    "D": "The complex of enzyme with substrate, which is the species whose concentration the rate constant refers to."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "A transition state sits at a maximum along the reaction coordinate, so every displacement from it along that coordinate lowers the energy and it has no lifetime in which to be collected. Its bonds are part broken and part made at once. An intermediate, by contrast, is a species in a minimum of its own, which can sometimes be detected or even isolated.",
    "wrong": {
     "A": "This describes an intermediate. A species in a minimum is stable against small displacements, which is exactly what the top of a barrier is not.",
-    "B": "The enzyme-substrate complex is a genuine intermediate that sits in a well before the barrier, and the enzyme's acceleration comes from binding the transition state better than it binds this complex.",
-    "C": "Energy drawn from the Boltzmann distribution is what lets a molecule reach the transition state; the transition state is the arrangement reached, not the molecule that reaches it."
+    "C": "Energy drawn from the Boltzmann distribution is what lets a molecule reach the transition state; the transition state is the arrangement reached, not the molecule that reaches it.",
+    "D": "The enzyme-substrate complex is a genuine intermediate that sits in a well before the barrier, and the enzyme's acceleration comes from binding the transition state better than it binds this complex."
    },
    "category": "5E",
    "skill": "skill-1",
@@ -1066,16 +1066,16 @@
    "stem": "Why can the enthalpy change of a reaction that cannot be run in a calorimeter be obtained from combustion data?",
    "choices": {
     "A": "Because combustion goes to completion, and reactions that go to completion have equal enthalpy changes.",
-    "B": "Because the enthalpy change of any reaction is the sum of the bond enthalpies of the products formed.",
+    "B": "Because enthalpy is a state function, so the change between two states does not depend on the route taken.",
     "C": "Because oxygen appears in both combustion reactions and cancels, which makes the other terms equal.",
-    "D": "Because enthalpy is a state function, so the change between two states does not depend on the route taken."
+    "D": "Because the enthalpy change of any reaction is the sum of the bond enthalpies of the products formed."
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Enthalpy depends only on the state of the system, so the change between a given set of reactants and a given set of products is fixed no matter which path connects them. One may therefore invent a path that is measurable, here burning everything down to carbon dioxide and water, and add the steps along it. That is Hess's law, and it is why a table of combustion enthalpies can answer questions about reactions nobody has ever run cleanly.",
    "wrong": {
     "A": "Going to completion makes a reaction easy to measure but says nothing about how large its enthalpy change is; the four values in Table 1 are all complete combustions and all different.",
-    "B": "Bond enthalpies of the products alone give no answer: the bonds broken in the reactants must be counted too, and even then the result is an estimate rather than the measured value.",
-    "C": "Oxygen does appear on both sides of the cycle, but writing the same reagent twice is bookkeeping. What licenses the subtraction is that enthalpy is path-independent."
+    "C": "Oxygen does appear on both sides of the cycle, but writing the same reagent twice is bookkeeping. What licenses the subtraction is that enthalpy is path-independent.",
+    "D": "Bond enthalpies of the products alone give no answer: the bonds broken in the reactants must be counted too, and even then the result is an estimate rather than the measured value."
    },
    "category": "5E",
    "skill": "skill-1",
@@ -1242,16 +1242,16 @@
    "stem": "A compound contains both a ketone and a methyl ester. It is stirred with NaBH\u2084 in methanol at 0 \u00b0C. What is the expected product?",
    "choices": {
     "A": "the alcohol from the ester, with the ketone unchanged",
-    "B": "the alcohol from the ketone, with the ester unchanged",
+    "B": "an aldehyde from the ester, with the ketone unchanged",
     "C": "alcohols at both of the carbonyl groups",
-    "D": "an aldehyde from the ester, with the ketone unchanged"
+    "D": "the alcohol from the ketone, with the ester unchanged"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Borohydride is a mild hydride donor and reduces the more electrophilic carbonyl only. A ketone carbonyl has nothing donating electron density into it, while an ester carbonyl is fed by the lone pair of its alkoxy oxygen and is correspondingly less electrophilic. So the ketone becomes a secondary alcohol and the ester is recovered untouched; reducing the ester as well would need LiAlH\u2084.",
    "wrong": {
     "A": "This reverses the reactivity. The ester is the less electrophilic of the two carbonyl groups, so it is the one borohydride leaves alone.",
     "C": "Reducing both would require LiAlH\u2084, whose aluminium-hydrogen bonds give up hydride far more readily than the boron-hydrogen bonds of NaBH\u2084.",
-    "D": "An aldehyde would mean stopping half way through the reduction of the ester, which hydride reagents do not do: the tetrahedral intermediate collapses and is reduced again."
+    "B": "An aldehyde would mean stopping half way through the reduction of the ester, which hydride reagents do not do: the tetrahedral intermediate collapses and is reduced again."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1329,17 +1329,17 @@
    "passageId": null,
    "stem": "For an elementary step whose enthalpy change is positive, which statement is correct?",
    "choices": {
-    "A": "The activation energy of the forward step is equal to the enthalpy change of the step.",
+    "A": "The activation energy of the reverse step is smaller than that of the forward step.",
     "B": "The transition state lies lower in energy than the products of the step.",
-    "C": "The activation energy of the reverse step is smaller than that of the forward step.",
+    "C": "The activation energy of the forward step is equal to the enthalpy change of the step.",
     "D": "The forward and reverse steps have equal activation energies, since they share one transition state."
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Both directions climb to the same transition state, but they start from different levels. In an endothermic step the products lie above the reactants, so the climb from the product side is the shorter of the two: the reverse activation energy is the forward one minus the enthalpy change. This is why warming an endothermic reaction speeds the forward direction more than the reverse and shifts the equilibrium forward.",
    "wrong": {
-    "A": "The forward activation energy is the enthalpy change plus the reverse activation energy, so the two are equal only in the limiting case where the reverse step has no barrier at all.",
     "B": "A transition state is a maximum along the path, so it lies above both the reactants and the products of its own step.",
-    "D": "The two directions share a transition state but not a starting level, and it is the difference between level and summit that defines an activation energy."
+    "D": "The two directions share a transition state but not a starting level, and it is the difference between level and summit that defines an activation energy.",
+    "C": "The forward activation energy is the enthalpy change plus the reverse activation energy, so the two are equal only in the limiting case where the reverse step has no barrier at all."
    },
    "category": "5E",
    "skill": "skill-1",
@@ -1395,17 +1395,17 @@
    "passageId": null,
    "stem": "A natural product boils at 230 \u00b0C at atmospheric pressure but decomposes above 150 \u00b0C. Which approach to purifying it by distillation is best justified?",
    "choices": {
-    "A": "Distil under reduced pressure, which lowers the temperature at which the liquid boils.",
+    "A": "Fit a longer fractionating column, which lowers the temperature the liquid has to reach to boil.",
     "B": "Distil at atmospheric pressure with strong heating, so that less time is spent above 150 \u00b0C.",
     "C": "Add a higher-boiling solvent, so that the mixture distils at a steadier temperature throughout.",
-    "D": "Fit a longer fractionating column, which lowers the temperature the liquid has to reach to boil."
+    "D": "Distil under reduced pressure, which lowers the temperature at which the liquid boils."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "A liquid boils when its vapour pressure equals the pressure above it, so lowering that pressure lowers the boiling temperature. Pumping the apparatus down to a few tens of torr brings a compound that boils at 230 \u00b0C under one atmosphere comfortably below 150 \u00b0C, and the distillation then runs without decomposition. This is standard practice for thermally fragile natural products.",
    "wrong": {
     "B": "Faster heating does not lower the temperature reached, and the compound decomposes above 150 \u00b0C, so even brief exposure to 230 \u00b0C destroys material.",
     "C": "A higher-boiling solvent raises the temperature of the mixture rather than lowering it, and adds a second component to be separated afterwards.",
-    "D": "A column improves the separation between components of similar volatility. It does not change the boiling temperature, which is fixed by vapour pressure and applied pressure."
+    "A": "A column improves the separation between components of similar volatility. It does not change the boiling temperature, which is fixed by vapour pressure and applied pressure."
    },
    "category": "5C",
    "skill": "skill-3",
@@ -1417,17 +1417,17 @@
    "passageId": null,
    "stem": "A dye absorbs at 494 nm because a photon of that energy lifts an electron from the highest occupied to the lowest unoccupied molecular orbital of its conjugated system. Which change would move the absorption to a longer wavelength?",
    "choices": {
-    "A": "Breaking one double bond of the conjugated system, which shortens the delocalised region.",
-    "B": "Extending the conjugated system, which narrows the gap between the two orbitals involved.",
+    "A": "Extending the conjugated system, which narrows the gap between the two orbitals involved.",
+    "B": "Breaking one double bond of the conjugated system, which shortens the delocalised region.",
     "C": "Adding a withdrawing group well away from the conjugated system, which lowers both orbitals alike.",
     "D": "Cooling the solution, which leaves the molecule less vibrational energy to contribute to the jump."
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "A longer wavelength means a smaller photon energy, so the question is how to narrow the gap between the two orbitals. Spreading the electrons over more atoms lowers the unoccupied orbital and raises the occupied one, which is why a longer conjugated chain absorbs further towards the red; it is the reason the long polyene of a carotene is orange while a single alkene absorbs in the ultraviolet.",
    "wrong": {
-    "A": "Shortening the conjugation widens the gap, so the absorption moves to a shorter wavelength rather than a longer one.",
     "C": "A group remote from the conjugated system that lowers both orbitals by the same amount leaves the gap, and so the wavelength absorbed, as it was.",
-    "D": "Cooling sharpens the band and alters its shape, but the position of the maximum is set by the electronic gap, which the temperature does not change."
+    "D": "Cooling sharpens the band and alters its shape, but the position of the maximum is set by the electronic gap, which the temperature does not change.",
+    "B": "Shortening the conjugation widens the gap, so the absorption moves to a shorter wavelength rather than a longer one."
    },
    "category": "4E",
    "skill": "skill-1",
@@ -1439,17 +1439,17 @@
    "passageId": null,
    "stem": "Four liquids are compared at 25 \u00b0C. Which has the lowest vapour pressure?",
    "choices": {
-    "A": "glycerol, which carries three hydroxyl groups on three carbons",
+    "A": "pentane, whose molecules attract only through dispersion",
     "B": "ethanol, which carries one hydroxyl group on two carbons",
     "C": "diethyl ether, whose oxygen carries no hydrogen of its own",
-    "D": "pentane, whose molecules attract only through dispersion"
+    "D": "glycerol, which carries three hydroxyl groups on three carbons"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Vapour pressure measures how readily molecules leave the liquid, so the liquid whose molecules are held most firmly has the lowest. Glycerol offers three hydroxyl groups per small molecule, so each molecule is tied into a network of several hydrogen bonds at once and must break all of them to escape. Its vapour pressure at 25 \u00b0C is a small fraction of a torr, while the other three are measured in tens or hundreds.",
    "wrong": {
     "B": "Ethanol hydrogen bonds, but through one hydroxyl group rather than three, and its vapour pressure at 25 \u00b0C is about 59 torr.",
     "C": "An ether oxygen can accept a hydrogen bond but has no hydrogen to donate, so ether molecules do not hydrogen bond to each other and the liquid is among the most volatile here.",
-    "D": "Dispersion forces between pentane molecules are the weakest attractions on the list, which makes its vapour pressure one of the highest rather than the lowest."
+    "A": "Dispersion forces between pentane molecules are the weakest attractions on the list, which makes its vapour pressure one of the highest rather than the lowest."
    },
    "category": "5B",
    "skill": "skill-1",

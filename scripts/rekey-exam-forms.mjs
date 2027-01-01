@@ -30,8 +30,10 @@
  *
  * Usage: node scripts/rekey-exam-forms.mjs [--write]
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { fixedOrderReason } from "../lib/exams/choice-order.mjs";
+import { serialise } from "./write-exam-json.mjs";
 
 const ROOT = join(import.meta.dirname, "..", "lib", "exams", "content");
 const FORMS = ["fl1", "fl2", "fl3", "fl4", "fl5"];
@@ -48,18 +50,36 @@ function rng(seed) {
   };
 }
 
-const NUMERIC = /^-?\d[\d,]*\.?\d*/;
-
-/** Why a question's choices cannot be reordered, or null if they can. */
-function fixedOrder(choices) {
-  const values = LETTERS.map(letter => (choices[letter] ?? "").trim());
-  const numbers = values.map(value => NUMERIC.exec(value));
-  if (numbers.every(Boolean) && new Set(numbers.map(match => match[0])).size === 4) return "numeric";
-  if (values.some(value => /^(I{1,3}|IV)\b/.test(value))) return "roman";
-  const labelled = values.filter(value => /^(Group|Condition|Subject|Sample|Patient|Strain|Culture|Line)\s/.test(value));
-  if (labelled.length >= 3) return "labelled";
-  return null;
+/**
+ * Which questions an arithmetic verifier pins to a slot.
+ *
+ * Several verifiers assert that the choice in a named slot equals a particular
+ * wrong computation — `choice("bb5-p1-q3", "B")` is the distractor that divides
+ * the wrong way round. Permuting such a question moves that text to another
+ * slot and the verifier fails, which is exactly how the first attempt at this
+ * broke three of them.
+ *
+ * Read out of the verifiers themselves rather than listed by hand, so a new
+ * pin added later is respected without anyone remembering to come back here.
+ * Measured against the current suite this holds 39 questions of 1,150.
+ */
+function pinnedBySlot() {
+  const dir = import.meta.dirname;
+  const pinned = new Set();
+  for (const file of readdirSync(dir).filter(name => /^verify-exam-arithmetic.*\.py$/.test(name))) {
+    const source = readFileSync(join(dir, file), "utf8");
+    // Any line that names a question and a letter together pins that slot.
+    // Three separate forms of it have turned up — choice("id", "B"), a model()
+    // assertion on ["correct"], and the clash guard's allowlist of
+    // (id, letter, figure) triples — so match the shape rather than the idiom.
+    for (const line of source.split("\n")) {
+      if (!/["']([A-D])["']/.test(line)) continue;
+      for (const match of line.matchAll(/["']([a-z]+\d*-p\d+-q\d+)["']/g)) pinned.add(match[1]);
+    }
+  }
+  return pinned;
 }
+const PINNED = pinnedBySlot();
 
 /**
  * A question that names a letter in its own prose cannot be permuted either:
@@ -94,18 +114,36 @@ for (const form of FORMS) {
     const used = { A: 0, B: 0, C: 0, D: 0 };
     const recent = [];
 
-    for (const question of data.questions) {
-      const reason = fixedOrder(question.choices) ?? (namesALetter(question) ? "names a letter" : null);
+    const why = question => fixedOrderReason(question.choices)
+      ?? (namesALetter(question) ? "names a letter" : null)
+      ?? (PINNED.has(question.id) ? "pinned by a verifier" : null);
+
+    /**
+     * The keys of the questions ahead that cannot move.
+     *
+     * Banning a third letter in a row is not enough on its own: a permutable
+     * question can be given a letter that only becomes a run of three once the
+     * held question after it contributes its own, unmovable key. The first
+     * run of this script did exactly that and failed the run-length check, so
+     * the planner now looks at what is coming before it commits.
+     */
+    const heldAhead = data.questions.map(q => (why(q) ? q.correct : null));
+
+    data.questions.forEach((question, position) => {
+      const reason = why(question);
       if (reason) {
         held += 1;
         reasons[reason] = (reasons[reason] ?? 0) + 1;
         used[question.correct] += 1;
         recent.push(question.correct);
-        continue;
+        return;
       }
 
-      const banned = recent.length >= 2 && recent.at(-1) === recent.at(-2) ? recent.at(-1) : null;
-      const allowed = LETTERS.filter(letter => letter !== banned);
+      const wouldRun = letter =>
+        (recent.at(-1) === letter && recent.at(-2) === letter) ||
+        (recent.at(-1) === letter && heldAhead[position + 1] === letter) ||
+        (heldAhead[position + 1] === letter && heldAhead[position + 2] === letter);
+      const allowed = LETTERS.filter(letter => !wouldRun(letter));
       const fewest = Math.min(...allowed.map(letter => used[letter]));
       const candidates = allowed.filter(letter => used[letter] === fewest);
       const target = candidates[Math.floor(random() * candidates.length)];
@@ -127,9 +165,9 @@ for (const form of FORMS) {
       }
       used[target] += 1;
       recent.push(target);
-    }
+    });
 
-    if (write) writeFileSync(path, `${JSON.stringify(data, null, 1)}\n`);
+    if (write) writeFileSync(path, serialise(data));
   }
 }
 

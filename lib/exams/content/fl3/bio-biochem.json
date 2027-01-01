@@ -169,17 +169,17 @@
    "passageId": "bb3-p1",
    "stem": "Taking all six preparations together, which statement about the relation between the measurements in Table 1 and glucose output is best supported?",
    "choices": {
-    "A": "Cyclic AMP content predicts glucose output in every one of the six preparations",
+    "A": "Glucose output tracks the share of phosphorylase in the a form more closely",
     "B": "Glucose output is directly proportional to cyclic AMP content across the six",
     "C": "The two measurements rank the six preparations in exactly the same order",
-    "D": "Glucose output tracks the share of phosphorylase in the a form more closely"
+    "D": "Cyclic AMP content predicts glucose output in every one of the six preparations"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Ranked by the share of phosphorylase in the a form, the six preparations run 8, 14, 15, 18, 40 and 75, and their glucose outputs run 0.2, 0.5, 0.5, 0.6, 1.0 and 2.0, which never fall out of order. Cyclic AMP does not behave that way: the preparation with the protein kinase A inhibitor holds 1800 pmol/g, as much as glucagon alone, yet releases only 0.6 micromol/min per gram.",
    "wrong": {
-    "A": "The preparation given glucagon with the protein kinase A inhibitor holds as much cyclic AMP as glucagon alone and releases less than a third as much glucose, so cyclic AMP does not predict output there.",
     "B": "Proportionality fails: the control releases 0.5 micromol/min per gram at 300 pmol/g of cyclic AMP, while glucagon plus insulin releases twice as much at three times that cyclic AMP.",
-    "C": "The two orders differ, because the inhibitor preparation sits near the top on cyclic AMP and near the bottom on glucose output."
+    "C": "The two orders differ, because the inhibitor preparation sits near the top on cyclic AMP and near the bottom on glucose output.",
+    "D": "The preparation given glucagon with the protein kinase A inhibitor holds as much cyclic AMP as glucagon alone and releases less than a third as much glucose, so cyclic AMP does not predict output there."
    },
    "category": "1D",
    "skill": "skill-4",
@@ -192,16 +192,16 @@
    "stem": "Each of the following steps is required if glucagon is to raise the output of free glucose from this liver EXCEPT:",
    "choices": {
     "A": "activation of protein kinase A by the cyclic AMP that the receptor's G protein raises",
-    "B": "phosphorylation of glycogen phosphorylase b to the a form by phosphorylase kinase",
-    "C": "entry of glucose 6-phosphate into the mitochondrial matrix before the phosphate is lost",
+    "B": "entry of glucose 6-phosphate into the mitochondrial matrix before the phosphate is lost",
+    "C": "phosphorylation of glycogen phosphorylase b to the a form by phosphorylase kinase",
     "D": "removal of the phosphate from glucose 6-phosphate by glucose 6-phosphatase"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Glucose 6-phosphatase sits in the membrane of the endoplasmic reticulum, and the glucose 6-phosphate released from glycogen is carried into that compartment, not into the mitochondrion. Nothing in the route from receptor to free glucose requires the mitochondrial matrix, so this is the step that is not needed.",
    "wrong": {
     "A": "The inhibitor preparation shows this step is required: cyclic AMP stays at 1800 pmol/g, yet blocking the kinase holds phosphorylase a at 18% and output at 0.6 micromol/min per gram.",
-    "B": "Phosphorylase in the a form is the active form that cleaves glycogen, and its share rises from 15% to 75% in the preparation that releases the most glucose.",
-    "D": "Glucose 6-phosphate cannot cross the plasma membrane, so without this step the carbon freed from glycogen would stay inside the hepatocyte."
+    "D": "Glucose 6-phosphate cannot cross the plasma membrane, so without this step the carbon freed from glycogen would stay inside the hepatocyte.",
+    "C": "Phosphorylase in the a form is the active form that cleaves glycogen, and its share rises from 15% to 75% in the preparation that releases the most glucose."
    },
    "category": "1D",
    "skill": "skill-1",
@@ -301,17 +301,17 @@
    "passageId": "bb3-p2",
    "stem": "The investigators argue that the rise in valine misincorporation in the editing-site mutant is not caused by a change in how the mutant handles isoleucine. Which figure in Table 1 is the control for that argument?",
    "choices": {
-    "A": "Valine activation, which is 1.0 \u00d7 10\u00b3 M\u207b\u00b9 s\u207b\u00b9 in both forms",
+    "A": "Isoleucine activation, which is 2.0 \u00d7 10\u2075 M\u207b\u00b9 s\u207b\u00b9 in both forms",
     "B": "Valyl-tRNA hydrolysis, which falls from 98% to none in the mutant",
-    "C": "Isoleucine activation, which is 2.0 \u00d7 10\u2075 M\u207b\u00b9 s\u207b\u00b9 in both forms",
+    "C": "Valine activation, which is 1.0 \u00d7 10\u00b3 M\u207b\u00b9 s\u207b\u00b9 in both forms",
     "D": "The error itself, which rises from 0.10 to 5.0 valines per 1000"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "If the mutant charged isoleucine more slowly, valine would reach the protein more often without the editing site having changed at all. Showing that isoleucine activation is unchanged at 2.0 \u00d7 10\u2075 M\u207b\u00b9 s\u207b\u00b9 rules that alternative out and leaves the loss of editing as the only difference between the two forms.",
    "wrong": {
-    "A": "An unchanged valine figure says nothing about isoleucine, and it is the handling of isoleucine that the alternative explanation turns on.",
     "B": "This is the change being tested rather than a control on it; by itself it cannot show that nothing else about the enzyme differs.",
-    "D": "This is the result the argument sets out to explain, so it cannot also serve as the control that rules out a rival explanation."
+    "D": "This is the result the argument sets out to explain, so it cannot also serve as the control that rules out a rival explanation.",
+    "C": "An unchanged valine figure says nothing about isoleucine, and it is the handling of isoleucine that the alternative explanation turns on."
    },
    "category": "1B",
    "skill": "skill-3",
@@ -367,17 +367,17 @@
    "passageId": "bb3-p3",
    "stem": "In this signalling system, where does the phosphoryl group that reaches CheY come from, and by what intermediate?",
    "choices": {
-    "A": "From ATP, by way of a phosphohistidine on CheA",
+    "A": "From ATP, by way of a phosphotyrosine on CheZ",
     "B": "From GTP, by way of a phosphoserine on CheA",
-    "C": "From ATP, by way of a phosphotyrosine on CheZ",
+    "C": "From ATP, by way of a phosphohistidine on CheA",
     "D": "From acetyl phosphate, passed straight to CheR"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "CheA is a histidine kinase: it uses ATP to phosphorylate one of its own histidine residues, and that phosphohistidine is the donor from which the group is handed to an aspartate of CheY. The nucleotide is ATP and the intermediate sits on the kinase itself.",
    "wrong": {
     "B": "The nucleotide is ATP, not GTP, and the residue phosphorylated on the kinase is a histidine; serine phosphorylation belongs to a different class of kinase.",
-    "C": "CheZ removes the phosphoryl group from CheY rather than carrying it, and no tyrosine is involved anywhere in this route.",
-    "D": "CheR adds methyl groups to the receptor and takes no part in phosphoryl transfer to CheY."
+    "D": "CheR adds methyl groups to the receptor and takes no part in phosphoryl transfer to CheY.",
+    "A": "CheZ removes the phosphoryl group from CheY rather than carrying it, and no tyrosine is involved anywhere in this route."
    },
    "category": "2B",
    "skill": "skill-1",
@@ -455,17 +455,17 @@
    "passageId": "bb3-p3",
    "stem": "Phosphorylating an aspartate gives an acyl phosphate, which is far less stable than the phosphate ester formed on a serine. Which feature of chemotaxis does that instability best explain?",
    "choices": {
-    "A": "The receptor must be methylated before the kinase can act on it at all",
+    "A": "The motor signal decays in under a second, so the cell tracks change as it swims",
     "B": "The kinase has to use ATP rather than GTP as its phosphoryl donor",
-    "C": "The motor signal decays in under a second, so the cell tracks change as it swims",
+    "C": "The receptor must be methylated before the kinase can act on it at all",
     "D": "Phospho-CheY has to be destroyed by a protease after each tumble it causes"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "A labile acyl phosphate means phospho-CheY has a short lifetime, so the level at the motor reflects what the kinase is doing now rather than what it did a minute ago. That is what allows a cell swimming through a gradient to turn its runs on and off second by second.",
    "wrong": {
-    "A": "Methylation sets how active the kinase is in a given background of attractant; it is not a requirement for any phosphoryl transfer to occur.",
     "B": "The choice of nucleotide is a property of the kinase site and has no bearing on how long the phosphorylated aspartate survives.",
-    "D": "No protease is needed: the point of the labile linkage is that hydrolysis, helped by CheZ, resets the protein without destroying it."
+    "D": "No protease is needed: the point of the labile linkage is that hydrolysis, helped by CheZ, resets the protein without destroying it.",
+    "C": "Methylation sets how active the kinase is in a given background of attractant; it is not a requirement for any phosphoryl transfer to occur."
    },
    "category": "1A",
    "skill": "skill-2",
@@ -565,17 +565,17 @@
    "passageId": "bb3-p4",
    "stem": "The cotransporter of the thick ascending limb carries one sodium ion, one potassium ion and two chloride ions in the same direction. Which statement about its energetics is best supported?",
    "choices": {
-    "A": "The transfer is electroneutral and is driven by the sodium gradient rather than by ATP",
+    "A": "The transporter hydrolyses one ATP for each sodium ion it brings into the cell",
     "B": "The transfer carries net positive charge inward and so depends on the membrane potential",
-    "C": "The transporter hydrolyses one ATP for each sodium ion it brings into the cell",
+    "C": "The transfer is electroneutral and is driven by the sodium gradient rather than by ATP",
     "D": "The transfer moves each of the four ions down its own concentration gradient"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "One sodium and one potassium ion carry two positive charges and two chloride ions carry two negative, so the net charge moved is zero and the membrane potential neither helps nor hinders. The energy comes from the inward sodium gradient, which the sodium-potassium ATPase maintains at the basolateral membrane by hydrolysing ATP there.",
    "wrong": {
     "B": "The charges cancel: two positive ions against two negative ones leaves no net charge transferred, so the potential across the membrane does not enter the energetics.",
-    "C": "The cotransporter is not an ATPase; the ATP is spent at the basolateral pump that keeps the sodium gradient, which is a separate protein.",
-    "D": "Luminal potassium is low in this segment, so potassium enters against its own gradient, carried along by the sodium that moves down its gradient."
+    "D": "Luminal potassium is low in this segment, so potassium enters against its own gradient, carried along by the sodium that moves down its gradient.",
+    "A": "The cotransporter is not an ATPase; the ATP is spent at the basolateral pump that keeps the sodium gradient, which is a separate protein."
    },
    "category": "2A",
    "skill": "skill-2",
@@ -676,16 +676,16 @@
    "stem": "Which line shows that cytochrome c reaches the cytosol even when the initiator caspase of the intrinsic route is missing?",
    "choices": {
     "A": "The Bcl-2 overexpressing line",
-    "B": "The caspase-9 knockout line",
+    "B": "The caspase-3 knockout line",
     "C": "The caspase-8 knockout line",
-    "D": "The caspase-3 knockout line"
+    "D": "The caspase-9 knockout line"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Caspase-9 is the initiator the intrinsic route uses. Its knockout still shows 80 arbitrary units of cytosolic cytochrome c after DNA damage, close to the parental 85, while apoptosis falls to 10%. Release therefore happens upstream of that caspase and does not depend on it.",
    "wrong": {
     "A": "This line releases almost no cytochrome c, 6 units against 85, which places Bcl-2 upstream of release rather than showing release without the initiator caspase.",
     "C": "Caspase-8 is the initiator of the extrinsic route, and this line still dies after DNA damage at 68%, so it says nothing about the intrinsic initiator.",
-    "D": "Caspase-3 is the executioner shared by both routes rather than the initiator of the intrinsic one, so this line cannot place release relative to caspase-9."
+    "B": "Caspase-3 is the executioner shared by both routes rather than the initiator of the intrinsic one, so this line cannot place release relative to caspase-9."
    },
    "category": "2C",
    "skill": "skill-2",
@@ -743,15 +743,15 @@
    "choices": {
     "A": "Caspase-9 can activate other procaspase-9 molecules in the cytosol with no scaffold",
     "B": "Caspase-3 must bind cytochrome c before it can cleave any of its own substrates",
-    "C": "Both enzymes lose their activity as soon as the apoptosome comes apart again",
-    "D": "Caspase-3 stays active once cleaved, while caspase-9 needs the scaffold intact"
+    "C": "Caspase-3 stays active once cleaved, while caspase-9 needs the scaffold intact",
+    "D": "Both enzymes lose their activity as soon as the apoptosome comes apart again"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "A cleaved peptide bond cannot be restored, so once procaspase-3 has been cut the enzyme is active and stays active. Caspase-9 activity instead depends on the dimer the apoptosome holds together, so it falls away if the scaffold disperses. That asymmetry is what makes the executioner step the point of no return.",
    "wrong": {
     "A": "Caspase-9 needs the apoptosome to dimerise, so it cannot activate further molecules of itself free in the cytosol.",
     "B": "Cytochrome c binds Apaf-1, not caspase-3; the executioner is activated by cleavage and never sees cytochrome c.",
-    "C": "Caspase-3 has already been cleaved by the time the scaffold matters, so its activity survives the apoptosome coming apart."
+    "D": "Caspase-3 has already been cleaved by the time the scaffold matters, so its activity survives the apoptosome coming apart."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -786,16 +786,16 @@
    "stem": "Why was a culture given the catalytically inactive version of TERT included in the design?",
    "choices": {
     "A": "To confirm that the untreated fibroblasts make no telomerase of their own",
-    "B": "To show that escape from the limit needs catalysis and not just the protein",
-    "C": "To provide a culture whose telomeres neither shorten nor lengthen with division",
+    "B": "To provide a culture whose telomeres neither shorten nor lengthen with division",
+    "C": "To show that escape from the limit needs catalysis and not just the protein",
     "D": "To measure how much telomerase protein each of the three cultures contains"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The inactive version is present at the same level and still assembles with the telomerase RNA, so it supplies everything the active protein does except the chemistry. Its telomeres shorten exactly as the untreated culture's do, 6.6 kb then 5.2 kb, and it stops at 50 doublings, which shows the rescue in the TERT culture came from catalysis rather than from the protein being there.",
    "wrong": {
     "A": "That claim rests on the untreated culture itself, whose telomeres shorten at 70 base pairs per doubling; a third culture adds nothing to it.",
-    "C": "Its telomeres do shorten, following the untreated culture at every measurement, so it provides no such culture.",
-    "D": "The amount of protein was measured separately and found equal in the two transfected cultures; this culture was not needed for that."
+    "D": "The amount of protein was measured separately and found equal in the two transfected cultures; this culture was not needed for that.",
+    "B": "Its telomeres do shorten, following the untreated culture at every measurement, so it provides no such culture."
    },
    "category": "1B",
    "skill": "skill-3",
@@ -807,17 +807,17 @@
    "passageId": "bb3-p7",
    "stem": "A rare cell that reaches the critical telomere length and escapes the arrest is found to carry chromosomes fused end to end. What accounts for those fusions?",
    "choices": {
-    "A": "An uncapped end is read as a double-strand break and joined to another end",
-    "B": "Telomerase joins two ends together once its RNA template has run out",
+    "A": "Telomerase joins two ends together once its RNA template has run out",
+    "B": "An uncapped end is read as a double-strand break and joined to another end",
     "C": "The shortened repeats pair with one another and are resolved by crossing over",
     "D": "Loss of the repeats removes the centromere, leaving the ends unattached"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "The repeats are what the capping proteins bind, and the cap is what tells the cell that an end is an end. Once too few repeats remain, the damage machinery sees the same structure it sees at a break and ligates it to whatever other end it can find, which joins two chromosomes together.",
    "wrong": {
-    "B": "These cells express no telomerase, and the enzyme in any case extends a single end rather than joining two.",
     "C": "Crossing over between homologues exchanges segments without fusing chromosomes end to end, and it requires the machinery of meiosis.",
-    "D": "The centromere lies far from the ends and is not lost when the repeats shorten; the fused chromosomes still have centromeres, which is why they are pulled apart and broken in mitosis."
+    "D": "The centromere lies far from the ends and is not lost when the repeats shorten; the fused chromosomes still have centromeres, which is why they are pulled apart and broken in mitosis.",
+    "A": "These cells express no telomerase, and the enzyme in any case extends a single end rather than joining two."
    },
    "category": "1C",
    "skill": "skill-2",
@@ -873,17 +873,17 @@
    "passageId": "bb3-p8",
    "stem": "Glucagon lowered fructose 2,6-bisphosphate from 20 to 1 nmol/g. Which change in the bifunctional protein produces that fall?",
    "choices": {
-    "A": "Phosphorylation by protein kinase A switches its kinase domain off and its phosphatase domain on",
-    "B": "Phosphorylation by protein kinase A switches its kinase domain on and its phosphatase domain off",
+    "A": "Phosphorylation by protein kinase A switches its kinase domain on and its phosphatase domain off",
+    "B": "Phosphorylation by protein kinase A switches its kinase domain off and its phosphatase domain on",
     "C": "Dephosphorylation by a phosphatase switches its kinase domain off and its phosphatase domain on",
     "D": "Protein kinase A cleaves the protein so that only its phosphatase domain survives"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Glucagon raises cyclic AMP and so activates protein kinase A, which phosphorylates the bifunctional protein. That single modification turns the synthesising domain off and the degrading domain on, so the pool of fructose 2,6-bisphosphate collapses and the gluconeogenic enzyme is released from inhibition.",
    "wrong": {
-    "B": "This has the two domains the wrong way round: if phosphorylation activated the kinase domain, glucagon would raise fructose 2,6-bisphosphate rather than lower it.",
     "C": "Glucagon acts by adding a phosphate, not by removing one; dephosphorylation is what insulin favours, and it raises fructose 2,6-bisphosphate.",
-    "D": "Protein kinase A transfers a phosphoryl group and is not a protease, and the fall reverses when the hormone is withdrawn, which cleavage could not allow."
+    "D": "Protein kinase A transfers a phosphoryl group and is not a protease, and the fall reverses when the hormone is withdrawn, which cleavage could not allow.",
+    "A": "This has the two domains the wrong way round: if phosphorylation activated the kinase domain, glucagon would raise fructose 2,6-bisphosphate rather than lower it."
    },
    "category": "1D",
    "skill": "skill-2",
@@ -895,17 +895,17 @@
    "passageId": "bb3-p8",
    "stem": "Building one glucose from two molecules of pyruvate costs six high-energy phosphate bonds. In the line with the insensitive phosphofructokinase-1, what is the total cost of each glucose at the fluxes measured?",
    "choices": {
-    "A": "6 high-energy phosphate bonds",
+    "A": "10 high-energy phosphate bonds",
     "B": "7 high-energy phosphate bonds",
     "C": "8 high-energy phosphate bonds",
-    "D": "10 high-energy phosphate bonds"
+    "D": "6 high-energy phosphate bonds"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The route itself costs six bonds per glucose. Cycling at this step adds 2.0 micromol of ATP per minute per gram for 0.5 micromol of glucose, which is four more per glucose. Six plus four is 10, so the futile cycle raises the price of a glucose by about two thirds.",
    "wrong": {
-    "A": "This ignores the cycling altogether, which the table shows is consuming four times as much ATP per minute as the net glucose formed.",
     "B": "This adds one ATP for a single turn of the pair instead of the number of turns that occur for each glucose formed.",
-    "C": "This adds the cycling rate of 2.0 micromol per minute directly to the six, without dividing it by the 0.5 micromol of glucose formed in the same minute."
+    "C": "This adds the cycling rate of 2.0 micromol per minute directly to the six, without dividing it by the 0.5 micromol of glucose formed in the same minute.",
+    "D": "This ignores the cycling altogether, which the table shows is consuming four times as much ATP per minute as the net glucose formed."
    },
    "category": "1D",
    "skill": "skill-2",
@@ -918,16 +918,16 @@
    "stem": "Each of the following is a reason for a cell to hold two opposed reactions under reciprocal control EXCEPT:",
    "choices": {
     "A": "it keeps ATP from being hydrolysed with no net chemical change to show for it",
-    "B": "it brings the two reactions to the same equilibrium constant as each other",
+    "B": "it stops the two steps from cancelling each other out within one cell",
     "C": "it lets the direction of net flux be set by the needs of the whole animal",
-    "D": "it stops the two steps from cancelling each other out within one cell"
+    "D": "it brings the two reactions to the same equilibrium constant as each other"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "An equilibrium constant is fixed by the free energy change of the reaction and cannot be altered by regulation; a cell changes flux, not equilibrium. The other three are the reasons reciprocal control exists, and the last row of the table shows what happens without it.",
    "wrong": {
     "A": "This is a genuine reason: the line with the insensitive enzyme spends 2.0 micromol of ATP per minute per gram on turns of the pair that change nothing.",
     "C": "This is a genuine reason: glucagon lowers fructose 2,6-bisphosphate and so turns the step from net glycolysis to net glucose formation when the animal needs blood glucose.",
-    "D": "This is a genuine reason: in the fed state the step runs at 2.0 one way and 0.2 the other, so most of the flux survives rather than cancelling."
+    "B": "This is a genuine reason: in the fed state the step runs at 2.0 one way and 0.2 the other, so most of the flux survives rather than cancelling."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -940,16 +940,16 @@
    "stem": "The proteasome inhibitor cut the CD8 response to 60 pg/mL while leaving the CD4 response at 800 pg/mL. What does that contrast show?",
    "choices": {
     "A": "Class I molecules are themselves destroyed by the proteasome before reaching the surface",
-    "B": "Class I peptides come from cytosolic proteolysis and class II peptides from endosomal proteases",
-    "C": "The proteasome is needed to remove the invariant chain from a class II molecule",
+    "B": "The proteasome is needed to remove the invariant chain from a class II molecule",
+    "C": "Class I peptides come from cytosolic proteolysis and class II peptides from endosomal proteases",
     "D": "CD8 T cells require proteasome activity of their own in order to respond at all"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Blocking the cytosolic protease stops the peptides that class I needs, so the CD8 response collapses from 900 to 60 pg/mL. The CD4 response barely moves, 850 to 800, because the peptides it depends on are cut by acid proteases in the endosome from material taken in from outside, which the inhibitor does not touch.",
    "wrong": {
     "A": "The passage states that the number of class I molecules at the surface did not change during the assay, so the loss of response is about peptide supply.",
-    "C": "The invariant chain is removed by acid proteases in the endosome, which is why chloroquine and not the proteasome inhibitor abolishes the CD4 response.",
-    "D": "The T cell clones were added after the drug treatment of the presenting cells, and the CD4 clone responded normally in the same experiment."
+    "D": "The T cell clones were added after the drug treatment of the presenting cells, and the CD4 clone responded normally in the same experiment.",
+    "B": "The invariant chain is removed by acid proteases in the endosome, which is why chloroquine and not the proteasome inhibitor abolishes the CD4 response."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -962,16 +962,16 @@
    "stem": "Brefeldin A lowered both responses, while chloroquine lowered only the CD4 response. What does the brefeldin A result establish?",
    "choices": {
     "A": "Both kinds of peptide are generated inside the Golgi apparatus itself",
-    "B": "Both responses depend on the inside of the endosome being acidic",
-    "C": "Both classes of MHC molecule must leave the reticulum through the Golgi",
+    "B": "Both classes of MHC molecule must leave the reticulum through the Golgi",
+    "C": "Both responses depend on the inside of the endosome being acidic",
     "D": "Both T cell clones need a cytokine secreted from their own Golgi"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Brefeldin A blocks export from the endoplasmic reticulum to the Golgi, and it cut the CD8 response from 900 to 50 pg/mL and the CD4 response from 850 to 90. Both classes of molecule are therefore made in the reticulum and must travel the secretory route, class I to the surface and class II to the endosome where it is loaded.",
    "wrong": {
     "A": "The peptides are made in the cytosol and in the endosome, as the proteasome inhibitor and chloroquine results show; the Golgi is a staging post for the MHC molecules.",
-    "B": "Only the CD4 response needs an acid endosome, which is why chloroquine cut it to 40 pg/mL while leaving the CD8 response at 870.",
-    "D": "The drug was applied to the presenting cells, and interferon release by both clones was normal in the untreated condition."
+    "D": "The drug was applied to the presenting cells, and interferon release by both clones was normal in the untreated condition.",
+    "C": "Only the CD4 response needs an acid endosome, which is why chloroquine cut it to 40 pg/mL while leaving the CD8 response at 870."
    },
    "category": "3B",
    "skill": "skill-2",
@@ -1051,15 +1051,15 @@
    "choices": {
     "A": "Glycine betaine protects the cells by lowering the osmolality of the medium outside them",
     "B": "The deletion strain cannot grow at high salt for a reason unconnected with glycine betaine",
-    "C": "Glycine betaine acts on the transporter protein itself rather than on any other protein",
-    "D": "Protection requires the solute inside the cell, which the deletion strain cannot achieve"
+    "C": "Protection requires the solute inside the cell, which the deletion strain cannot achieve",
+    "D": "Glycine betaine acts on the transporter protein itself rather than on any other protein"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Both strains face the same medium, so the solute outside them is identical; what differs is that only the wild type carries it in, reaching 420 micromol per gram against 32. Since only the strain that accumulates it is rescued, the protection must come from the solute within the cytoplasm.",
    "wrong": {
     "A": "A millimolar addition cannot change the osmolality set by molar sodium chloride, and if it did, both strains would be rescued equally.",
     "B": "Restoring the transporter gene on a plasmid restored the wild-type growth rate at 1.0 mol/L, so the deficit is caused by the missing transporter.",
-    "C": "If the solute acted on the transporter alone, nothing would follow for growth, and the rescue would not depend on its reaching high concentrations inside."
+    "D": "If the solute acted on the transporter alone, nothing would follow for growth, and the rescue would not depend on its reaching high concentrations inside."
    },
    "category": "2B",
    "skill": "skill-2",
@@ -1071,17 +1071,17 @@
    "passageId": "bb3-p10",
    "stem": "The investigators wish to support the claim that glycine betaine is compatible, meaning that it leaves protein function undisturbed at the concentrations the cells reach. Which experiment tests that claim most directly?",
    "choices": {
-    "A": "Assay a purified bacterial enzyme in glycine betaine and in potassium glutamate at equal osmolality",
-    "B": "Measure the growth rate of the wild type with glycine betaine at each of the three salt concentrations",
+    "A": "Measure the growth rate of the wild type with glycine betaine at each of the three salt concentrations",
+    "B": "Assay a purified bacterial enzyme in glycine betaine and in potassium glutamate at equal osmolality",
     "C": "Compare the internal glycine betaine of the wild type with that of the transporter deletion strain",
     "D": "Measure how fast the transporter carries glycine betaine inward at each salt concentration"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "The claim is about what the solute does to proteins, so the test should put a protein in the solute and watch it work, with the alternative solute at the same osmolality as the comparison. Anything measured in whole cells confounds the effect on proteins with effects on transport, on turgor and on growth.",
    "wrong": {
-    "B": "Growth rate reports the sum of everything the solute does in a living cell, so a high rate cannot be attributed to protein function being spared.",
     "C": "This shows which strain accumulates the solute and says nothing about what the solute does to a protein once it is there.",
-    "D": "Transport rates describe how the solute gets in, which is a separate question from whether it disturbs proteins after it has."
+    "D": "Transport rates describe how the solute gets in, which is a separate question from whether it disturbs proteins after it has.",
+    "A": "Growth rate reports the sum of everything the solute does in a living cell, so a high rate cannot be attributed to protein function being spared."
    },
    "category": "1A",
    "skill": "skill-3",
@@ -1139,15 +1139,15 @@
    "choices": {
     "A": "In the messenger RNA, as a wrong base at the third position of a codon",
     "B": "In the transfer RNA, as a wrong anticodon for the amino acid attached to it",
-    "C": "In the protein, as a wrong residue at positions whose codons are read correctly",
-    "D": "In the DNA, as a mutation that the daughter cells go on to inherit"
+    "C": "In the DNA, as a mutation that the daughter cells go on to inherit",
+    "D": "In the protein, as a wrong residue at positions whose codons are read correctly"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "A mischarged transfer RNA still carries the right anticodon, so the ribosome places it at the codon it is meant for. The amino acid it delivers is the wrong one, so the finished protein has a substitution at a position the messenger RNA specified correctly, and nothing in the nucleic acid sequence has changed.",
    "wrong": {
     "A": "The synthetase never touches the messenger RNA, which is transcribed from the gene before translation begins.",
     "B": "The anticodon is part of the transfer RNA's own sequence and is unaffected by which amino acid the enzyme attaches to it.",
-    "D": "Nothing is written back into the genome, so the error affects only the protein molecules made while the faulty enzyme is working."
+    "C": "Nothing is written back into the genome, so the error affects only the protein molecules made while the faulty enzyme is working."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -1159,17 +1159,17 @@
    "passageId": null,
    "stem": "Adrenaline reaches the liver from the adrenal medulla and mobilises glycogen there much as glucagon does. Which description of that gland and of its control is correct?",
    "choices": {
-    "A": "Its cells are modified neurons driven by a tropic hormone from the anterior pituitary",
+    "A": "Its cells receive preganglionic sympathetic fibres and secrete adrenaline into the blood",
     "B": "Its cells are driven by a releasing hormone carried from the hypothalamus in portal vessels",
     "C": "Its cells receive postganglionic sympathetic fibres and secrete cortisol into the blood",
-    "D": "Its cells receive preganglionic sympathetic fibres and secrete adrenaline into the blood"
+    "D": "Its cells are modified neurons driven by a tropic hormone from the anterior pituitary"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The medulla develops from neural crest and its chromaffin cells are the sympathetic ganglion that never grew an axon. Preganglionic fibres synapse on them directly, and instead of transmitting to a further neuron they release adrenaline into the blood. That is why a sympathetic discharge raises hepatic glucose output within seconds, and why the route is spoken of as nervous and endocrine at once.",
    "wrong": {
-    "A": "The first half is right, but it is the adrenal cortex that answers to a tropic hormone from the anterior pituitary; the medulla is driven by nerves.",
     "B": "Portal vessels carry releasing hormones from the hypothalamus to the anterior pituitary, which is a different gland from this one.",
-    "C": "Both halves are wrong: the fibres reaching these cells are preganglionic, and cortisol is a steroid made in the cortex."
+    "C": "Both halves are wrong: the fibres reaching these cells are preganglionic, and cortisol is a steroid made in the cortex.",
+    "D": "The first half is right, but it is the adrenal cortex that answers to a tropic hormone from the anterior pituitary; the medulla is driven by nerves."
    },
    "category": "3A",
    "skill": "skill-1",
@@ -1182,16 +1182,16 @@
    "stem": "Telomerase is a reverse transcriptase. What distinguishes it from the reverse transcriptase that a retrovirus carries?",
    "choices": {
     "A": "It copies DNA into RNA instead of copying RNA into DNA",
-    "B": "It needs no primer, starting each repeat from a free nucleotide",
-    "C": "It carries its own short RNA template as part of the enzyme",
+    "B": "It carries its own short RNA template as part of the enzyme",
+    "C": "It needs no primer, starting each repeat from a free nucleotide",
     "D": "It adds a different repeat sequence at each round of extension"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Both enzymes make DNA from an RNA template. The retroviral enzyme is handed the viral genome to copy, whereas telomerase arrives with a short RNA of its own held in the complex, and that RNA specifies the repeat that is added. The same few bases are used over and over.",
    "wrong": {
     "A": "Reverse transcription runs from RNA to DNA in both cases; copying DNA into RNA is what a transcriptase does.",
-    "B": "Telomerase uses the existing chromosome end as its primer, extending the overhang rather than starting a chain from nothing.",
-    "D": "The sequence added is the same repeat every time, because the template that specifies it is a fixed part of the enzyme."
+    "D": "The sequence added is the same repeat every time, because the template that specifies it is a fixed part of the enzyme.",
+    "C": "Telomerase uses the existing chromosome end as its primer, extending the overhang rather than starting a chain from nothing."
    },
    "category": "1B",
    "skill": "skill-1",
@@ -1225,17 +1225,17 @@
    "passageId": null,
    "stem": "A virus-infected cell has stopped displaying MHC class I molecules at its surface. Which cell is best placed to kill it, and why?",
    "choices": {
-    "A": "A CD8 T cell, which recognises the absence of class I molecules directly",
-    "B": "A natural killer cell, which is released from inhibition when class I is missing",
+    "A": "A natural killer cell, which is released from inhibition when class I is missing",
+    "B": "A CD8 T cell, which recognises the absence of class I molecules directly",
     "C": "A CD4 T cell, which reads viral peptide displayed on class I molecules",
     "D": "A B cell, which binds the viral peptide using its surface antibody"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "A natural killer cell carries receptors that are switched off by class I on a healthy cell. Where class I has been shed, that inhibition is lifted and the activating signals win, so the cell is killed. This is why losing class I is not a reliable escape for a virus.",
    "wrong": {
-    "A": "A CD8 T cell needs to see peptide held in a class I molecule, so losing class I is exactly what makes the infected cell invisible to it.",
     "C": "A CD4 T cell reads peptide on class II molecules displayed by antigen-presenting cells, and it is not the cell that kills an infected target.",
-    "D": "A B cell's antibody binds intact antigen rather than peptide, and the B cell makes antibody rather than killing a target cell itself."
+    "D": "A B cell's antibody binds intact antigen rather than peptide, and the B cell makes antibody rather than killing a target cell itself.",
+    "B": "A CD8 T cell needs to see peptide held in a class I molecule, so losing class I is exactly what makes the infected cell invisible to it."
    },
    "category": "3B",
    "skill": "skill-1",
@@ -1249,15 +1249,15 @@
    "choices": {
     "A": "phosphorylation of the hydroxyl of a serine residue by a protein kinase",
     "B": "carboxylation of a glutamate side chain in a reaction needing vitamin K",
-    "C": "binding of a small molecule at a site some distance from the active site",
-    "D": "methylation of a glutamate side chain on a bacterial receptor protein"
+    "C": "methylation of a glutamate side chain on a bacterial receptor protein",
+    "D": "binding of a small molecule at a site some distance from the active site"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "An allosteric effector sits in its site through hydrogen bonds and other non-covalent contacts and can leave again without any bond in the protein being broken. That is what makes allosteric control fast and reversible, and it is why this is not a covalent modification.",
    "wrong": {
     "A": "This forms a phosphate ester with the side chain and so is covalent; a separate phosphatase is needed to hydrolyse it off.",
     "B": "This adds a carboxyl group to the side chain, giving the dicarboxylate that binds calcium, and the new carbon-carbon bond is covalent.",
-    "D": "This forms a methyl ester with the side chain carboxyl, and a specific esterase is needed to remove it again."
+    "C": "This forms a methyl ester with the side chain carboxyl, and a specific esterase is needed to remove it again."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -1315,15 +1315,15 @@
    "choices": {
     "A": "Muscle has no glycogen phosphorylase, so its glycogen is never broken down",
     "B": "Muscle has no protein kinase A, so the rise in cyclic AMP has no consequence",
-    "C": "Muscle lacks glucose 6-phosphatase, so the phosphate cannot be removed",
-    "D": "Muscle has no glucose transporter, so glucose could not cross its membrane"
+    "C": "Muscle has no glucose transporter, so glucose could not cross its membrane",
+    "D": "Muscle lacks glucose 6-phosphatase, so the phosphate cannot be removed"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "A phosphorylated sugar cannot cross a membrane, and only the liver and a few other tissues carry the phosphatase that frees glucose from glucose 6-phosphate. Muscle therefore keeps the carbon it mobilises and feeds it into its own glycolysis, which is why muscle glycogen does not support blood glucose.",
    "wrong": {
     "A": "Muscle has its own isoform of the enzyme, and the question states that both tissues do mobilise their glycogen.",
     "B": "Muscle has protein kinase A and uses it in this very response; the rise in cyclic AMP there activates phosphorylase as it does in liver.",
-    "D": "Muscle carries glucose transporters and takes glucose up from the blood; the problem is the phosphate on the sugar, not the absence of a carrier."
+    "C": "Muscle carries glucose transporters and takes glucose up from the blood; the problem is the phosphate on the sugar, not the absence of a carrier."
    },
    "category": "1D",
    "skill": "skill-1",
@@ -1358,16 +1358,16 @@
    "stem": "Germ line cells divide many more times than cultured fibroblasts without running into a replicative limit. What accounts for that?",
    "choices": {
     "A": "They divide by meiosis, which does not shorten the ends of chromosomes",
-    "B": "They express telomerase, which restores the repeats lost at each division",
-    "C": "They carry circular chromosomes, which have no ends that could shorten",
+    "B": "They carry circular chromosomes, which have no ends that could shorten",
+    "C": "They express telomerase, which restores the repeats lost at each division",
     "D": "They repair their ends by crossing over with the homologous chromosome"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Germ line cells keep the enzyme switched on, so the repeats removed by each round of replication are added back and the ends never fall to the length that triggers arrest. Most somatic cells switch it off, which is why their telomeres shorten steadily in culture.",
    "wrong": {
     "A": "The replications that precede meiosis use the same machinery and leave the same gap at the end of the lagging strand, so meiosis offers no exemption.",
-    "C": "Human germ line chromosomes are linear like any other; circular chromosomes are a feature of bacteria and of organelles.",
-    "D": "Crossing over exchanges material between homologues and cannot lengthen an end, since the homologue is shortening in the same way."
+    "D": "Crossing over exchanges material between homologues and cannot lengthen an end, since the homologue is shortening in the same way.",
+    "B": "Human germ line chromosomes are linear like any other; circular chromosomes are a feature of bacteria and of organelles."
    },
    "category": "1C",
    "skill": "skill-1",
@@ -1379,17 +1379,17 @@
    "passageId": null,
    "stem": "A zymogen is turned into an active enzyme by a single proteolytic cleavage. Which statement about that step is correct?",
    "choices": {
-    "A": "It cannot be undone, so the enzyme is instead held in check by inhibitors",
+    "A": "It alters the sequence of the residues that make up the active site itself",
     "B": "It can be reversed by a ligase that joins the two fragments back together",
     "C": "It consumes ATP, which is why zymogens are activated only inside a cell",
-    "D": "It alters the sequence of the residues that make up the active site itself"
+    "D": "It cannot be undone, so the enzyme is instead held in check by inhibitors"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Hydrolysis of a peptide bond releases energy and no enzyme in the blood or in the gut puts the bond back, so activation by cleavage is a one-way switch. Control therefore has to come from somewhere else: from where and when the activating protease is released, and from inhibitory proteins that bind the active enzyme.",
    "wrong": {
     "B": "No such ligase acts on these proteins; re-forming a peptide bond in water is energetically uphill and would need an activated intermediate.",
     "C": "Peptide bond hydrolysis needs no ATP, and many zymogens are activated outside cells, in the gut lumen and in plasma.",
-    "D": "The sequence is set when the protein is translated; cleavage lets the chain rearrange so that an active site already encoded can take shape."
+    "A": "The sequence is set when the protein is translated; cleavage lets the chain rearrange so that an active site already encoded can take shape."
    },
    "category": "1A",
    "skill": "skill-1",
@@ -1401,17 +1401,17 @@
    "passageId": null,
    "stem": "Blood glucose falls during a fast and the alpha cells of the pancreatic islets secrete glucagon, which drives the liver to release glucose. Which description of the control of that secretion is correct?",
    "choices": {
-    "A": "Glucagon acts back on the alpha cell to raise its own secretion further, a positive loop",
-    "B": "The glucose the liver releases acts back on the alpha cell to slow further secretion",
+    "A": "The glucose the liver releases acts back on the alpha cell to slow further secretion",
+    "B": "Glucagon acts back on the alpha cell to raise its own secretion further, a positive loop",
     "C": "Secretion is set by a tropic hormone that the anterior pituitary releases in a fast",
     "D": "Secretion runs on unchanged until the stored hormone in the islet has been used up"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The variable the loop defends is the blood glucose concentration, and the hormone's own effect is to raise it. As hepatic output restores the concentration, the stimulus to the alpha cell is withdrawn and secretion falls. A loop whose output opposes its own input in this way is negative feedback, and it is what holds blood glucose in a narrow band rather than driving it to an extreme.",
    "wrong": {
-    "A": "A loop that amplified its own stimulus would drive blood glucose up without limit; feedback that defends a set point has to oppose the stimulus.",
     "C": "No pituitary hormone controls the alpha cell, which responds to the glucose concentration in the blood washing over it.",
-    "D": "Secretion is regulated continuously rather than run to exhaustion, and the islet goes on making the hormone as it releases it."
+    "D": "Secretion is regulated continuously rather than run to exhaustion, and the islet goes on making the hormone as it releases it.",
+    "B": "A loop that amplified its own stimulus would drive blood glucose up without limit; feedback that defends a set point has to oppose the stimulus."
    },
    "category": "3A",
    "skill": "skill-1",
@@ -1423,17 +1423,17 @@
    "passageId": null,
    "stem": "Acetyl-CoA from the oxidation of fatty acids cannot give a net gain of glucose in a human. What is the reason?",
    "choices": {
-    "A": "Its two carbons leave as carbon dioxide before oxaloacetate is regenerated",
-    "B": "Acetyl-CoA cannot cross the inner mitochondrial membrane into the matrix",
+    "A": "Acetyl-CoA cannot cross the inner mitochondrial membrane into the matrix",
+    "B": "Its two carbons leave as carbon dioxide before oxaloacetate is regenerated",
     "C": "Pyruvate dehydrogenase runs backwards too slowly to matter in the liver",
     "D": "The liver has no pyruvate carboxylase, so oxaloacetate cannot be made at all"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Acetyl-CoA enters the citric acid cycle by condensing with oxaloacetate, and by the time oxaloacetate has been remade two carbons have been released as carbon dioxide. Drawing oxaloacetate off into glucose therefore removes as much carbon from the cycle as the acetyl group brought in, so there is no net gain.",
    "wrong": {
-    "B": "Fatty acid oxidation occurs in the matrix, so the acetyl-CoA is made where the cycle runs and has no membrane to cross.",
     "C": "The step is not slow but effectively irreversible, because one of its products is lost as carbon dioxide and the reaction is strongly exergonic.",
-    "D": "The liver has abundant pyruvate carboxylase, which is how lactate and alanine are converted to glucose."
+    "D": "The liver has abundant pyruvate carboxylase, which is how lactate and alanine are converted to glucose.",
+    "A": "Fatty acid oxidation occurs in the matrix, so the acetyl-CoA is made where the cycle runs and has no membrane to cross."
    },
    "category": "1D",
    "skill": "skill-2",

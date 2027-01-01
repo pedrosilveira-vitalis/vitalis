@@ -150,15 +150,15 @@
    "choices": {
     "A": "The flavour is the unconditioned stimulus and the malaise is the conditioned response.",
     "B": "The injection is the conditioned stimulus and the reduced drinking is the unconditioned response.",
-    "C": "The flavour is the conditioned stimulus and the malaise after the injection is the conditioned response.",
-    "D": "The flavour is the conditioned stimulus and the reduced drinking at test is the conditioned response."
+    "C": "The flavour is the conditioned stimulus and the reduced drinking at test is the conditioned response.",
+    "D": "The flavour is the conditioned stimulus and the malaise after the injection is the conditioned response."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The flavour began as a neutral stimulus and acquired its power only by being paired with the injection, so it is the conditioned stimulus; the emetic agent is the unconditioned stimulus, and the malaise it produces is the unconditioned response. What the flavour alone comes to produce, the fall in drinking from 60 to 12 licks per minute, is the conditioned response.",
    "wrong": {
     "A": "This reverses the two stimuli. The flavour had never been paired with anything before the session, so it cannot be the stimulus that produces malaise without learning.",
     "B": "The injection produces malaise without any training, which makes it the unconditioned stimulus, and the fall in drinking is what had to be learned rather than a reflex.",
-    "C": "The malaise is produced directly by the emetic agent, so it is the unconditioned response; the animals were never made ill by the flavour alone."
+    "D": "The malaise is produced directly by the emetic agent, so it is the unconditioned response; the animals were never made ill by the flavour alone."
    },
    "category": "7C",
    "skill": "skill-1",
@@ -171,16 +171,16 @@
    "stem": "The investigators argue that a species arrives with a bias about which cues signal which consequences. Which term names that claim?",
    "choices": {
     "A": "stimulus generalisation, the spread of a response to cues resembling the trained one",
-    "B": "higher-order conditioning, the use of a trained cue to train a second one",
+    "B": "biological preparedness, an inherited readiness to associate particular cues with particular outcomes",
     "C": "latent inhibition, the slower conditioning of a cue already made familiar",
-    "D": "biological preparedness, an inherited readiness to associate particular cues with particular outcomes"
+    "D": "higher-order conditioning, the use of a trained cue to train a second one"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Preparedness is the claim that associability is not uniform: a species inherits a readiness to treat certain cues as signals for certain consequences. A flavour paired with malaise and an audiovisual cue paired with pain are the prepared pairings here, which is why the crossed cells learned so little from the same number of trials.",
    "wrong": {
     "A": "Generalisation concerns responding to a cue similar to the trained one; every animal was tested with its own cue, so no spread to a new cue is at issue.",
-    "B": "Higher-order conditioning requires an already conditioned stimulus to serve as the consequence, and here every consequence was an injection or a shock.",
-    "C": "Latent inhibition describes slow learning about a familiar cue, but the flavour was new to every animal and the click and light were equally new."
+    "C": "Latent inhibition describes slow learning about a familiar cue, but the flavour was new to every animal and the click and light were equally new.",
+    "D": "Higher-order conditioning requires an already conditioned stimulus to serve as the consequence, and here every consequence was an injection or a shock."
    },
    "category": "7C",
    "skill": "skill-1",
@@ -192,17 +192,17 @@
    "passageId": "ps3-p1",
    "stem": "Group 1 animals are given ten further sessions with the flavoured water and no injection, after which their drinking has returned to 60 licks per minute. They are then left in their home cages for two weeks and offered the flavoured water again. Drinking will most likely:",
    "choices": {
-    "A": "stay at 60 licks per minute, because the ten unreinforced sessions have erased the association",
+    "A": "fall somewhat below 60 licks per minute, because an extinguished response recovers after a rest interval",
     "B": "fall to about 12 licks per minute, because the original learning is unaffected by what followed it",
-    "C": "fall somewhat below 60 licks per minute, because an extinguished response recovers after a rest interval",
+    "C": "stay at 60 licks per minute, because the ten unreinforced sessions have erased the association",
     "D": "rise above 60 licks per minute, because the flavour now signals that no injection is coming"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Extinction suppresses a conditioned response without destroying what was learned, and after an interval with no exposure the response returns in weaker form, which is spontaneous recovery. Drinking should therefore fall below the 60 licks per minute reached at the end of extinction, but not back to the 12 seen at the first test.",
    "wrong": {
-    "A": "This treats extinction as erasure. If the association were destroyed, the response could not reappear after a rest, which is exactly what spontaneous recovery shows it does.",
     "B": "A return to the original level would mean the ten unreinforced sessions had no effect at all, whereas recovery after extinction is reliably partial.",
-    "D": "Drinking above the group's own session rate would require the flavour to have become an appetitive signal, and nothing in the procedure pairs it with anything good."
+    "D": "Drinking above the group's own session rate would require the flavour to have become an appetitive signal, and nothing in the procedure pairs it with anything good.",
+    "C": "This treats extinction as erasure. If the association were destroyed, the response could not reappear after a rest, which is exactly what spontaneous recovery shows it does."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -216,15 +216,15 @@
    "choices": {
     "A": "that the emetic agent suppresses drinking whether or not a cue precedes it",
     "B": "that the suppression in Group 1 cannot be attributed to the shock",
-    "C": "that the suppression in Group 1 is not simply wariness of an unfamiliar taste",
-    "D": "that the flavour and the audiovisual cue were equally detectable before conditioning"
+    "C": "that the flavour and the audiovisual cue were equally detectable before conditioning",
+    "D": "that the suppression in Group 1 is not simply wariness of an unfamiliar taste"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "A new flavour can depress drinking on its own, so without this group a fall in Group 1 could be put down to the novelty of the sweetener rather than to its pairing with malaise. The group drank at 59 licks per minute, near the 60 of the conditioning session, which leaves the pairing as the explanation for Group 1's fall to 12.",
    "wrong": {
     "A": "That would require a group given the injection with no cue at all; this group received no injection, so it says nothing about the agent's direct effect.",
     "B": "Group 1 never received a shock, so a shock was never a candidate explanation for its behaviour and needs no control group.",
-    "D": "Matching the detectability of two cues would require measuring responses to each cue before any pairing, which no group in the study provides."
+    "C": "Matching the detectability of two cues would require measuring responses to each cue before any pairing, which no group in the study provides."
    },
    "category": "7C",
    "skill": "skill-3",
@@ -258,17 +258,17 @@
    "passageId": "ps3-p2",
    "stem": "Saying the syllable da twice a second while the letters are shown is thought to occupy which part of the memory system?",
    "choices": {
-    "A": "the visuospatial sketchpad, which holds the shapes and positions of the letters",
-    "B": "the articulatory rehearsal process that refreshes the phonological store",
+    "A": "the articulatory rehearsal process that refreshes the phonological store",
+    "B": "the visuospatial sketchpad, which holds the shapes and positions of the letters",
     "C": "the central executive, which divides attention between two tasks at once",
     "D": "the long-term store, from which the names of the letters must be retrieved"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Repeating an irrelevant syllable aloud ties up the articulatory process that would otherwise rehearse the list silently and keep the phonological store refreshed. That is why suppression lowers span under both list types and, more tellingly, removes the penalty for letters that sound alike.",
    "wrong": {
-    "A": "The sketchpad holds visual and spatial material; occupying it would not explain why an effect that depends on how the letters sound disappears.",
     "C": "A general demand on attention would lower both spans without touching the similarity effect, which fell from 1.6 items to 0.2 items.",
-    "D": "Retrieving letter names from long-term knowledge is required in every condition, including the silent ones, so it cannot be what suppression interferes with."
+    "D": "Retrieving letter names from long-term knowledge is required in every condition, including the silent ones, so it cannot be what suppression interferes with.",
+    "B": "The sketchpad holds visual and spatial material; occupying it would not explain why an effect that depends on how the letters sound disappears."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -303,16 +303,16 @@
    "stem": "Which account best explains why suppression removes almost all of the penalty for letters that sound alike?",
    "choices": {
     "A": "Suppression lowers span to the floor of the measure, leaving no room for a further penalty to show itself.",
-    "B": "Letters that sound alike are harder to see on a screen, and suppression gives the eyes more time to inspect them.",
-    "C": "Suppression prevents the visually presented letters from being recoded into a sound-based form, so their sounds can no longer interfere.",
+    "B": "Suppression prevents the visually presented letters from being recoded into a sound-based form, so their sounds can no longer interfere.",
+    "C": "Letters that sound alike are harder to see on a screen, and suppression gives the eyes more time to inspect them.",
     "D": "Suppression transfers the list to long-term memory, where items are stored by meaning and sound plays no part."
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The penalty exists because letters seen on a screen are ordinarily turned into a sound-based code and rehearsed there, and codes that sound alike blur together. Blocking articulation prevents the recoding, so the list is held in some other form and the acoustic similarity of the names stops mattering.",
    "wrong": {
     "A": "A floor effect is ruled out in the passage: span stayed above four items in every condition, so there was room for a penalty to appear.",
-    "B": "The two sets of letters were equally legible, and suppression does not change the one-letter-per-second rate at which they were shown.",
-    "D": "A list recalled seconds after presentation does not need to be transferred to long-term storage, and meaning-based storage would not be disrupted by saying a syllable aloud."
+    "D": "A list recalled seconds after presentation does not need to be transferred to long-term storage, and meaning-based storage would not be disrupted by saying a syllable aloud.",
+    "C": "The two sets of letters were equally legible, and suppression does not change the one-letter-per-second rate at which they were shown."
    },
    "category": "6B",
    "skill": "skill-2",
@@ -324,17 +324,17 @@
    "passageId": "ps3-p2",
    "stem": "Why were the four blocks assigned to positions by a Latin square?",
    "choices": {
-    "A": "Practice and fatigue across the session would otherwise be confounded with condition.",
+    "A": "It makes the four means independent, which the statistical test requires.",
     "B": "It equates the two sets of letters for how often they occur in written English.",
     "C": "It keeps each volunteer from working out what the study is about.",
-    "D": "It makes the four means independent, which the statistical test requires."
+    "D": "Practice and fatigue across the session would otherwise be confounded with condition."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Every volunteer completed all four blocks, so whichever condition came first would benefit least from practice and whichever came last would suffer most from fatigue. Rotating the four conditions through the four positions equally often across the sample spreads those order effects evenly instead of letting them accumulate in one condition.",
    "wrong": {
     "B": "Letter frequency is a property of the two stimulus sets and is unaffected by the order in which blocks are run; it would have to be controlled when the sets were built.",
     "C": "Order rotation does nothing to hide the manipulation, and volunteers who say a syllable aloud in half the blocks can hardly miss that something is being varied.",
-    "D": "Four measurements from the same person are not independent whatever their order, which is why a within-subject analysis is used instead."
+    "A": "Four measurements from the same person are not independent whatever their order, which is why a within-subject analysis is used instead."
    },
    "category": "6B",
    "skill": "skill-3",
@@ -392,15 +392,15 @@
    "choices": {
     "A": "Opponent coding occurs at the cones and trichromatic coding at the ganglion cells.",
     "B": "Opponent coding occurs at every stage, and no trichromatic stage is involved.",
-    "C": "Trichromatic coding occurs in the cortex, the retina signalling only brightness.",
-    "D": "Trichromatic coding occurs at three cone classes, with opponent coding at stages after them."
+    "C": "Trichromatic coding occurs at three cone classes, with opponent coding at stages after them.",
+    "D": "Trichromatic coding occurs in the cortex, the retina signalling only brightness."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The two accounts describe different stages rather than competing for one. Three cone classes with overlapping sensitivities code wavelength at the receptors, and cells after the receptors take differences between those signals, which is what makes complementary afterimages and the absence of a reddish green possible.",
    "wrong": {
     "A": "This puts the two stages the wrong way round: the three classes of cone are the receptors, and the difference-taking cells lie after them.",
     "B": "Without three classes of receptor with different spectral sensitivities there would be nothing from which differences could be taken.",
-    "C": "A retina that signalled brightness alone could not support the hue matches observers made, which were made within two seconds of the square's disappearance."
+    "D": "A retina that signalled brightness alone could not support the hue matches observers made, which were made within two seconds of the square's disappearance."
    },
    "category": "6A",
    "skill": "skill-1",
@@ -412,17 +412,17 @@
    "passageId": "ps3-p3",
    "stem": "Which change to the procedure would be expected to have the LEAST effect on the measured duration of the afterimage?",
    "choices": {
-    "A": "halving the luminance of the coloured square",
-    "B": "asking observers to press a key once the ghost has gone rather than hold one down while it lasts",
+    "A": "asking observers to press a key once the ghost has gone rather than hold one down while it lasts",
+    "B": "halving the luminance of the coloured square",
     "C": "letting observers move their eyes freely over the square during adaptation",
     "D": "shortening adaptation from 30 seconds to 10 seconds"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The duration depends on how strongly and how locally the opponent channels have been driven. How the observer signals the end of the ghost is a matter of the response, not of adaptation, so either way of marking that moment leaves the measured duration essentially unchanged.",
    "wrong": {
-    "A": "Luminance determines how hard the channels are driven, and a dimmer square produces a weaker and shorter-lived afterimage.",
     "C": "Free eye movements spread the adapting light across different retinal regions, so no region is strongly adapted and the ghost is faint and brief.",
-    "D": "Figure 1 shows duration falling from 7.2 seconds to 3.6 seconds for the red square across exactly this change, the largest effect in the study."
+    "D": "Figure 1 shows duration falling from 7.2 seconds to 3.6 seconds for the red square across exactly this change, the largest effect in the study.",
+    "B": "Luminance determines how hard the channels are driven, and a dimmer square produces a weaker and shorter-lived afterimage."
    },
    "category": "6A",
    "skill": "skill-2",
@@ -435,16 +435,16 @@
    "stem": "The pattern in the undisclosed cells is most often cited in support of which account of emotion?",
    "choices": {
     "A": "the Cannon-Bard account, in which the bodily response and the feeling arise at once and independently",
-    "B": "the Yerkes-Dodson relation, in which performance is best at a moderate level of arousal",
+    "B": "the James-Lange account, in which the bodily change contributes to the feeling that is reported",
     "C": "the Schachter-Singer account, in which arousal is interpreted by reference to the situation",
-    "D": "the James-Lange account, in which the bodily change contributes to the feeling that is reported"
+    "D": "the Yerkes-Dodson relation, in which performance is best at a moderate level of arousal"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "A posture imposed before any cartoon appeared changed how funny the cartoons were rated, so a peripheral bodily change fed into the reported experience rather than merely following it. That direction of travel, from the body to the feeling, is what the James-Lange account claims.",
    "wrong": {
     "A": "If the bodily change and the feeling were independent, imposing the facial posture could not have moved the ratings by 1.6 scale points.",
-    "B": "The Yerkes-Dodson relation concerns how arousal affects performance on a task, and no performance measure was taken here.",
-    "C": "A two-factor account needs arousal that the participant then labels from the situation, but the manipulation was a muscle posture and the situation was held constant across pen positions."
+    "C": "A two-factor account needs arousal that the participant then labels from the situation, but the manipulation was a muscle posture and the situation was held constant across pen positions.",
+    "D": "The Yerkes-Dodson relation concerns how arousal affects performance on a task, and no performance measure was taken here."
    },
    "category": "6C",
    "skill": "skill-1",
@@ -479,16 +479,16 @@
    "stem": "Which account best explains why the three pen positions produced almost identical ratings when the purpose had been disclosed?",
    "choices": {
     "A": "The disclosed groups were asked to contract different muscles, so the posture manipulation did not take effect in them.",
-    "B": "Participants who know what the pen is for attribute the feeling in the face to the pen and discount it when judging the cartoon.",
+    "B": "Disclosure makes the cartoons seem funnier, which pushes all three groups up against the top of the nine-point scale.",
     "C": "Being told the hypothesis adds to the demands of the task, which lowers every rating by the same amount.",
-    "D": "Disclosure makes the cartoons seem funnier, which pushes all three groups up against the top of the nine-point scale."
+    "D": "Participants who know what the pen is for attribute the feeling in the face to the pen and discount it when judging the cartoon."
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The bodily change is still there, but it is no longer taken as information about the cartoon: a participant who has been told the study is about facial posture has an alternative source to which the feeling can be assigned. Discounting of this kind leaves the three positions within 0.2 scale points of one another.",
    "wrong": {
     "A": "The passage states that the pen was held in the same way for the same length of time in both halves, so the posture itself did not differ.",
     "C": "An equal fall in every rating would leave the differences between pen positions intact, and it is those differences that disappeared.",
-    "D": "The disclosed means sit between 5.3 and 5.5 on a nine-point scale, which is nowhere near a ceiling, and the teeth group's rating fell rather than rose."
+    "B": "The disclosed means sit between 5.3 and 5.5 on a nine-point scale, which is nowhere near a ceiling, and the teeth group's rating fell rather than rose."
    },
    "category": "6C",
    "skill": "skill-2",
@@ -501,16 +501,16 @@
    "stem": "A participant in the hand condition says afterwards that her heart was racing as she read the cartoons, and that she took the racing as a sign of how amusing they were. Her report best illustrates which account of emotion?",
    "choices": {
     "A": "a James-Lange account, in which each emotion follows from its own distinct bodily pattern",
-    "B": "a Cannon-Bard account, in which bodily changes make no contribution to what is felt",
-    "C": "a two-factor account, in which an unspecific bodily state is labelled from the situation the person is in",
+    "B": "a two-factor account, in which an unspecific bodily state is labelled from the situation the person is in",
+    "C": "a Cannon-Bard account, in which bodily changes make no contribution to what is felt",
     "D": "a facial feedback account, in which the muscles of the face settle which emotion is experienced"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "A racing heart is compatible with amusement, nervousness and several other states, so what decides the label is the situation to which the participant assigns it. That is the two-factor claim: arousal supplies the intensity and the appraisal of the setting supplies the name.",
    "wrong": {
     "A": "A James-Lange account requires a bodily pattern specific to the emotion, whereas a racing heart is exactly the unspecific state that could have been read several ways.",
-    "B": "On this account the participant's arousal would be irrelevant to her judgement, yet she reports using it as evidence about the cartoons.",
-    "D": "The participant held the pen in her hand, so no facial posture was imposed on her, and the report concerns her heart rather than her face."
+    "D": "The participant held the pen in her hand, so no facial posture was imposed on her, and the report concerns her heart rather than her face.",
+    "C": "On this account the participant's arousal would be irrelevant to her judgement, yet she reports using it as evidence about the cartoons."
    },
    "category": "6C",
    "skill": "skill-2",
@@ -522,17 +522,17 @@
    "passageId": "ps3-p4",
    "stem": "A participant in the undisclosed teeth condition shows a strong contraction of the muscle that raises the corners of the mouth and still reports no amusement at all. Which conclusion does this best support?",
    "choices": {
-    "A": "Peripheral feedback modulates an emotional experience rather than generating one by itself.",
+    "A": "The muscles of the face are the sole determinant of what a person feels and reports.",
     "B": "Emotional experience is a purely cognitive appraisal to which the body contributes nothing.",
-    "C": "The muscles of the face are the sole determinant of what a person feels and reports.",
+    "C": "Peripheral feedback modulates an emotional experience rather than generating one by itself.",
     "D": "Feedback from the face requires an intact amygdala, which this participant presumably lacks."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "One participant whose face is in the right posture and who reports nothing shows that the posture is not sufficient on its own, while the group difference of 1.6 scale points shows it is not irrelevant either. Feedback shifts an experience that other things also determine.",
    "wrong": {
     "B": "A body that contributed nothing could not have moved the group means at all, and the teeth and lips groups differed by 1.6 scale points.",
-    "C": "This is the claim the single participant contradicts, since her facial muscles were contracting while she reported no amusement.",
-    "D": "Nothing in the study measures any brain structure, and a report of no amusement in one participant gives no grounds for inferring damage anywhere."
+    "D": "Nothing in the study measures any brain structure, and a report of no amusement in one participant gives no grounds for inferring damage anywhere.",
+    "A": "This is the claim the single participant contradicts, since her facial muscles were contracting while she reported no amusement."
    },
    "category": "6C",
    "skill": "skill-2",
@@ -544,17 +544,17 @@
    "passageId": "ps3-p5",
    "stem": "At week eight a patient from the exposure arm says that she can now stay in a small room until her fear subsides, whatever she feels on entering it. Which construct does that statement describe?",
    "choices": {
-    "A": "self-esteem, the overall value a person places on herself as she measures herself against others",
+    "A": "self-efficacy, her judgement that she can carry out the actions a particular situation demands of her",
     "B": "an external locus of control, the sense that what happens to her is settled by forces outside her",
     "C": "a self-schema for illness, the organised body of belief through which a person reads herself as a patient",
-    "D": "self-efficacy, her judgement that she can carry out the actions a particular situation demands of her"
+    "D": "self-esteem, the overall value a person places on herself as she measures herself against others"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Self-efficacy is a judgement about a specific capability: whether this person can do this thing in this situation. The statement is exactly that, and it is what graded exposure is meant to produce, since remaining in each situation until fear has fallen by half gives the patient evidence about what she can do. It is distinct both from the value she places on herself in general and from where she locates the causes of what happens to her.",
    "wrong": {
-    "A": "Self-esteem is a global evaluation of one's own worth, and the patient is reporting what she can do in one kind of situation rather than what she takes herself to be worth.",
     "B": "An external locus of control is better illustrated by the relaxation arm, where the patient credits the ritual rather than herself for the absence of the catastrophe she predicted.",
-    "C": "A self-schema organises beliefs about the kind of person one is, whereas the statement concerns one action in one place rather than a standing description of herself."
+    "C": "A self-schema organises beliefs about the kind of person one is, whereas the statement concerns one action in one place rather than a standing description of herself.",
+    "D": "Self-esteem is a global evaluation of one's own worth, and the patient is reporting what she can do in one kind of situation rather than what she takes herself to be worth."
    },
    "category": "8A",
    "skill": "skill-1",
@@ -566,17 +566,17 @@
    "passageId": "ps3-p5",
    "stem": "The investigators suggest that relaxation can become something the patient believes she must do before entering a lift. Why would that limit the benefit of the relaxation arm?",
    "choices": {
-    "A": "It works as a safety behaviour, so the patient attributes the absence of catastrophe to the relaxation rather than to the lift.",
+    "A": "It was delivered without a blind assessor, so the arm's response rate is inflated relative to exposure.",
     "B": "It lowers physiological arousal, and a fear response cannot be extinguished unless arousal remains high throughout.",
     "C": "It acts as negative punishment of avoidance, which weakens the response the treatment is trying to strengthen.",
-    "D": "It was delivered without a blind assessor, so the arm's response rate is inflated relative to exposure."
+    "D": "It works as a safety behaviour, so the patient attributes the absence of catastrophe to the relaxation rather than to the lift."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "A safety behaviour supplies an alternative explanation for the good outcome, so the patient's prediction about the enclosed space is never actually tested. The belief that the lift would be dangerous without the ritual survives the experience intact, which is why the arm improved on the waiting list without matching exposure.",
    "wrong": {
     "B": "Extinction depends on meeting the feared situation without the expected harm, not on maintaining high arousal; the exposure arm ended with the lowest peak heart rate at 92 beats per minute.",
     "C": "Negative punishment means removing something valued, and a relaxation ritual that makes entry possible is not the removal of anything.",
-    "D": "The passage states that the assessor did not know the arm, and in any case an inflated rate would not explain why relaxation did worse than exposure."
+    "A": "The passage states that the assessor did not know the arm, and in any case an inflated rate would not explain why relaxation did worse than exposure."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -721,16 +721,16 @@
    "stem": "Which criticism of the design most weakens the claim that the distance of the instructing person is what produced the differences in Figure 1?",
    "choices": {
     "A": "Participants were not assigned to conditions at random, so the four groups may have differed in their willingness to obey beforehand.",
-    "B": "Whether anyone could observe what the participant did changed along with distance, so surveillance and distance are confounded.",
-    "C": "The outcome is a proportion, and a difference between four proportions cannot be examined statistically.",
+    "B": "The outcome is a proportion, and a difference between four proportions cannot be examined statistically.",
+    "C": "Whether anyone could observe what the participant did changed along with distance, so surveillance and distance are confounded.",
     "D": "The protests were recorded in advance, so participants in the four conditions were responding to different protests."
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The experimenter beside the participant could see the dial, the experimenter across the room could not, and in the telephone and recorded conditions nobody was present at all. Being watched therefore varies with distance, and either could account for the fall from 80% to 20%.",
    "wrong": {
     "A": "The passage states that participants were assigned at random, thirty to each condition, which is what makes pre-existing differences an unlikely explanation.",
-    "C": "Proportions from four independent groups are compared routinely, and the design gives thirty participants per condition for exactly that purpose.",
-    "D": "The protests were identical across conditions, which the passage lists among the features held constant, so they cannot explain any difference between conditions."
+    "D": "The protests were identical across conditions, which the passage lists among the features held constant, so they cannot explain any difference between conditions.",
+    "B": "Proportions from four independent groups are compared routinely, and the design gives thirty participants per condition for exactly that purpose."
    },
    "category": "7B",
    "skill": "skill-3",
@@ -808,17 +808,17 @@
    "passageId": "ps3-p7",
    "stem": "The design supports each of the following conclusions EXCEPT:",
    "choices": {
-    "A": "Students who enjoy effortful thinking examine arguments more closely than students who do not.",
+    "A": "A difference in attitude present before reading is an unlikely explanation of the cell means.",
     "B": "Argument quality mattered more when the fee was to fall on the reader within the year.",
     "C": "The number of content-related thoughts tracked personal relevance rather than argument quality.",
-    "D": "A difference in attitude present before reading is an unlikely explanation of the cell means."
+    "D": "Students who enjoy effortful thinking examine arguments more closely than students who do not."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Enjoyment of effortful thinking is a characteristic of the reader that was neither measured nor manipulated here. What the study varied was the situation, the date the fee would begin, and a situational manipulation cannot establish a claim about differences between kinds of reader.",
    "wrong": {
     "B": "This is the interaction the data show: 3.2 scale points separate strong from weak where the fee was imminent against 0.4 scale points where it was distant.",
     "C": "The thought counts are about 6 where the fee was imminent and about 2 where it was distant, with little difference between strong and weak within each.",
-    "D": "Students were assigned to the four combinations at random, forty to each, which is what makes a pre-existing difference in attitude an unlikely explanation."
+    "A": "Students were assigned to the four combinations at random, forty to each, which is what makes a pre-existing difference in attitude an unlikely explanation."
    },
    "category": "7B",
    "skill": "skill-3",
@@ -832,15 +832,15 @@
    "choices": {
     "A": "differential association, which holds that conduct is learned within intimate groups",
     "B": "the just-world hypothesis, which holds that people are seen to deserve what befalls them",
-    "C": "social facilitation, which holds that the presence of others alters how a task is performed",
-    "D": "labelling theory, which holds that the reaction to a label becomes part of what the labelled person faces"
+    "C": "labelling theory, which holds that the reaction to a label becomes part of what the labelled person faces",
+    "D": "social facilitation, which holds that the presence of others alters how a task is performed"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Labelling theory claims that a name attached to conduct brings consequences of its own, over and above the conduct. The design isolates exactly that: three vignettes describe identical conduct and differ only in the label, so any difference in the responses is a reaction to the label.",
    "wrong": {
     "A": "Differential association concerns how conduct is acquired from those around a person, and nothing in the design varies anybody's associates.",
     "B": "The just-world hypothesis concerns whether misfortune is seen as deserved, which the study did not ask about in any of its four measures.",
-    "C": "Social facilitation concerns performance in the presence of others, and respondents performed no task on which they could be facilitated."
+    "D": "Social facilitation concerns performance in the presence of others, and respondents performed no task on which they could be facilitated."
    },
    "category": "8B",
    "skill": "skill-1",
@@ -853,16 +853,16 @@
    "stem": "Which conclusion is best supported by the diagnostic label raising both the recommendation of professional help and the unwillingness to live next door?",
    "choices": {
     "A": "The label must have made the described conduct sound more severe, since severity drives both responses.",
-    "B": "Attributing difficulties to a disease of the brain removes blame, and removing blame removes the wish for distance.",
-    "C": "A label can mark a person as needing treatment and as someone to keep away from, and these are separate judgements.",
+    "B": "A label can mark a person as needing treatment and as someone to keep away from, and these are separate judgements.",
+    "C": "Attributing difficulties to a disease of the brain removes blame, and removing blame removes the wish for distance.",
     "D": "Recommending help and wanting distance are ends of a single scale, so one must fall as the other rises."
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The two measures moved together rather than in opposition: 72% recommended a professional under the diagnostic label and 46% were unwilling to have the man next door, against 41% and 12% with no label. A label can therefore do two things at once, and recommending treatment for a man is not the same as being willing to live beside him.",
    "wrong": {
     "A": "Every sentence describing what the man did and felt was identical across versions, so the conduct whose severity might be judged was held constant by design.",
-    "B": "The table contradicts this: attribution to a brain disease was highest at 68% in the version where unwillingness to live next door was also highest at 46%.",
-    "D": "If the two were ends of one scale they could not both rise under the same label, which is precisely what they did."
+    "D": "If the two were ends of one scale they could not both rise under the same label, which is precisely what they did.",
+    "C": "The table contradicts this: attribution to a brain disease was highest at 68% in the version where unwillingness to live next door was also highest at 46%."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -941,16 +941,16 @@
    "stem": "The passage notes that a cohort interviewed in middle age is not the cohort that was born. Which pair of demographic processes accounts for the difference between the two?",
    "choices": {
     "A": "fertility and urbanisation, which set how many children are born and in which places they live",
-    "B": "mortality and migration, which remove members from a cohort and add members who were born elsewhere",
-    "C": "fertility and mortality, which together set the size of a birth cohort at the moment it is born",
+    "B": "fertility and mortality, which together set the size of a birth cohort at the moment it is born",
+    "C": "mortality and migration, which remove members from a cohort and add members who were born elsewhere",
     "D": "urbanisation and globalisation, which redistribute a population within its borders and beyond them"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "A birth cohort is closed to further births: once its members have been born, fertility can no longer change who belongs to it. What can change it is death, which removes members, and migration, which adds people born in the same years elsewhere and takes away those who leave. That is why the passage describes composition at interview as the product of births, deaths and migration together, and why 18 percent of these respondents reached the country only after the age of sixteen.",
    "wrong": {
     "A": "Urbanisation moves people between countryside and town inside a population, so it changes where the cohort's members live rather than which people belong to it.",
-    "C": "Fertility fixes how many people are born into the cohort in the first place, which was settled decades before the interview and so cannot be a source of change after birth.",
-    "D": "Globalisation names the widening movement of goods, capital and ideas; the movement of people within it is migration, and urbanisation is redistribution inside a country rather than entry or exit."
+    "D": "Globalisation names the widening movement of goods, capital and ideas; the movement of people within it is migration, and urbanisation is redistribution inside a country rather than entry or exit.",
+    "B": "Fertility fixes how many people are born into the cohort in the first place, which was settled decades before the interview and so cannot be a source of change after birth."
    },
    "category": "9B",
    "skill": "skill-1",
@@ -964,15 +964,15 @@
    "choices": {
     "A": "All of the movement in the table is exchange mobility, since each row sums to 100 percent.",
     "B": "The table describes intragenerational mobility, since respondents are compared with their own earlier position.",
-    "C": "Part of the upward movement is structural, since degrees became more common rather than only changing hands between families.",
-    "D": "No mobility can be inferred from the table, since education rather than income is the measure."
+    "C": "No mobility can be inferred from the table, since education rather than income is the measure.",
+    "D": "Part of the upward movement is structural, since degrees became more common rather than only changing hands between families."
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "When the destination distribution differs from the origin distribution, some movement must come from a change in the number of positions available rather than from an exchange of places. A rise from 25 percent to 33 percent means degrees were added to the cohort, so upward movement was possible without anyone moving down.",
    "wrong": {
     "A": "Exchange mobility alone would require the two distributions to match, and they do not; rows summing to 100 percent is a property of how the table is calculated.",
     "B": "Intragenerational mobility compares positions within one person's life, whereas the table compares a respondent with her parents.",
-    "D": "Education is a standard dimension of mobility, and the table reports destinations by origin, which is what a mobility measure is."
+    "C": "Education is a standard dimension of mobility, and the table reports destinations by origin, which is what a mobility measure is."
    },
    "category": "9A",
    "skill": "skill-2",
@@ -986,15 +986,15 @@
    "choices": {
     "A": "Respondents whose parents held degrees report more books in the childhood home than other respondents.",
     "B": "The share of the cohort holding a degree rose from 25 percent in the parental generation to 33 percent.",
-    "C": "Respondents who attended fee-paying schools were more likely than others to have a parent with a degree.",
-    "D": "Among respondents whose schools were funded at the same level per pupil, the association is much weaker."
+    "C": "Among respondents whose schools were funded at the same level per pupil, the association is much weaker.",
+    "D": "Respondents who attended fee-paying schools were more likely than others to have a parent with a degree."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "A mechanism is supported when holding it constant weakens the association. If the link between parental and own qualification shrinks among respondents whose schools had equal resources, then differences between schools were carrying part of that link.",
    "wrong": {
     "A": "Books in the home describe a resource inside the family, so this finding supports the home route rather than the schools route.",
     "B": "A change in the overall supply of degrees says nothing about which pathway connects a parent's qualification to a child's.",
-    "C": "This shows that school type is associated with parental education, which is a selection into schools and not evidence that schools do the work."
+    "D": "This shows that school type is associated with parental education, which is a selection into schools and not evidence that schools do the work."
    },
    "category": "10A",
    "skill": "skill-2",
@@ -1052,15 +1052,15 @@
    "choices": {
     "A": "Class is settled by ownership of productive property, so measures of prestige add nothing to it.",
     "B": "Prestige and earnings must coincide in the long run, because pay reflects what a society values.",
-    "C": "Once prestige is placed on a single ladder, an occupation cannot rank differently on other dimensions.",
-    "D": "Prestige, wealth and power are distinguishable dimensions, and an occupation can stand differently on each."
+    "C": "Prestige, wealth and power are distinguishable dimensions, and an occupation can stand differently on each.",
+    "D": "Once prestige is placed on a single ladder, an occupation cannot rank differently on other dimensions."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Treating standing as several dimensions at once, in the manner usually credited to Weber, allows an occupation to be honoured and poorly paid, or well paid and little honoured. The correlation of 0.54 between prestige and earnings leaves ample room for both, which is the investigators' reason for not collapsing the three into one index.",
    "wrong": {
     "A": "A single criterion of ownership would make the prestige ratings redundant, which is the opposite of what the investigators conclude.",
     "B": "The data contradict this: prestige and earnings correlate at 0.54, and some occupations sit well away from the line relating them.",
-    "C": "An occupation's position on a prestige ladder places no constraint on its earnings, which is exactly what the scattered cases show."
+    "D": "An occupation's position on a prestige ladder places no constraint on its earnings, which is exactly what the scattered cases show."
    },
    "category": "9A",
    "skill": "skill-1",
@@ -1072,17 +1072,17 @@
    "passageId": "ps3-p10",
    "stem": "What does the coefficient of 0.92 between odd-numbered and even-numbered respondents establish?",
    "choices": {
-    "A": "that the ratings are consistent between halves of the sample, which leaves open whether they capture standing in the community",
+    "A": "that 92 percent of the 90 occupations were placed in the same rank order by every respondent in the survey",
     "B": "that the ratings are a valid measure of social class, since a measure this consistent must be measuring the right thing",
     "C": "that respondents agree because they share one culture, which shows the ladder measures convention rather than standing",
-    "D": "that 92 percent of the 90 occupations were placed in the same rank order by every respondent in the survey"
+    "D": "that the ratings are consistent between halves of the sample, which leaves open whether they capture standing in the community"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Splitting the sample and correlating the two halves is a reliability check: it asks whether the instrument gives the same answer twice. A figure of 0.92 says it does, and says nothing about whether what it gives the same answer about is standing in the community, which is a question of validity.",
    "wrong": {
     "B": "Reliability does not imply validity. A thermometer reading three degrees too high is perfectly consistent and still wrong.",
     "C": "Shared culture may be why the halves agree, but agreement alone cannot establish that conclusion, and the survey includes no comparison across cultures.",
-    "D": "A correlation of 0.92 is not a percentage of occupations ranked identically; it summarises how closely two sets of mean scores move together."
+    "A": "A correlation of 0.92 is not a percentage of occupations ranked identically; it summarises how closely two sets of mean scores move together."
    },
    "category": "9A",
    "skill": "skill-1",
@@ -1095,16 +1095,16 @@
    "stem": "One occupation in the pool has a prestige score of 72 and median earnings in the lowest quarter of the 90. Which description fits it best?",
    "choices": {
     "A": "absolute deprivation, since its earnings fall below what is needed for necessities",
-    "B": "downward mobility, since its standing has fallen over the period the survey covers",
+    "B": "status inconsistency, since it stands high on one dimension of standing and low on another",
     "C": "low socioeconomic position overall, since earnings are what finally determine standing",
-    "D": "status inconsistency, since it stands high on one dimension of standing and low on another"
+    "D": "downward mobility, since its standing has fallen over the period the survey covers"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "A prestige score of 72 is well above the middle of the ladder while the earnings are in the bottom quarter, so the two dimensions disagree about where the occupation stands. That disagreement is what status inconsistency names, and it is the reason the investigators resist a single index.",
    "wrong": {
     "A": "Absolute deprivation is about lacking the means of subsistence, and earnings in the lowest quarter of 90 occupations need not be anywhere near that level.",
-    "B": "The survey measured each occupation once, so it contains no information about change over time in any occupation's standing.",
-    "C": "Treating earnings as decisive is the assumption the data undercut, since prestige correlates with earnings at only 0.54."
+    "C": "Treating earnings as decisive is the assumption the data undercut, since prestige correlates with earnings at only 0.54.",
+    "D": "The survey measured each occupation once, so it contains no information about change over time in any occupation's standing."
    },
    "category": "10A",
    "skill": "skill-2",
@@ -1118,15 +1118,15 @@
    "choices": {
     "A": "foreclosure, a commitment taken over ready-made from her parents and never held up for examination",
     "B": "diffusion, an absence of commitment that is not accompanied by any active search among the alternatives",
-    "C": "achievement, a commitment settled on by the person herself after a period of searching among alternatives",
-    "D": "moratorium, an active search among the alternatives that has not yet issued in any settled commitment"
+    "C": "moratorium, an active search among the alternatives that has not yet issued in any settled commitment",
+    "D": "achievement, a commitment settled on by the person herself after a period of searching among alternatives"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Identity formation is described along two dimensions: whether a person has explored the alternatives and whether she has committed to one of them. This young woman has done both, and in that order, which is the status reached when a period of searching ends in a commitment she regards as hers. The commitment she began with, her parents' choice of course, was the unexamined kind, and leaving it is what started the search.",
    "wrong": {
     "A": "A foreclosed identity is the one she abandoned: a course chosen by her parents and accepted without a search. She has since examined the alternatives and chosen differently.",
     "B": "Diffusion involves neither searching nor commitment, and she has spent a year searching and arrived at a position she expects to keep.",
-    "D": "A moratorium is the searching phase itself, before anything is settled, whereas she describes a position she now holds rather than a question still open."
+    "C": "A moratorium is the searching phase itself, before anything is settled, whereas she describes a position she now holds rather than a question still open."
    },
    "category": "8A",
    "skill": "skill-2",
@@ -1138,17 +1138,17 @@
    "passageId": null,
    "stem": "A tone has been paired with food until the tone alone makes a dog salivate. The tone is then presented repeatedly with no food, and salivation to the tone declines. The decline is an instance of:",
    "choices": {
-    "A": "habituation of an unlearned response to a repeated stimulus",
+    "A": "extinction of a conditioned response that no longer predicts anything",
     "B": "spontaneous recovery of a response after a rest interval",
-    "C": "extinction of a conditioned response that no longer predicts anything",
+    "C": "habituation of an unlearned response to a repeated stimulus",
     "D": "latent inhibition of learning about a stimulus already familiar"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Presenting a conditioned stimulus without the unconditioned stimulus that gave it its power reduces the conditioned response, which is extinction. The response can return later without further pairings, which is why extinction is understood as suppression rather than erasure.",
    "wrong": {
-    "A": "Habituation is the waning of an unlearned response to a repeated stimulus, whereas salivation to the tone was acquired by pairing.",
     "B": "Spontaneous recovery is the return of an extinguished response after a rest, so it names what may happen after this decline rather than the decline.",
-    "D": "Latent inhibition is slower learning about a stimulus made familiar before any pairing, which is a fact about acquisition rather than about loss."
+    "D": "Latent inhibition is slower learning about a stimulus made familiar before any pairing, which is a fact about acquisition rather than about loss.",
+    "C": "Habituation is the waning of an unlearned response to a repeated stimulus, whereas salivation to the tone was acquired by pairing."
    },
    "category": "7C",
    "skill": "skill-1",
@@ -1162,15 +1162,15 @@
    "choices": {
     "A": "It should roughly double, because long words carry more meaning and meaning competes with the syllable.",
     "B": "It should stay as it is, because the rehearsal system plays no part when words are read rather than heard.",
-    "C": "It should reverse, because long words become more distinctive when rehearsal is unavailable.",
-    "D": "It should largely disappear, because the syllable prevents the rehearsal whose speed depends on word length."
+    "C": "It should largely disappear, because the syllable prevents the rehearsal whose speed depends on word length.",
+    "D": "It should reverse, because long words become more distinctive when rehearsal is unavailable."
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "The advantage of short words comes from rehearsal: more short items can be refreshed before they decay. Occupying the articulators with an irrelevant syllable removes rehearsal from the task, so there is no longer a process whose rate depends on how long the words take to say, and the effect of word length goes with it.",
    "wrong": {
     "A": "Nothing about an irrelevant syllable engages meaning, and the word-length effect is a matter of the time items take to rehearse rather than of what they denote.",
     "B": "Words that are read are ordinarily recoded into a sound-based form and rehearsed there, which is why suppression affects visually presented lists at all.",
-    "C": "A reversal would require long words to gain an advantage, and nothing in the task rewards their greater physical distinctiveness."
+    "D": "A reversal would require long words to gain an advantage, and nothing in the task rewards their greater physical distinctiveness."
    },
    "category": "6B",
    "skill": "skill-2",
@@ -1183,16 +1183,16 @@
    "stem": "A man can distinguish blues from yellows but confuses reds with greens at all intensities. The most likely basis of his difficulty is:",
    "choices": {
     "A": "damage to the opponent cells that carry the blue-yellow comparison",
-    "B": "a loss of rod function, which removes hue discrimination at low light levels",
-    "C": "the absence of one cone photopigment, leaving two functioning cone classes",
+    "B": "the absence of one cone photopigment, leaving two functioning cone classes",
+    "C": "a loss of rod function, which removes hue discrimination at low light levels",
     "D": "an unusually persistent afterimage in the affected part of the spectrum"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Red-green confusion with blue-yellow discrimination intact is the signature of dichromacy from a missing cone photopigment, most often one of the two with overlapping long and middle wavelength sensitivities. With two classes remaining, wavelength differences along one axis can still be signalled and those along the other cannot.",
    "wrong": {
     "A": "Damage to the blue-yellow comparison would disturb blues and yellows, and it is those that he distinguishes without difficulty.",
-    "B": "Rods do not signal hue at all, so losing them affects vision in dim light rather than the discrimination of colours.",
-    "D": "An afterimage is a brief consequence of adaptation, not a standing failure to discriminate two regions of the spectrum."
+    "D": "An afterimage is a brief consequence of adaptation, not a standing failure to discriminate two regions of the spectrum.",
+    "C": "Rods do not signal hue at all, so losing them affects vision in dim light rather than the discrimination of colours."
    },
    "category": "6A",
    "skill": "skill-1",
@@ -1204,17 +1204,17 @@
    "passageId": null,
    "stem": "A woman reports surges of intense fear arriving without warning two or three times a month, each lasting about ten minutes, with a pounding heart and a fear that she is dying, and says she now spends much of her time dreading the next one. Which description fits best?",
    "choices": {
-    "A": "generalised anxiety disorder, in which worry is persistent and spread across many areas of life",
-    "B": "panic disorder, in which unexpected attacks recur and become themselves the object of fear",
+    "A": "panic disorder, in which unexpected attacks recur and become themselves the object of fear",
+    "B": "generalised anxiety disorder, in which worry is persistent and spread across many areas of life",
     "C": "a specific phobia, in which fear is reliably cued by one object or situation",
     "D": "obsessive-compulsive disorder, in which intrusive thoughts drive repeated rituals"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Unexpected attacks of short duration with marked bodily symptoms, followed by persistent apprehension about further attacks, is the pattern that defines panic disorder. The fear has taken the attacks themselves as its object, which is what distinguishes it from fear of a situation.",
    "wrong": {
-    "A": "Generalised anxiety involves worry spread across work, health, family and other domains rather than concentrated on the attacks.",
     "C": "A specific phobia requires a cue; these attacks arrive without warning and are not tied to an object or situation.",
-    "D": "No intrusive thought or ritual is described, and the dread reported follows the attacks rather than driving any repeated behaviour."
+    "D": "No intrusive thought or ritual is described, and the dread reported follows the attacks rather than driving any repeated behaviour.",
+    "B": "Generalised anxiety involves worry spread across work, health, family and other domains rather than concentrated on the attacks."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -1227,16 +1227,16 @@
    "stem": "Why does avoiding a feared situation tend to maintain the fear rather than reduce it?",
    "choices": {
     "A": "The fear is positively reinforced by the sympathy that others offer when avoidance is observed.",
-    "B": "Escape is negatively reinforced by the relief that follows, so avoidance strengthens while the feared prediction goes untested.",
-    "C": "The fear response habituates while the situation is avoided, which is why it returns on the next encounter.",
+    "B": "The fear response habituates while the situation is avoided, which is why it returns on the next encounter.",
+    "C": "Escape is negatively reinforced by the relief that follows, so avoidance strengthens while the feared prediction goes untested.",
     "D": "Avoidance punishes the fear response, and a punished response recovers more strongly later."
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "Leaving the situation removes an aversive state, and removing an aversive state reinforces whatever preceded it. So avoidance becomes more likely, and because the person is never present when the predicted catastrophe fails to arrive, the prediction is never disconfirmed.",
    "wrong": {
     "A": "Attention from others may reinforce complaints, but avoidance is maintained in private as well, which this cannot explain.",
-    "C": "Habituation requires exposure to the stimulus; it cannot occur while the situation is being avoided.",
-    "D": "Avoidance does not deliver any aversive consequence for being afraid, and a punished response does not recover more strongly for having been punished."
+    "D": "Avoidance does not deliver any aversive consequence for being afraid, and a punished response does not recover more strongly for having been punished.",
+    "B": "Habituation requires exposure to the stimulus; it cannot occur while the situation is being avoided."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -1249,16 +1249,16 @@
    "stem": "A man who has been treated for depression gives his colleagues a carefully edited account of his two months away from work, and a fuller account to his brother. Which concept best describes what he is doing?",
    "choices": {
     "A": "role conflict, because the demands of two of his roles cannot both be met",
-    "B": "deindividuation, because his sense of himself dissolves into the group at work",
-    "C": "impression management, because each account is shaped for the audience before which it is given",
+    "B": "impression management, because each account is shaped for the audience before which it is given",
+    "C": "deindividuation, because his sense of himself dissolves into the group at work",
     "D": "a self-fulfilling prophecy, because his colleagues' expectations will bring about what they expect"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Presenting a version of oneself fitted to the audience, and keeping a different version for a backstage audience, is impression management in the dramaturgical sense. The two accounts are both his, and which is given depends on who is watching.",
    "wrong": {
     "A": "Role conflict arises when two roles make incompatible demands at once, and nothing here requires him to be colleague and brother simultaneously.",
-    "B": "Deindividuation is a loss of individual identity within a crowd, whereas he is managing his individual identity with some care.",
-    "D": "A self-fulfilling prophecy requires others' expectations to produce the expected conduct, and here it is he who is shaping what they expect."
+    "D": "A self-fulfilling prophecy requires others' expectations to produce the expected conduct, and here it is he who is shaping what they expect.",
+    "C": "Deindividuation is a loss of individual identity within a crowd, whereas he is managing his individual identity with some care."
    },
    "category": "8C",
    "skill": "skill-2",
@@ -1272,15 +1272,15 @@
    "choices": {
     "A": "a mark that identifies a person as discredited in the eyes of others",
     "B": "differential treatment that follows from the mark rather than from conduct",
-    "C": "a stable trait of the stigmatised person that draws the mark to him",
-    "D": "the management of information about oneself so as to avoid being marked"
+    "C": "the management of information about oneself so as to avoid being marked",
+    "D": "a stable trait of the stigmatised person that draws the mark to him"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Stigma is treated as a relation between a person and an audience: a mark, the reaction to it, and the work the marked person does to control who knows. Locating it in a trait of the person reverses that account, making the reaction a consequence of the individual rather than of the marking.",
    "wrong": {
     "A": "A mark that discredits is the starting point of every sociological account of stigma, which is why identical conduct draws different reactions once labelled.",
     "B": "Treatment that follows the label rather than the conduct is the central phenomenon, and vignette studies are designed to isolate it.",
-    "D": "Concealment and selective disclosure are standard parts of the account, since a marked person must decide who is told."
+    "C": "Concealment and selective disclosure are standard parts of the account, since a marked person must decide who is told."
    },
    "category": "8B",
    "skill": "skill-1",
@@ -1293,16 +1293,16 @@
    "stem": "A colleague explains to a woman how her health plan's referral system works and which form she must complete to see a specialist. Which kind of social support is this?",
    "choices": {
     "A": "emotional support, which consists of expressions of care, sympathy and esteem",
-    "B": "informational support, which consists of advice and guidance about a problem",
-    "C": "instrumental support, which consists of money, labour or other tangible aid",
+    "B": "instrumental support, which consists of money, labour or other tangible aid",
+    "C": "informational support, which consists of advice and guidance about a problem",
     "D": "companionship, which consists of shared activity that takes the mind off a problem"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "What is transferred is knowledge about how to proceed, which is the defining content of informational support. The colleague neither performs the task, nor offers money, nor addresses how the woman feels about it.",
    "wrong": {
     "A": "No sympathy or reassurance is offered; the exchange is about the mechanics of a referral.",
-    "C": "Instrumental support means doing something tangible, such as completing the form or driving her to the appointment.",
-    "D": "Companionship is time spent together for its own sake, which is not what an explanation of a referral system provides."
+    "D": "Companionship is time spent together for its own sake, which is not what an explanation of a referral system provides.",
+    "B": "Instrumental support means doing something tangible, such as completing the form or driving her to the appointment."
    },
    "category": "8C",
    "skill": "skill-2",
@@ -1314,17 +1314,17 @@
    "passageId": null,
    "stem": "After a diagnosis becomes known at work, a man finds that colleagues speak to him more slowly and stop asking his opinion, and within a year he describes himself as someone who cannot be relied on. Which concept best captures the change in how he sees himself?",
    "choices": {
-    "A": "self-efficacy, the belief that one can carry out a particular course of action",
+    "A": "the looking-glass self, in which a person's self-concept takes its shape from how others appear to regard him",
     "B": "the fundamental attribution error, in which others' conduct is explained by disposition",
-    "C": "the looking-glass self, in which a person's self-concept takes its shape from how others appear to regard him",
+    "C": "self-efficacy, the belief that one can carry out a particular course of action",
     "D": "social loafing, in which individual effort falls when contributions are pooled"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "The looking-glass self describes exactly this sequence: the man reads how others treat him, infers their view of him, and comes to hold that view himself. The self-concept here is built from reflected appraisals rather than from any change in what he can do.",
    "wrong": {
-    "A": "Self-efficacy concerns a judgement about a specific task; what has changed is a general view of the kind of person he is.",
     "B": "The attribution error concerns how an observer explains someone else's behaviour, and here the person is revising his view of himself.",
-    "D": "Social loafing is a drop in effort within a group task, and nothing describes his effort on a shared task."
+    "D": "Social loafing is a drop in effort within a group task, and nothing describes his effort on a shared task.",
+    "C": "Self-efficacy concerns a judgement about a specific task; what has changed is a general view of the kind of person he is."
    },
    "category": "8A",
    "skill": "skill-2",
@@ -1336,17 +1336,17 @@
    "passageId": null,
    "stem": "Surveys repeatedly find that telling respondents a person's difficulties are caused by a brain disease lowers how much they blame him and raises how dangerous they expect him to be. Which account fits this pattern best?",
    "choices": {
-    "A": "separable components of a stereotype, since a belief about responsibility can change while a belief about danger does not",
-    "B": "cognitive dissonance, since no respondent can hold a belief about blame and a belief about danger at the same time",
+    "A": "cognitive dissonance, since no respondent can hold a belief about blame and a belief about danger at the same time",
+    "B": "separable components of a stereotype, since a belief about responsibility can change while a belief about danger does not",
     "C": "the just-world hypothesis, since respondents conclude that a man in such a position must have deserved it",
     "D": "ingroup bias, since respondents are more generous towards a person they take to resemble themselves"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Beliefs about the cause of a condition, about who is responsible for it and about what the person is likely to do are distinct components of the same stereotype. Shifting one does not drag the others with it, which is why a campaign that lowers blame can leave expected dangerousness untouched or raise it.",
    "wrong": {
-    "B": "Dissonance requires beliefs that contradict one another, and a man can coherently be held blameless and thought unpredictable.",
     "C": "On a just-world account lowered blame should follow from the person being seen as deserving, which is the reverse of what the pattern shows.",
-    "D": "Ingroup bias would predict differences between respondents of different groups rather than a change produced by varying the stated cause."
+    "D": "Ingroup bias would predict differences between respondents of different groups rather than a change produced by varying the stated cause.",
+    "A": "Dissonance requires beliefs that contradict one another, and a man can coherently be held blameless and thought unpredictable."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -1380,17 +1380,17 @@
    "passageId": null,
    "stem": "A country's population pyramid has a narrow base, a bulge through the middle years and a broad top, and its births have run below replacement level for thirty years. Which description of its position in the demographic transition fits?",
    "choices": {
-    "A": "a late position, with births and deaths both low, an ageing age structure and a population that may begin to shrink",
+    "A": "a position in which births have begun to fall from a high level, so growth continues but at a slackening rate",
     "B": "an early position, with births and deaths both high, so the pyramid has a wide base and very few old people in it",
     "C": "a position in which deaths have fallen while births remain high, which is when a population grows at its fastest",
-    "D": "a position in which births have begun to fall from a high level, so growth continues but at a slackening rate"
+    "D": "a late position, with births and deaths both low, an ageing age structure and a population that may begin to shrink"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "The demographic transition runs from high birth and death rates, through a phase in which deaths fall first and the population grows quickly, to low rates of both. A narrow base means few children are being born; a broad top means most members of earlier cohorts have survived into old age; and thirty years below replacement means the cohorts entering the pyramid are smaller than those leaving it. That is the late pattern, and the one in which a population can decline with no rise at all in mortality.",
    "wrong": {
     "B": "An early position shows the opposite pyramid, a wide base of children under a narrow top, because high death rates stop most of each cohort from reaching old age.",
     "C": "This is the phase of fastest growth, when falling deaths meet births that are still high, and it widens the base of the pyramid rather than narrowing it.",
-    "D": "Births falling from a high level still leaves each arriving cohort large; three decades below replacement level is well past the point where growth merely slows."
+    "A": "Births falling from a high level still leaves each arriving cohort large; three decades below replacement level is well past the point where growth merely slows."
    },
    "category": "9B",
    "skill": "skill-1",
@@ -1403,16 +1403,16 @@
    "stem": "A city's population grew by 40,000 people between two censuses. An investigator wants to know how much of that growth was natural increase and how much was people moving in. Which approach best separates the two?",
    "choices": {
     "A": "compare the city's totals at the two censuses and assign the growth to whichever component is larger nationally",
-    "B": "subtract the deaths registered in the city from the births registered there, and compare that figure with the growth",
+    "B": "ask a sample of current residents how long each has lived in the city and project those answers back to the first census",
     "C": "compare the share of residents under fifteen at the two censuses, since a growing population must be a younger one",
-    "D": "ask a sample of current residents how long each has lived in the city and project those answers back to the first census"
+    "D": "subtract the deaths registered in the city from the births registered there, and compare that figure with the growth"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Growth over an interval is natural increase, births minus deaths, plus net migration, arrivals minus departures. Registers of births and deaths measure the first term directly, so the second can be recovered as whatever is left of the 40,000 once natural increase has been taken out. Estimating net migration as that residual is the standard approach, because arrivals and departures are nowhere counted as completely as births and deaths are.",
    "wrong": {
     "A": "The national balance between the two components says nothing about one city, which may be gaining migrants while the country as a whole grows through natural increase.",
     "C": "A population can grow younger through the arrival of young adults and the children they then have, so the age structure cannot tell natural increase and migration apart.",
-    "D": "A sample of current residents omits everyone who left or died during the interval, and length of residence records no births and no deaths at all."
+    "B": "A sample of current residents omits everyone who left or died during the interval, and length of residence records no births and no deaths at all."
    },
    "category": "9B",
    "skill": "skill-3",

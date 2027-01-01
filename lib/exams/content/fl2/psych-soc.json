@@ -148,16 +148,16 @@
    "stem": "The technician scored one stage from which sleepers are hardest to wake and which the passage identifies as most reduced by rapid rotation. Which electroencephalographic feature characterises that stage?",
    "choices": {
     "A": "alpha waves of 8 to 12 Hz",
-    "B": "sleep spindles and K-complexes",
+    "B": "high-amplitude delta waves below 4 Hz",
     "C": "low-voltage mixed-frequency activity with rapid eye movements",
-    "D": "high-amplitude delta waves below 4 Hz"
+    "D": "sleep spindles and K-complexes"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Stage 3 of non-REM sleep is slow-wave sleep, defined by high-amplitude delta activity below about 4 Hz, and it is the stage from which a sleeper is hardest to rouse. Table 1 shows stage 3 falling from 95 minutes under a day rota to 60 under rapid rotation, the largest proportional loss of any stage.",
    "wrong": {
     "A": "Alpha activity dominates quiet wakefulness with the eyes closed and drops away at sleep onset, so it does not define any sleep stage.",
-    "B": "Spindles and K-complexes are the signature of stage 2, which is lighter sleep and which Table 1 shows falling by only 30 minutes.",
-    "C": "Low-voltage mixed-frequency activity with rapid eye movements describes REM sleep, not the deepest non-REM stage."
+    "C": "Low-voltage mixed-frequency activity with rapid eye movements describes REM sleep, not the deepest non-REM stage.",
+    "D": "Spindles and K-complexes are the signature of stage 2, which is lighter sleep and which Table 1 shows falling by only 30 minutes."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -169,17 +169,17 @@
    "passageId": "ps2-p1",
    "stem": "Which feature of this study most limits the conclusion that rotating shifts caused the reduction in total sleep time?",
    "choices": {
-    "A": "Sleep was recorded on a single night rather than over a week",
+    "A": "Staff were already on their rotas, which the investigators did not assign",
     "B": "The vigilance task was given only after the recorded night",
     "C": "The technician scored epochs without knowing the participant's rota",
-    "D": "Staff were already on their rotas, which the investigators did not assign"
+    "D": "Sleep was recorded on a single night rather than over a week"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The rota was set by the hospital's scheduling office, so whatever determined who ended up on a rapid rotation, such as seniority, caring responsibilities or a preference for the extra pay, may also bear on how well a person sleeps. Without random assignment the groups are not exchangeable and a difference between them cannot be attributed to the rota itself.",
    "wrong": {
-    "A": "A single night makes the estimate noisier but does not bias it toward one rota, so it weakens precision rather than the causal claim.",
     "B": "A pre-task vigilance measure would be useful, but the absence of one does not explain why the groups differed in sleep.",
-    "C": "Blind scoring is a strength of the study: it removes one route by which the scorer's expectations could shape the stage totals."
+    "C": "Blind scoring is a strength of the study: it removes one route by which the scorer's expectations could shape the stage totals.",
+    "D": "A single night makes the estimate noisier but does not bias it toward one rota, so it weakens precision rather than the causal claim."
    },
    "category": "6B",
    "skill": "skill-3",
@@ -285,7 +285,7 @@
     "D": "48%"
    },
    "correct": "C",
-   "explanation": "The shared variance is the square of the correlation, and 0.48 × 0.48 = 0.23, so about 23% of the variance in 30-month vocabulary is accounted for. The remaining 77% is not, which is worth holding in mind before the measure is treated as the main driver of vocabulary growth.",
+   "explanation": "The shared variance is the square of the correlation, and 0.48 \u00d7 0.48 = 0.23, so about 23% of the variance in 30-month vocabulary is accounted for. The remaining 77% is not, which is worth holding in mind before the measure is treated as the main driver of vocabulary growth.",
    "wrong": {
     "A": "This squares 0.24, the correlation for adult words per hour, and so answers for the wrong row of the table.",
     "B": "This squares 0.44, the partial correlation with adult word count removed, which answers a different question from the one asked.",
@@ -303,15 +303,15 @@
    "choices": {
     "A": "recruiting a further 200 families from the same nurseries",
     "B": "transcribing all 48 recorded hours per family rather than six",
-    "C": "assigning families at random to a programme that trains contingent replying",
-    "D": "adjusting the correlation for hours of audible television as well"
+    "C": "adjusting the correlation for hours of audible television as well",
+    "D": "assigning families at random to a programme that trains contingent replying"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "The design is observational, so the association is open to reverse causation and to a third variable that raises both replying and word learning. Assigning families at random to an intervention that changes the proposed cause, and then measuring the outcome, is what converts the association into evidence about direction.",
    "wrong": {
     "A": "A larger sample narrows the confidence interval around a correlation but leaves every alternative explanation of that correlation intact.",
     "B": "Fuller transcription improves how precisely the input is measured and still cannot distinguish cause from consequence.",
-    "D": "Adding a covariate addresses only the confounders that happen to be measured, and the investigators have already shown that one such adjustment leaves the association in place."
+    "C": "Adding a covariate addresses only the confounders that happen to be measured, and the investigators have already shown that one such adjustment leaves the association in place."
    },
    "category": "6B",
    "skill": "skill-3",
@@ -346,16 +346,16 @@
    "stem": "Withdrawing the tokens without announcement while the reading sessions continued unchanged is an instance of:",
    "choices": {
     "A": "negative reinforcement of the reading response",
-    "B": "extinction of the reinforced response",
+    "B": "habituation to the reading task",
     "C": "punishment of the reading response",
-    "D": "habituation to the reading task"
+    "D": "extinction of the reinforced response"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Extinction is the withholding of a reinforcer that a response has previously produced, and the behaviour declines as a result. That is exactly the withdrawal phase: nothing aversive is introduced and nothing is removed contingent on the child's behaviour, the tokens simply stop arriving.",
    "wrong": {
     "A": "Negative reinforcement would mean removing something unpleasant when the child reads, which would raise reading rather than lower it.",
     "C": "Punishment requires a consequence delivered because the response occurred; here the consequence is that nothing happens at all.",
-    "D": "Habituation is the waning of a reflexive response to a repeated stimulus and does not describe a change in a reinforced operant."
+    "B": "Habituation is the waning of a reflexive response to a repeated stimulus and does not describe a change in a reinforced operant."
    },
    "category": "7C",
    "skill": "skill-1",
@@ -367,17 +367,17 @@
    "passageId": "ps2-p3",
    "stem": "Figure 1 shows the variable-ratio group reading most persistently after the tokens stopped. Which account best explains that result?",
    "choices": {
-    "A": "an unrewarded run of pages was never a reliable signal that no token was coming",
-    "B": "the variable-ratio group had collected more tokens in total during the token phase",
+    "A": "the variable-ratio group had collected more tokens in total during the token phase",
+    "B": "an unrewarded run of pages was never a reliable signal that no token was coming",
     "C": "the variable-ratio group's reading had by then become intrinsically motivated",
     "D": "a token earned on a variable schedule is a stronger reinforcer than one earned on a fixed schedule"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "On a fixed ratio the child learns precisely when a token is due, so the first page past the tenth that pays nothing is informative and the behaviour drops quickly. On a variable ratio long unrewarded runs occurred during training itself, so the same runs during withdrawal carry no new information, which is why variable schedules are the most resistant to extinction.",
    "wrong": {
-    "B": "All three groups were reading the same 45 pages per session by the end of the token phase, and the variable-ratio schedule paid on average every tenth page just as the fixed ratio did.",
     "C": "Nothing in the figure speaks to the children's reasons, and the variable-ratio group's reading declined too, which is not what a shift to intrinsic motivation would predict.",
-    "D": "The tokens were identical across groups; what differed was the rule by which they arrived, not their value."
+    "D": "The tokens were identical across groups; what differed was the rule by which they arrived, not their value.",
+    "A": "All three groups were reading the same 45 pages per session by the end of the token phase, and the variable-ratio schedule paid on average every tenth page just as the fixed ratio did."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -411,17 +411,17 @@
    "passageId": "ps2-p3",
    "stem": "Children were assigned to schedules at random, but the teachers who recorded each child's pages knew which schedule the child was on. Which problem does this most directly introduce?",
    "choices": {
-    "A": "regression to the mean across the withdrawal sessions",
-    "B": "experimenter expectancy shaping the recorded outcome",
+    "A": "experimenter expectancy shaping the recorded outcome",
+    "B": "regression to the mean across the withdrawal sessions",
     "C": "a selection effect arising from how children entered the groups",
     "D": "differential attrition between the three groups"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The outcome is recorded by a person who knows the condition and who may hold an expectation about what each schedule should produce, which can shift borderline judgements about what counts as a page read. Blinding whoever records the outcome is the standard remedy, and it is independent of whether assignment was random.",
    "wrong": {
-    "A": "Regression to the mean concerns extreme scores drifting toward the average on retest, which is not what unblinded recording produces.",
     "C": "Assignment was random, which is precisely what rules out a selection effect in how children entered the groups.",
-    "D": "Attrition is about children leaving the study, and the passage reports that sessions continued unchanged for all three groups."
+    "D": "Attrition is about children leaving the study, and the passage reports that sessions continued unchanged for all three groups.",
+    "B": "Regression to the mean concerns extreme scores drifting toward the average on retest, which is not what unblinded recording produces."
    },
    "category": "7C",
    "skill": "skill-3",
@@ -434,16 +434,16 @@
    "stem": "Which of the following statements is LEAST consistent with Figure 1?",
    "choices": {
     "A": "reading fell in all three groups once the tokens stopped",
-    "B": "the fixed-ratio group had fallen below the fixed-interval group by the fourth withdrawal session",
+    "B": "the variable-ratio group showed the steepest single-session fall of the three",
     "C": "the three groups read about the same amount in the final token session",
-    "D": "the variable-ratio group showed the steepest single-session fall of the three"
+    "D": "the fixed-ratio group had fallen below the fixed-interval group by the fourth withdrawal session"
    },
-   "correct": "D",
+   "correct": "B",
    "explanation": "Between the final token session and the first withdrawal session the variable-ratio group fell from 45 to 42 pages, the smallest drop of the three, while the fixed-interval group fell from 45 to 30. No later interval in the figure has the variable-ratio curve falling fastest either, so this is the statement the figure contradicts.",
    "wrong": {
     "A": "The figure is consistent with this: every curve declines from the final token session onward.",
-    "B": "The figure is consistent with this: the fixed-ratio curve reaches 9 pages while the fixed-interval curve reaches 12.",
-    "C": "The figure is consistent with this: all three curves begin the withdrawal phase from the same 45 pages."
+    "C": "The figure is consistent with this: all three curves begin the withdrawal phase from the same 45 pages.",
+    "D": "The figure is consistent with this: the fixed-ratio curve reaches 9 pages while the fixed-interval curve reaches 12."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -499,17 +499,17 @@
    "passageId": "ps2-p4",
    "stem": "Attendance at week eight differed across the arms, at 68, 62 and 74 of 80. Which analytic approach best protects the comparison against the bias this introduces?",
    "choices": {
-    "A": "analysing only those patients who attended all eight weeks",
+    "A": "analysing every patient in the arm to which they were allocated",
     "B": "replacing each missing week-eight score with the mean of that arm",
-    "C": "analysing every patient in the arm to which they were allocated",
+    "C": "analysing only those patients who attended all eight weeks",
     "D": "dropping the arm with the most missing scores from the comparison"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Analysing patients in the arm to which they were allocated, whatever they went on to do afterwards, preserves the comparability that randomisation created. Patients who leave an arm tend to differ from those who stay, so any analysis that selects on staying reintroduces exactly the differences the allocation removed.",
    "wrong": {
-    "A": "Restricting the analysis to completers conditions on an event that happened after allocation, and the antidepressant arm lost patients for a reason tied to the treatment itself.",
     "B": "Filling in the arm's own mean understates the uncertainty and assumes the missing patients were doing as well as those who stayed, which is the assumption most in doubt.",
-    "D": "Discarding an arm removes the comparison the trial was designed to make and does not repair the missing data in the others."
+    "D": "Discarding an arm removes the comparison the trial was designed to make and does not repair the missing data in the others.",
+    "C": "Restricting the analysis to completers conditions on an event that happened after allocation, and the antidepressant arm lost patients for a reason tied to the treatment itself."
    },
    "category": "7A",
    "skill": "skill-3",
@@ -565,17 +565,17 @@
    "passageId": "ps2-p5",
    "stem": "Positive symptoms fell at every dose while negative symptoms barely moved. Which conclusion does this pattern best support?",
    "choices": {
-    "A": "the two symptom clusters do not depend to the same degree on the mechanism the drug acts on",
+    "A": "the negative subscale failed to measure the construct it was intended to measure",
     "B": "the negative symptoms recorded at six weeks were side effects of the drug itself",
-    "C": "the negative subscale failed to measure the construct it was intended to measure",
+    "C": "the two symptom clusters do not depend to the same degree on the mechanism the drug acts on",
     "D": "negative symptoms would have fallen had the dose been raised beyond the high dose"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "A manipulation that moves one measure a great deal and another hardly at all is evidence that the two measures do not share the same determinants. Blocking D2 receptors across three dose levels shifts the positive cluster by 6, 11 and 12 points while the negative cluster shifts by 1, 2 and 0, which points to a mechanism specific to the first cluster.",
    "wrong": {
     "B": "Negative symptoms were present at entry, at a mean of 15 before any drug was given, so the drug cannot be their source.",
-    "C": "A measure that registers a mean of 15 at entry and detects movement side effects separately is behaving as intended; failing to change is a result, not a measurement failure.",
-    "D": "The trend across the three doses runs the other way: negative symptoms moved by 1 point at the low dose, 2 at the standard dose and not at all at the high dose."
+    "D": "The trend across the three doses runs the other way: negative symptoms moved by 1 point at the low dose, 2 at the standard dose and not at all at the high dose.",
+    "A": "A measure that registers a mean of 15 at entry and detects movement side effects separately is behaving as intended; failing to change is a result, not a measurement failure."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -587,17 +587,17 @@
    "passageId": "ps2-p5",
    "stem": "Which observation in Table 1 argues most strongly against prescribing the high dose rather than the standard dose?",
    "choices": {
-    "A": "negative symptoms did not improve at the high dose",
+    "A": "side effects doubled for one further point of positive-symptom gain",
     "B": "positive symptoms fell by 12 points at the high dose",
     "C": "the low dose produced the fewest movement side effects",
-    "D": "side effects doubled for one further point of positive-symptom gain"
+    "D": "negative symptoms did not improve at the high dose"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The high dose lowers positive symptoms to 12 against the standard dose's 13, a gain of a single point, while the movement side-effect score goes from 5 to 11. A comparison of the extra benefit with the extra harm is what bears on the choice between those two doses, and here the harm is far larger.",
    "wrong": {
-    "A": "Negative symptoms failed to improve at every dose, so this is not a reason to prefer one of the two doses over the other.",
     "B": "A 12-point fall is the high dose's benefit, which taken alone is an argument for it rather than against it.",
-    "C": "That the low dose has the fewest side effects bears on a different choice, since its positive-symptom fall of 6 points is much the smallest."
+    "C": "That the low dose has the fewest side effects bears on a different choice, since its positive-symptom fall of 6 points is much the smallest.",
+    "D": "Negative symptoms failed to improve at every dose, so this is not a reason to prefer one of the two doses over the other."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -631,17 +631,17 @@
    "passageId": "ps2-p5",
    "stem": "The clinic's findings are most consistent with which account of the symptoms of psychosis?",
    "choices": {
-    "A": "excess dopamine signalling in mesolimbic pathways underlies the positive cluster",
+    "A": "blockade of dopamine receptors in the striatum relieves the negative cluster",
     "B": "excess dopamine signalling in mesolimbic pathways underlies both clusters equally",
     "C": "a deficit of acetylcholine in the basal forebrain underlies the positive cluster",
-    "D": "blockade of dopamine receptors in the striatum relieves the negative cluster"
+    "D": "excess dopamine signalling in mesolimbic pathways underlies the positive cluster"
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "A drug that blocks D2 receptors reduces hallucinations and delusions in proportion to dose while leaving blunted affect and poverty of speech untouched, which is the pattern predicted if excess dopamine transmission in mesolimbic pathways drives the positive cluster specifically. The movement side effects, which rise with dose, are attributed to the same blockade in motor pathways.",
    "wrong": {
     "B": "If one mechanism drove both clusters equally, the negative subscale should have fallen alongside the positive subscale, and it moved by at most 2 points.",
     "C": "Nothing in the study manipulates acetylcholine, and the drug used acts on dopamine receptors.",
-    "D": "The table shows negative symptoms unchanged at the high dose, so blockade did not relieve that cluster at any dose tested."
+    "A": "The table shows negative symptoms unchanged at the high dose, so blockade did not relieve that cluster at any dose tested."
    },
    "category": "7A",
    "skill": "skill-1",
@@ -675,17 +675,17 @@
    "passageId": "ps2-p6",
    "stem": "Which comparison between conditions in Table 1 isolates the effect of goal difficulty most cleanly?",
    "choices": {
-    "A": "do your best against the easy goal",
-    "B": "the easy goal against the difficult goal",
+    "A": "the easy goal against the difficult goal",
+    "B": "do your best against the easy goal",
     "C": "the difficult goal against the difficult goal with a model",
     "D": "do your best against the difficult goal with a model"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Both of these conditions were given a specific numerical target and neither saw a model, so the only feature that differs between them is how demanding the target was. That is what makes the 9 against 14 puzzles and the 5.0 against 9.5 minutes attributable to difficulty rather than to specificity or to modelling.",
    "wrong": {
-    "A": "The do-your-best instruction supplies no number at all, so this comparison confounds how difficult the goal was with whether there was a specific goal.",
     "C": "These two conditions share the same difficult goal and differ in whether a model was watched, so the comparison isolates modelling instead.",
-    "D": "These conditions differ in both specificity and modelling at once, so neither effect can be separated from the other."
+    "D": "These conditions differ in both specificity and modelling at once, so neither effect can be separated from the other.",
+    "B": "The do-your-best instruction supplies no number at all, so this comparison confounds how difficult the goal was with whether there was a specific goal."
    },
    "category": "7A",
    "skill": "skill-2",
@@ -697,17 +697,17 @@
    "passageId": "ps2-p6",
    "stem": "The group that watched the recording persisted longest after failure, although the model was absent while they worked. Which process best accounts for the model's effect?",
    "choices": {
-    "A": "vicarious experience raised their expectation that further effort would succeed",
+    "A": "the model's success reinforced the participants' own responses directly",
     "B": "the model's presence produced social facilitation during the task itself",
-    "C": "the model's success reinforced the participants' own responses directly",
+    "C": "vicarious experience raised their expectation that further effort would succeed",
     "D": "watching the model classically conditioned a positive response to the puzzles"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Seeing another person of similar standing fail and then recover supplies information about what effort accomplishes without the observer having to try it, which is the vicarious route to self-efficacy. The table is consistent with this: confidence after the task was highest in that condition, at 7.9, and so was persistence.",
    "wrong": {
     "B": "Social facilitation requires another person to be present while the task is performed, and the passage states that nobody worked in the presence of another person.",
-    "C": "Reinforcement acts on the behaviour of the person who receives it; the model's token or success cannot reinforce a response the participant had not yet made.",
-    "D": "Classical conditioning pairs a neutral stimulus with one that already elicits a response, which is not what observing a problem-solving sequence does."
+    "D": "Classical conditioning pairs a neutral stimulus with one that already elicits a response, which is not what observing a problem-solving sequence does.",
+    "A": "Reinforcement acts on the behaviour of the person who receives it; the model's token or success cannot reinforce a response the participant had not yet made."
    },
    "category": "7C",
    "skill": "skill-2",
@@ -763,17 +763,17 @@
    "passageId": "ps2-p7",
    "stem": "Which mechanism best explains why the position of the demographic form mattered under one framing and not the other?",
    "choices": {
-    "A": "it made a group identity salient where ability was said to be measured",
-    "B": "it reduced the time available for working on the 20 items",
+    "A": "it reduced the time available for working on the 20 items",
+    "B": "it made a group identity salient where ability was said to be measured",
     "C": "it lowered the students' general self-esteem for the rest of the day",
     "D": "it made the individual test items themselves harder to solve"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Identity salience alone is not enough and a diagnostic framing alone is not enough; the cost appears where both are present, because only then does the result threaten to say something about the group one has just been reminded of belonging to. That is why the two factors multiply rather than add.",
    "wrong": {
-    "B": "The passage states that the form took under a minute and was timed separately, so every cell had the same 20 minutes for the test.",
     "C": "A general drop in self-esteem would have depressed performance under the puzzle framing too, and the puzzle rows differ by only 0.4 items.",
-    "D": "The same 20 items were used in every cell, so item difficulty cannot vary between them."
+    "D": "The same 20 items were used in every cell, so item difficulty cannot vary between them.",
+    "A": "The passage states that the form took under a minute and was timed separately, so every cell had the same 20 minutes for the test."
    },
    "category": "8A",
    "skill": "skill-2",
@@ -897,15 +897,15 @@
    "choices": {
     "A": "it reduced the number of people who could have acted",
     "B": "it gave the participant a direct instruction to help",
-    "C": "it supplied a complete model of the helping response to copy",
-    "D": "it removed the ambiguity that had made sitting still look appropriate"
+    "C": "it removed the ambiguity that had made sitting still look appropriate",
+    "D": "it supplied a complete model of the helping response to copy"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "Participants in the third condition reported taking the sound to be part of the study because nobody else had moved, which is inaction being read as evidence that nothing is wrong. One person treating the sound as worth attending to breaks that reading, and intervention doubles from 31 to 62 percent without the number present changing.",
    "wrong": {
     "A": "Five others were present in both conditions, so the number who could have acted was identical.",
     "B": "The confederate said nothing further, so no instruction of any kind was given.",
-    "C": "The confederate never left the room or called out, so no helping response was modelled for the participant to copy."
+    "D": "The confederate never left the room or called out, so no helping response was modelled for the participant to copy."
    },
    "category": "8C",
    "skill": "skill-2",
@@ -918,16 +918,16 @@
    "stem": "Each of the following changes to the staged emergency would be expected to raise the proportion who intervene EXCEPT:",
    "choices": {
     "A": "the voice in the next room calling the participant by name",
-    "B": "adding four further bystanders who glance up and remain seated",
+    "B": "making the sounds unmistakably those of a serious injury",
     "C": "recruiting participants who hold a current first-aid certificate",
-    "D": "making the sounds unmistakably those of a serious injury"
+    "D": "adding four further bystanders who glance up and remain seated"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "Adding bystanders who do nothing works in the opposite direction, both by dividing responsibility further and by adding to the number of people whose stillness suggests no emergency. The table already shows intervention falling from 78 to 45 to 31 percent as the number present rose from none to two to five.",
    "wrong": {
     "A": "Being named assigns the obligation to one person and so undoes the division of responsibility, which raises intervention.",
     "C": "Knowing what to do removes the fear of acting wrongly, which is one of the costs that holds a bystander back.",
-    "D": "An unmistakable emergency removes the ambiguity that let participants read the sound as part of the study, which raises intervention."
+    "B": "An unmistakable emergency removes the ambiguity that let participants read the sound as part of the study, which raises intervention."
    },
    "category": "8C",
    "skill": "skill-2",
@@ -1027,17 +1027,17 @@
    "passageId": "ps2-p10",
    "stem": "The analysts note that the share of one group's residents within a tract is a crude summary, and that a measure of how evenly two populations are spread across all of a city's tracts would be better. The measure they are describing is:",
    "choices": {
-    "A": "an index of dissimilarity",
-    "B": "a dependency ratio",
+    "A": "a dependency ratio",
+    "B": "an index of dissimilarity",
     "C": "a Gini coefficient",
     "D": "a crude mortality rate"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "An index of dissimilarity reports the share of one group that would have to move between tracts for the two populations to be distributed identically, which is precisely a measure of evenness across all the tracts of a city. A within-tract share, by contrast, describes one tract at a time and carries no information about the pattern as a whole.",
    "wrong": {
-    "B": "A dependency ratio compares the population outside working ages with the population within them, which is a measure of age structure.",
     "C": "A Gini coefficient summarises inequality in a distribution such as income, and it is not defined over positions in space.",
-    "D": "A crude mortality rate reports deaths per 1,000 residents and says nothing about how a population is distributed."
+    "D": "A crude mortality rate reports deaths per 1,000 residents and says nothing about how a population is distributed.",
+    "A": "A dependency ratio compares the population outside working ages with the population within them, which is a measure of age structure."
    },
    "category": "9B",
    "skill": "skill-1",
@@ -1095,15 +1095,15 @@
    "choices": {
     "A": "insurance coverage has no bearing on preventable admissions",
     "B": "the residual gradient must be due to the health of individual residents",
-    "C": "the adjustment has removed every confounder of the association",
-    "D": "barriers to care beyond coverage contribute to the gradient"
+    "C": "barriers to care beyond coverage contribute to the gradient",
+    "D": "the adjustment has removed every confounder of the association"
    },
-   "correct": "D",
+   "correct": "C",
    "explanation": "That the gradient shrinks shows coverage accounts for part of it, and that a gradient remains shows coverage is not the whole of it. What is left has to be carried by something else, and the table points to the supply of practices and the share of adults with a usual source of care, both of which fall across the bands.",
    "wrong": {
     "A": "The gradient was reduced by the adjustment, which is direct evidence that coverage accounts for part of it.",
     "B": "The unit of analysis is the tract, and the analysts warn that a difference between bands need not hold of any particular resident.",
-    "C": "Adjusting for one measured variable can only remove that variable's contribution, and nothing in the result speaks to confounders that were not measured."
+    "D": "Adjusting for one measured variable can only remove that variable's contribution, and nothing in the result speaks to confounders that were not measured."
    },
    "category": "10A",
    "skill": "skill-2",
@@ -1137,17 +1137,17 @@
    "passageId": null,
    "stem": "In a tone-detection task an observer is paid for every faint tone she correctly reports and loses nothing for reporting a tone that was not presented. Compared with a session in which false alarms are penalised, she is most likely to:",
    "choices": {
-    "A": "show a higher sensitivity to the tones",
+    "A": "adopt a more lenient criterion, raising both hits and false alarms",
     "B": "adopt a stricter criterion and report fewer tones",
-    "C": "adopt a more lenient criterion, raising both hits and false alarms",
+    "C": "show a higher sensitivity to the tones",
     "D": "leave both her sensitivity and her criterion unchanged"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "Payoffs act on the decision rule rather than on the sensory evidence, so an observer rewarded for hits and not punished for false alarms will accept weaker evidence as sufficient. Both hits and false alarms rise together, which is the signature of a criterion shift rather than of better discrimination.",
    "wrong": {
-    "A": "Sensitivity reflects how well the signal can be distinguished from noise by the sensory system and is not altered by what the responses are worth.",
     "B": "A stricter criterion is what a penalty for false alarms would produce, which is the opposite of the payoff described.",
-    "D": "Leaving the criterion unchanged would mean the payoffs had no effect on the decision, which is not what manipulating them does."
+    "D": "Leaving the criterion unchanged would mean the payoffs had no effect on the decision, which is not what manipulating them does.",
+    "C": "Sensitivity reflects how well the signal can be distinguished from noise by the sensory system and is not altered by what the responses are worth."
    },
    "category": "6A",
    "skill": "skill-2",
@@ -1182,16 +1182,16 @@
    "stem": "A reader works through a handwritten note in which one letter of a familiar word is badly smudged, reads the word correctly, and does not notice the smudge. This is best described as a demonstration of:",
    "choices": {
     "A": "sensory adaptation to a constant stimulus",
-    "B": "bottom-up processing driven by the features present",
-    "C": "top-down processing driven by context and expectation",
+    "B": "top-down processing driven by context and expectation",
+    "C": "bottom-up processing driven by the features present",
     "D": "a failure of transduction in the visual pathway"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The missing feature is supplied by what the reader expects the word to be, given the surrounding letters and the sense of the sentence, which is the defining case of perception guided from the top down. The expectation is strong enough that the gap itself goes unnoticed.",
    "wrong": {
     "A": "Sensory adaptation is the declining response of receptors to an unchanging stimulus, which does not fill in missing information.",
-    "B": "Processing driven only by the features present would have to register the smudge, since the features of the letter are what is degraded.",
-    "D": "Transduction converts light into neural signals and is working normally; the ink, not the eye, is at fault."
+    "D": "Transduction converts light into neural signals and is working normally; the ink, not the eye, is at fault.",
+    "C": "Processing driven only by the features present would have to register the smudge, since the features of the letter are what is degraded."
    },
    "category": "6A",
    "skill": "skill-2",
@@ -1203,17 +1203,17 @@
    "passageId": null,
    "stem": "A student given a list of 20 unrelated words to study recalls the first few and the last few far better than those in the middle. This pattern is known as:",
    "choices": {
-    "A": "the spacing effect",
-    "B": "the serial position effect",
+    "A": "the serial position effect",
+    "B": "the spacing effect",
     "C": "state-dependent recall",
     "D": "proactive interference"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The serial position effect is the characteristic U-shaped recall curve across a list, combining a primacy advantage for early items, which have had most rehearsal and reached long-term storage, with a recency advantage for the last items, which are still available in short-term storage.",
    "wrong": {
-    "A": "The spacing effect concerns the benefit of distributing study sessions over time rather than the position of an item within one list.",
     "C": "State-dependent recall is the advantage of matching the internal state at retrieval to that at encoding, which applies to the whole list alike.",
-    "D": "Proactive interference is disruption of new learning by earlier learning, which would impair the later items in particular rather than the middle ones."
+    "D": "Proactive interference is disruption of new learning by earlier learning, which would impair the later items in particular rather than the middle ones.",
+    "B": "The spacing effect concerns the benefit of distributing study sessions over time rather than the position of an item within one list."
    },
    "category": "6B",
    "skill": "skill-1",
@@ -1226,16 +1226,16 @@
    "stem": "Which structure is most directly implicated in the rapid detection of a threatening facial expression, before the face has been consciously identified?",
    "choices": {
     "A": "the hippocampus",
-    "B": "the amygdala",
+    "B": "the dorsolateral prefrontal cortex",
     "C": "the hypothalamus",
-    "D": "the dorsolateral prefrontal cortex"
+    "D": "the amygdala"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The amygdala receives a fast subcortical route from the thalamus as well as a slower cortical route, which allows it to respond to threatening stimuli before the slower pathway has produced a detailed representation. Lesions to it impair the recognition of fear in faces specifically.",
    "wrong": {
     "A": "The hippocampus supports the formation of new declarative memories and the context in which an event occurred, rather than the rapid evaluation of threat.",
     "C": "The hypothalamus coordinates the endocrine and autonomic response once threat has been registered, which places it downstream of detection.",
-    "D": "The dorsolateral prefrontal cortex supports working memory and the deliberate regulation of a response, both of which are slow."
+    "B": "The dorsolateral prefrontal cortex supports working memory and the deliberate regulation of a response, both of which are slow."
    },
    "category": "6C",
    "skill": "skill-1",
@@ -1248,16 +1248,16 @@
    "stem": "In a study of compliance, participants were instructed to deliver an increasingly unpleasant noise to another person. Which variation would be expected to produce the highest rate of continued compliance?",
    "choices": {
     "A": "the person receiving the noise seated in the same room",
-    "B": "the participant told that responsibility for any harm was theirs alone",
-    "C": "the instruction given by a researcher in the setting where the work was done",
+    "B": "the instruction given by a researcher in the setting where the work was done",
+    "C": "the participant told that responsibility for any harm was theirs alone",
     "D": "two other participants refusing to continue before the participant's turn"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Compliance with an instruction to harm is highest when the person instructing is taken to hold legitimate authority in the setting, because the participant hands responsibility for the outcome to that authority. Everything that undermines the authority's standing, or that returns responsibility to the participant, lowers it.",
    "wrong": {
     "A": "Proximity to the person being harmed makes the consequences immediate and sharply reduces continued compliance.",
-    "B": "Being told the responsibility is theirs alone prevents the transfer of responsibility that sustains compliance.",
-    "D": "Seeing others refuse supplies a model of disobedience and licenses the participant to refuse as well."
+    "D": "Seeing others refuse supplies a model of disobedience and licenses the participant to refuse as well.",
+    "C": "Being told the responsibility is theirs alone prevents the transfer of responsibility that sustains compliance."
    },
    "category": "7B",
    "skill": "skill-2",
@@ -1292,16 +1292,16 @@
    "stem": "A medical student in her final year notices that she has begun to describe herself to others as a clinician rather than as a student. The change is best described as a change in her:",
    "choices": {
     "A": "self-efficacy for clinical work",
-    "B": "role identity",
+    "B": "locus of control over her training",
     "C": "self-esteem relative to her peers",
-    "D": "locus of control over her training"
+    "D": "role identity"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "A role identity is the part of the self-concept attached to a position a person occupies in a social structure, together with the expectations that come with it. Describing oneself by a new position, rather than by one's level of confidence or worth, is a change in which role the self-concept is organised around.",
    "wrong": {
     "A": "Self-efficacy is a judgement of how capably one can perform specified tasks, which can rise without any change in how a person labels herself.",
     "C": "Self-esteem is a global evaluation of one's own worth, and the change described is in category rather than in evaluation.",
-    "D": "Locus of control concerns whether outcomes are attributed to one's own actions or to outside forces, which is a different dimension again."
+    "B": "Locus of control concerns whether outcomes are attributed to one's own actions or to outside forces, which is a different dimension again."
    },
    "category": "8A",
    "skill": "skill-2",
@@ -1314,16 +1314,16 @@
    "stem": "A manager privately believes that workers over 60 learn new systems slowly, but when hiring he applies the same criteria to every applicant and appoints two candidates in their sixties. His conduct is best described as:",
    "choices": {
     "A": "discrimination in the absence of prejudice",
-    "B": "neither prejudice nor discrimination",
-    "C": "prejudice in the absence of discrimination",
+    "B": "prejudice in the absence of discrimination",
+    "C": "neither prejudice nor discrimination",
     "D": "both prejudice and discrimination"
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "Prejudice is an attitude held toward a group, and discrimination is differential treatment of its members. The manager holds the attitude, which satisfies the first, and treats applicants alike, which means the second does not occur, so the two come apart in this case.",
    "wrong": {
     "A": "This reverses the case: it would describe someone who treats a group unequally while holding no negative attitude toward it, as when a rule has an unequal effect.",
-    "B": "The belief about workers over 60 is a negative generalisation about a group, which is prejudice by definition.",
-    "D": "Differential treatment is what the second term requires, and the manager applied the same criteria to every applicant."
+    "D": "Differential treatment is what the second term requires, and the manager applied the same criteria to every applicant.",
+    "C": "The belief about workers over 60 is a negative generalisation about a group, which is prejudice by definition."
    },
    "category": "8B",
    "skill": "skill-2",
@@ -1335,17 +1335,17 @@
    "passageId": null,
    "stem": "A driver slows to let a stranger merge ahead of her in heavy traffic, remarking that she hopes someone will do the same for her one day. Her behaviour is best described as:",
    "choices": {
-    "A": "reciprocal altruism",
+    "A": "social loafing",
     "B": "kin selection",
-    "C": "social loafing",
+    "C": "reciprocal altruism",
     "D": "a foot-in-the-door effect"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Reciprocal altruism is help given at a cost to oneself with the expectation, however vague, that help will be returned at some later time by someone in a similar position. The expectation of a future return is what distinguishes it from help given with no prospect of reciprocation.",
    "wrong": {
     "B": "Kin selection explains help directed at genetic relatives, and a stranger in traffic shares no such relationship.",
-    "C": "Social loafing is reduced effort when a task's output is pooled across a group, which is not a form of helping at all.",
-    "D": "The foot-in-the-door effect is compliance with a large request after agreeing to a small one, and no request was made here."
+    "D": "The foot-in-the-door effect is compliance with a large request after agreeing to a small one, and no request was made here.",
+    "A": "Social loafing is reduced effort when a task's output is pooled across a group, which is not a form of helping at all."
    },
    "category": "8C",
    "skill": "skill-1",
@@ -1357,17 +1357,17 @@
    "passageId": null,
    "stem": "Over several decades, ordinary shyness came to be described in clinical language, assessed with diagnostic criteria and treated with medication. This change is best described as:",
    "choices": {
-    "A": "the sick role being extended to a new group",
-    "B": "medicalization of a form of ordinary variation",
+    "A": "medicalization of a form of ordinary variation",
+    "B": "the sick role being extended to a new group",
     "C": "iatrogenesis arising from treatment",
     "D": "illness behaviour among the newly diagnosed"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "Medicalization is the process by which a condition previously treated as a feature of ordinary life comes to be defined and managed as a medical problem. It changes who holds authority over the condition, moving it from the person and their circle to the clinic.",
    "wrong": {
-    "A": "The sick role is the set of rights and duties granted to someone already recognised as ill, which is a consequence of a condition being medical rather than the process of making it so.",
     "C": "Iatrogenesis is harm produced by medical treatment itself, which is a different phenomenon from the redefinition of a condition.",
-    "D": "Illness behaviour is what a person does once they consider themselves unwell, such as consulting or resting, rather than a change in how a condition is classified."
+    "D": "Illness behaviour is what a person does once they consider themselves unwell, such as consulting or resting, rather than a change in how a condition is classified.",
+    "B": "The sick role is the set of rights and duties granted to someone already recognised as ill, which is a consequence of a condition being medical rather than the process of making it so."
    },
    "category": "9A",
    "skill": "skill-1",
@@ -1402,16 +1402,16 @@
    "stem": "A country's population pyramid is narrow at the base, widest in the bands from 35 to 54 years, and tapering only slowly above that. Over the next three decades this country is most likely to face:",
    "choices": {
     "A": "a falling ratio of dependants to working-age adults",
-    "B": "a rising ratio of older dependants to working-age adults",
+    "B": "high infant mortality concentrated in the first year of life",
     "C": "rapid natural increase from a surplus of births over deaths",
-    "D": "high infant mortality concentrated in the first year of life"
+    "D": "a rising ratio of older dependants to working-age adults"
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "A narrow base means each cohort entering working age is smaller than the one before it, while the large middle bands will themselves pass beyond working age within the period described. Both movements push the ratio of older dependants to working-age adults upward.",
    "wrong": {
     "A": "The total dependency ratio is driven upward by the ageing of the large middle cohorts, which more than offsets the smaller number of children.",
     "C": "A narrow base indicates low fertility, and an ageing population raises deaths, so natural increase will fall rather than accelerate.",
-    "D": "The shape of a pyramid above the base says nothing about infant mortality, and a narrow base is characteristic of countries where it is already low."
+    "B": "The shape of a pyramid above the base says nothing about infant mortality, and a narrow base is characteristic of countries where it is already low."
    },
    "category": "9B",
    "skill": "skill-2",
@@ -1423,17 +1423,17 @@
    "passageId": null,
    "stem": "Residents of one district of a city must travel three times as far as residents of another to reach the nearest pharmacy, grocer selling fresh food, or primary-care practice. This difference is best described as:",
    "choices": {
-    "A": "spatial inequality in access to services",
+    "A": "cultural capital held unequally by residents",
     "B": "intragenerational mobility between districts",
-    "C": "cultural capital held unequally by residents",
+    "C": "spatial inequality in access to services",
     "D": "a difference in the districts' dependency ratios"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Spatial inequality is the unequal distribution of resources and services across the places people live, so that the same income buys different access depending on the address. Distance to a pharmacy or a practice is the standard way the concept is operationalised.",
    "wrong": {
     "B": "Intragenerational mobility is a change in a person's own social position during their lifetime, not a feature of where services are located.",
-    "C": "Cultural capital is a resource a person carries with them, which would not change according to how far the nearest pharmacy is.",
-    "D": "A dependency ratio describes a population's age structure and has no bearing on the distance to a service."
+    "D": "A dependency ratio describes a population's age structure and has no bearing on the distance to a service.",
+    "A": "Cultural capital is a resource a person carries with them, which would not change according to how far the nearest pharmacy is."
    },
    "category": "10A",
    "skill": "skill-1",

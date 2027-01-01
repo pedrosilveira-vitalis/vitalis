@@ -236,16 +236,16 @@
    "stem": "Why is the instrument calibrated by burning benzoic acid rather than by adding up the heat capacities of its parts?",
    "choices": {
     "A": "Benzoic acid burns cooler than the samples, which protects the steel vessel from damage.",
-    "B": "Burning the standard consumes the oxygen that would otherwise oxidise the walls of the vessel.",
-    "C": "The quantity needed is the heat capacity of vessel, stirrer and water acting together, which one combustion measures directly.",
+    "B": "The quantity needed is the heat capacity of vessel, stirrer and water acting together, which one combustion measures directly.",
+    "C": "Burning the standard consumes the oxygen that would otherwise oxidise the walls of the vessel.",
     "D": "Benzoic acid releases the same heat per gram as the samples, so the comparison cancels any error."
    },
-   "correct": "C",
+   "correct": "B",
    "explanation": "The calorimeter constant is a property of the whole assembly: steel vessel, stirrer, thermometer and the water around them all absorb part of the heat. Burning a standard of known energy content and reading the rise measures that lumped quantity in one step, which is both easier and more accurate than estimating each part and summing them.",
    "wrong": {
     "A": "The combustion temperature of the standard is irrelevant to the measurement, and benzoic acid is chosen for the accuracy of its tabulated heat, not for burning gently.",
-    "B": "The bomb is deliberately charged with oxygen in excess, so oxygen is never the limiting reagent and nothing is consumed on the walls.",
-    "D": "Benzoic acid releases 26.4 kJ/g while the samples range from 15.6 to 39.0 kJ/g, so no cancellation of that kind takes place."
+    "D": "Benzoic acid releases 26.4 kJ/g while the samples range from 15.6 to 39.0 kJ/g, so no cancellation of that kind takes place.",
+    "C": "The bomb is deliberately charged with oxygen in excess, so oxygen is never the limiting reagent and nothing is consumed on the walls."
    },
    "category": "5E",
    "skill": "skill-3",
@@ -257,17 +257,17 @@
    "passageId": "cp2-p1",
    "stem": "Which statement best explains why palmitic acid releases more energy per gram than glucose?",
    "choices": {
-    "A": "Palmitic acid has the greater molar mass, so a gram of it holds more chemical bonds.",
+    "A": "Almost all the carbon in palmitic acid is bonded only to hydrogen and carbon, so more of it remains to be oxidised.",
     "B": "Palmitic acid melts at the bath temperature, and the heat of fusion adds to the measured heat.",
     "C": "Glucose dissolves in the water of the bath, so some of its energy is never released as heat.",
-    "D": "Almost all the carbon in palmitic acid is bonded only to hydrogen and carbon, so more of it remains to be oxidised."
+    "D": "Palmitic acid has the greater molar mass, so a gram of it holds more chemical bonds."
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Combustion releases energy by converting C-H and C-C bonds into C=O and O-H bonds. Glucose already carries an oxygen on nearly every carbon, so much of that conversion has already happened; the hydrocarbon chain of a fatty acid has not been oxidised at all, which is why it yields 39.0 kJ/g against 15.6 kJ/g.",
    "wrong": {
-    "A": "Energy per gram is independent of molar mass: dividing by mass removes the size of the molecule from the comparison.",
     "B": "Palmitic acid melts near 63 \u00b0C, well above the bath, and in any case a heat of fusion is far too small to explain a difference of this size.",
-    "C": "The sample is burned inside a sealed vessel and never contacts the bath water, so it cannot dissolve in it."
+    "C": "The sample is burned inside a sealed vessel and never contacts the bath water, so it cannot dissolve in it.",
+    "D": "Energy per gram is independent of molar mass: dividing by mass removes the size of the molecule from the comparison."
    },
    "category": "5B",
    "skill": "skill-1",
@@ -455,17 +455,17 @@
    "passageId": "cp2-p3",
    "stem": "If the second rise in the curve does belong to the imidazole ring, what should the student's titration of the methyl analogue show?",
    "choices": {
-    "A": "All three rises shifted to higher pH, with the spacing between them preserved.",
+    "A": "Two equivalence points, with no buffering region near pH 6.",
     "B": "Four equivalence points rather than three, the extra one from the methyl group.",
     "C": "The first equivalence point moved from 25.0 mL to 50.0 mL.",
-    "D": "Two equivalence points, with no buffering region near pH 6."
+    "D": "All three rises shifted to higher pH, with the spacing between them preserved."
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Replacing the imidazole ring with an unreactive methyl group removes one ionisable group. The analogue then takes two equivalents of base instead of three, so its curve shows two equivalence points, and the plateau whose midpoint sat at pH 6.0 disappears. That is exactly the result that would assign the second rise to the side chain.",
    "wrong": {
-    "A": "Removing a group does not shift the pKa values of the two that remain, and a shift of all three would leave the number of rises unchanged.",
     "B": "A methyl group has no acidic proton, so it cannot consume titrant or add an equivalence point.",
-    "C": "The first equivalence point is set by the amount of analyte and the titrant concentration, both unchanged, so it stays at 25.0 mL."
+    "C": "The first equivalence point is set by the amount of analyte and the titrant concentration, both unchanged, so it stays at 25.0 mL.",
+    "D": "Removing a group does not shift the pKa values of the two that remain, and a shift of all three would leave the number of rises unchanged."
    },
    "category": "5E",
    "skill": "skill-3",
@@ -479,15 +479,15 @@
    "choices": {
     "A": "Ascorbic acid is reduced, gaining two electrons from each iodine molecule.",
     "B": "Iodine is oxidised to iodide, releasing two electrons to the ascorbic acid.",
-    "C": "Ascorbic acid is oxidised, and each iodine molecule gains the two electrons released.",
-    "D": "Starch is oxidised at the endpoint, and that reaction is what produces the blue colour."
+    "C": "Starch is oxidised at the endpoint, and that reaction is what produces the blue colour.",
+    "D": "Ascorbic acid is oxidised, and each iodine molecule gains the two electrons released."
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Ascorbic acid is the reducing agent: it gives up two electrons and becomes dehydroascorbic acid. Those electrons go to iodine, which is reduced to two iodide ions. The titrant is therefore the oxidising agent, and one mole of it matches one mole of ascorbic acid.",
    "wrong": {
     "A": "This reverses the roles. A reducing agent loses electrons; ascorbic acid is the reductant here, so it cannot be the species gaining them.",
     "B": "Iodine gains electrons on the way to iodide, which is reduction. Oxidation would mean a rise in oxidation state, not the fall from 0 to -1 that occurs.",
-    "D": "The blue colour is a physical complex of iodine with the starch helix, not a redox reaction; starch is added as an indicator, not as a reactant."
+    "C": "The blue colour is a physical complex of iodine with the starch helix, not a redox reaction; starch is added as an indicator, not as a reactant."
    },
    "category": "4C",
    "skill": "skill-1",
@@ -543,17 +543,17 @@
    "passageId": "cp2-p4",
    "stem": "A technician instead uses an iodine solution standardised a month earlier and still labelled 0.0100 M. How would the reported content of the tablet be affected?",
    "choices": {
-    "A": "Overstated, because the weaker solution needs a larger volume that is costed at the label concentration.",
+    "A": "Unchanged, because the same bottle was used for all three trials of the titration.",
     "B": "Understated, because the endpoint arrives before all the ascorbic acid has reacted.",
-    "C": "Unchanged, because the same bottle was used for all three trials of the titration.",
+    "C": "Overstated, because the weaker solution needs a larger volume that is costed at the label concentration.",
     "D": "Impossible to judge, because starch does not form its complex with an aged iodine solution."
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "An iodine solution loses strength on standing, so its true concentration is below the 0.0100 M on the label. A weaker titrant takes a larger volume to reach the endpoint, and multiplying that larger volume by the label concentration credits the tablet with more ascorbic acid than it holds. The direction of the error is the point: standardising on the day of use removes it.",
    "wrong": {
     "B": "A weaker titrant delays the endpoint rather than bringing it forward, so if anything the volume is too large, which cannot understate the result.",
-    "C": "Using one bottle throughout makes the three trials agree with each other, but a systematic error in its concentration shifts all three together and precision is not accuracy.",
-    "D": "Starch forms its blue complex with whatever iodine is present, so the indicator still works; only the assumed concentration is wrong."
+    "D": "Starch forms its blue complex with whatever iodine is present, so the indicator still works; only the assumed concentration is wrong.",
+    "A": "Using one bottle throughout makes the three trials agree with each other, but a systematic error in its concentration shifts all three together and precision is not accuracy."
    },
    "category": "5E",
    "skill": "skill-3",
@@ -565,17 +565,17 @@
    "passageId": "cp2-p5",
    "stem": "Which protocol subjects the sample to the greatest relative centrifugal force?",
    "choices": {
-    "A": "Protocol 1",
+    "A": "Protocol 4",
     "B": "Protocol 2",
     "C": "Protocol 3",
-    "D": "Protocol 4"
+    "D": "Protocol 1"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "The field goes as \u03c9\u00b2 r, so speed counts twice and radius once. Protocol 4 pairs the highest speed in the table with the larger of the two radii used at that speed, and no other row combines both: it reaches about 1.5 \u00d7 10\u00b3 times g, while protocols 2 and 3 reach about 755 times g and protocol 1 about 168 times g.",
    "wrong": {
-    "A": "Protocol 1 has the lowest speed of the four, and speed is the term that is squared, so it gives the weakest field of all.",
     "B": "Protocol 2 shares the highest speed but at half the radius of protocol 4, which halves the field.",
-    "C": "Protocol 3 has the largest radius, but its speed is half that of protocol 4, and halving the speed cuts the field fourfold."
+    "C": "Protocol 3 has the largest radius, but its speed is half that of protocol 4, and halving the speed cuts the field fourfold.",
+    "D": "Protocol 1 has the lowest speed of the four, and speed is the term that is squared, so it gives the weakest field of all."
    },
    "category": "4A",
    "skill": "skill-4",
@@ -698,16 +698,16 @@
    "stem": "Which change would NOT increase the frequency shift recorded from a given vessel?",
    "choices": {
     "A": "Fitting a 7.5 MHz probe in place of the 5.0 MHz probe.",
-    "B": "Tilting the probe so the beam meets the flow at 75\u00b0 rather than 60\u00b0.",
+    "B": "Sampling within a stenosis, where the same flow passes through a narrower lumen.",
     "C": "Recording at peak systole rather than at end-diastole.",
-    "D": "Sampling within a stenosis, where the same flow passes through a narrower lumen."
+    "D": "Tilting the probe so the beam meets the flow at 75\u00b0 rather than 60\u00b0."
    },
-   "correct": "B",
+   "correct": "D",
    "explanation": "The shift is proportional to the cosine of the angle, and the cosine falls as the angle grows toward 90\u00b0: from 0.50 at 60\u00b0 to 0.26 at 75\u00b0. Tilting the beam further off the line of flow therefore cuts the shift roughly in half. Every other change listed raises either the probe frequency or the blood velocity, both of which raise the shift.",
    "wrong": {
     "A": "The shift is directly proportional to f\u2080, so a 7.5 MHz probe returns half again as much shift from the same velocity.",
     "C": "Blood moves fastest at peak systole, and the shift is proportional to velocity, so the recorded shift rises.",
-    "D": "Continuity requires the velocity to rise where the lumen narrows, so the same flow gives a larger shift inside a stenosis."
+    "B": "Continuity requires the velocity to rise where the lumen narrows, so the same flow gives a larger shift inside a stenosis."
    },
    "category": "4D",
    "skill": "skill-1",
@@ -719,17 +719,17 @@
    "passageId": "cp2-p6",
    "stem": "The technician's goniometer reads 60\u00b0, but the beam in fact meets the flow at 70\u00b0. What is the consequence for the reported velocity?",
    "choices": {
-    "A": "It is about a third too low, because the true cosine is smaller than the one assumed.",
-    "B": "It is about a third too high, because a larger angle returns a larger frequency shift.",
+    "A": "It is about a third too high, because a larger angle returns a larger frequency shift.",
+    "B": "It is about a third too low, because the true cosine is smaller than the one assumed.",
     "C": "It is unaffected, because the angle error cancels between the outgoing pulse and the echo.",
     "D": "It is too low by the ratio 60/70, since the error is proportional to the angle itself."
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "The instrument divides the measured shift by the cosine it has been told to assume. The true cosine at 70\u00b0 is 0.342 against the assumed 0.500, so the true velocity is larger than the reported one by 0.500/0.342, and the report falls short by about 32%. This is why the angle is recorded with the measurement and why practice keeps it well below 90\u00b0, where the error grows without limit.",
    "wrong": {
-    "B": "A larger angle returns a smaller shift, not a larger one, because the cosine falls; the reported velocity is therefore too low rather than too high.",
     "C": "The factor of two accounts for the double shift, but the angle enters both legs the same way, so nothing about it cancels.",
-    "D": "The error depends on the ratio of the cosines, not on the ratio of the angles; 60/70 would predict a 14% shortfall rather than 32%."
+    "D": "The error depends on the ratio of the cosines, not on the ratio of the angles; 60/70 would predict a 14% shortfall rather than 32%.",
+    "A": "A larger angle returns a smaller shift, not a larger one, because the cosine falls; the reported velocity is therefore too low rather than too high."
    },
    "category": "4D",
    "skill": "skill-3",
@@ -742,16 +742,16 @@
    "stem": "What fraction of an administered technetium-99m dose is still active 18 hours later?",
    "choices": {
     "A": "1/16 of the dose",
-    "B": "1/8 of the dose",
-    "C": "1/4 of the dose",
+    "B": "1/4 of the dose",
+    "C": "1/8 of the dose",
     "D": "1/2 of the dose"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "The half-life is 6.0 h, so 18 hours is three half-lives. Each one halves the activity, and halving three times leaves 1/8 of the dose. The arithmetic needs no exponentials once the elapsed time is counted in half-lives.",
    "wrong": {
     "A": "1/16 counts four half-lives, which would take 24 hours rather than 18.",
-    "C": "1/4 counts two half-lives, which is only 12 hours of decay.",
-    "D": "1/2 counts a single half-life and so credits the nuclide with 6 hours of decay instead of 18."
+    "D": "1/2 counts a single half-life and so credits the nuclide with 6 hours of decay instead of 18.",
+    "B": "1/4 counts two half-lives, which is only 12 hours of decay."
    },
    "category": "4E",
    "skill": "skill-1",
@@ -895,17 +895,17 @@
    "passageId": "cp2-p8",
    "stem": "Two alveoli of unequal radius share a duct. Why does the smaller not simply empty into the larger?",
    "choices": {
-    "A": "Compression of the surfactant film in the smaller alveolus lowers its tension, and so its pressure.",
+    "A": "Once surfactant is present the internal pressure no longer depends on the radius at all.",
     "B": "The lining fluid is thicker in the smaller alveolus, and that resists flow out of it.",
     "C": "Laplace's law does not hold for alveoli that are connected to each other.",
-    "D": "Once surfactant is present the internal pressure no longer depends on the radius at all."
+    "D": "Compression of the surfactant film in the smaller alveolus lowers its tension, and so its pressure."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "At a fixed surface tension the smaller sphere is at higher pressure and would indeed discharge into the larger. Surfactant breaks that logic: the smaller alveolus has the more compressed film, its tension is lower, and the fall in tension offsets the fall in radius in P = 2\u03b3/r, so the two pressures stay close and both stay open.",
    "wrong": {
     "B": "Film thickness is not what Laplace's law depends on; the pressure is set by tension and radius, and a thicker film would not stop a pressure difference from driving flow.",
     "C": "Laplace's law applies to each alveolus whatever it is connected to; the connection is what makes the pressure difference matter.",
-    "D": "The radius still enters the relation with surfactant present. What changes is that the tension varies with radius as well, which weakens the dependence rather than abolishing it."
+    "A": "The radius still enters the relation with surfactant present. What changes is that the tension varies with radius as well, which weakens the dependence rather than abolishing it."
    },
    "category": "5B",
    "skill": "skill-1",
@@ -1027,17 +1027,17 @@
    "passageId": "cp2-p10",
    "stem": "What rate law do the data in Table 1 support?",
    "choices": {
-    "A": "First order in the bromide and first order in the thiol",
+    "A": "Second order in the bromide and zero order in the thiol",
     "B": "First order in the bromide and zero order in the thiol",
-    "C": "Second order in the bromide and zero order in the thiol",
+    "C": "First order in the bromide and first order in the thiol",
     "D": "First order in the bromide and second order in the thiol"
    },
-   "correct": "A",
+   "correct": "C",
    "explanation": "Comparing trials 1 and 2, doubling the bromide at fixed thiol doubles the rate, so the order in the bromide is one. Comparing trials 1 and 3, doubling the thiol at fixed bromide also doubles the rate, so the order in the thiol is one as well. Trial 4, with both doubled and the rate four times trial 1, confirms the pair.",
    "wrong": {
     "B": "Zero order in the thiol would mean the rate was unchanged between trials 1 and 3, but it doubles.",
-    "C": "Second order in the bromide would mean a fourfold rise between trials 1 and 2, where the rate only doubles.",
-    "D": "Second order in the thiol would require a fourfold rise between trials 1 and 3, and would make trial 4 eight times trial 1 rather than four times."
+    "D": "Second order in the thiol would require a fourfold rise between trials 1 and 3, and would make trial 4 eight times trial 1 rather than four times.",
+    "A": "Second order in the bromide would mean a fourfold rise between trials 1 and 2, where the rate only doubles."
    },
    "category": "5E",
    "skill": "skill-4",
@@ -1071,17 +1071,17 @@
    "passageId": "cp2-p10",
    "stem": "What does the rate law imply about the mechanism for the primary drug?",
    "choices": {
-    "A": "A unimolecular ionisation, with the thiol capturing the carbocation afterwards",
+    "A": "A bimolecular displacement, the thiol attacking carbon as bromide leaves",
     "B": "A radical chain, initiated by loss of a hydrogen atom from the thiol",
     "C": "An elimination to an alkene, to which the thiol then adds",
-    "D": "A bimolecular displacement, the thiol attacking carbon as bromide leaves"
+    "D": "A unimolecular ionisation, with the thiol capturing the carbocation afterwards"
    },
-   "correct": "D",
+   "correct": "A",
    "explanation": "Both species appear in the rate law to the first power, so both are present in the transition state of the rate-determining step. That is the bimolecular displacement: the thiol attacks the carbon from the side opposite the bromide, and the bond to sulfur forms as the bond to bromine breaks. A primary alkyl bromide is the substrate this route handles best, because the carbon is least hindered.",
    "wrong": {
-    "A": "A unimolecular ionisation would make the rate independent of the thiol, yet doubling the thiol doubles the rate.",
     "B": "A radical chain would not give clean first-order dependence on each reactant, and nothing here initiates radicals.",
-    "C": "An elimination would have to compete with substitution and would show base dependence of a different kind; it also cannot explain the thiol appearing to the first power in a single step."
+    "C": "An elimination would have to compete with substitution and would show base dependence of a different kind; it also cannot explain the thiol appearing to the first power in a single step.",
+    "D": "A unimolecular ionisation would make the rate independent of the thiol, yet doubling the thiol doubles the rate."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1093,17 +1093,17 @@
    "passageId": "cp2-p10",
    "stem": "The tertiary analogue's rate does not change when the thiol concentration is doubled. Which conclusion does that best support?",
    "choices": {
-    "A": "Its rate-determining step involves the substrate alone.",
-    "B": "It does not react with the thiol at all under these conditions.",
+    "A": "It does not react with the thiol at all under these conditions.",
+    "B": "Its rate-determining step involves the substrate alone.",
     "C": "The thiol is a stronger nucleophile toward tertiary carbon than toward primary carbon.",
     "D": "It reacts by the same bimolecular route as the primary drug, only faster."
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "A reagent that does not appear in the rate law is not present in the rate-determining step. Since doubling the thiol leaves the rate alone, the slow step must involve the tertiary substrate by itself, which is the ionisation to a carbocation; the thiol is consumed in a fast step afterwards. The thirty-fold rate rise fits the same picture, since a tertiary carbocation is the more stable.",
    "wrong": {
-    "B": "It plainly does react, and faster than the primary compound; what the data show is that the thiol is absent from the slow step, not from the reaction.",
     "C": "Nucleophile strength is a property of the thiol and would show up as a dependence on its concentration, which is exactly what is missing.",
-    "D": "A bimolecular route would make the rate proportional to the thiol concentration, so the rate would have doubled."
+    "D": "A bimolecular route would make the rate proportional to the thiol concentration, so the rate would have doubled.",
+    "A": "It plainly does react, and faster than the primary compound; what the data show is that the thiol is absent from the slow step, not from the reaction."
    },
    "category": "5D",
    "skill": "skill-3",
@@ -1161,15 +1161,15 @@
    "choices": {
     "A": "0.10 M glucose",
     "B": "0.10 M acetic acid",
-    "C": "0.10 M CaCl\u2082",
-    "D": "0.10 M NaCl"
+    "C": "0.10 M NaCl",
+    "D": "0.10 M CaCl\u2082"
    },
-   "correct": "C",
+   "correct": "D",
    "explanation": "Freezing point depression depends on the total concentration of dissolved particles. Calcium chloride releases three ions per formula unit, so 0.10 M CaCl\u2082 is about 0.30 M in particles, a higher particle concentration than any other solution listed, and it therefore depresses the freezing point the most.",
    "wrong": {
     "A": "Glucose does not ionise, so 0.10 M glucose is 0.10 M in particles, the lowest of the four.",
     "B": "Acetic acid is a weak acid and only a few percent ionises, so its particle concentration is barely above 0.10 M.",
-    "D": "Sodium chloride gives two ions per formula unit, about 0.20 M in particles, which is less than calcium chloride provides."
+    "C": "Sodium chloride gives two ions per formula unit, about 0.20 M in particles, which is less than calcium chloride provides."
    },
    "category": "5A",
    "skill": "skill-1",
@@ -1182,16 +1182,16 @@
    "stem": "A mixture is separated by reverse-phase chromatography on a nonpolar C18 stationary phase eluted with a polar water and methanol mixture. Which component is retained longest?",
    "choices": {
     "A": "The component with the most hydroxyl groups",
-    "B": "The component with the longest unbranched alkyl chain",
-    "C": "The component with the lowest molar mass",
+    "B": "The component with the lowest molar mass",
+    "C": "The component with the longest unbranched alkyl chain",
     "D": "The component carrying a permanent negative charge"
    },
-   "correct": "B",
+   "correct": "C",
    "explanation": "In reverse phase the stationary phase is the nonpolar one, so retention tracks affinity for a nonpolar environment. A long alkyl chain interacts with the C18 surface through dispersion forces along its whole length, so that component spends the most time on the column and elutes last.",
    "wrong": {
     "A": "Hydroxyl groups hydrogen bond with the aqueous eluent, which keeps the component in the mobile phase and brings it off early.",
-    "C": "Molar mass by itself does not set retention in reverse phase; a small nonpolar molecule can be held longer than a large polar one.",
-    "D": "A charged species is strongly solvated by the polar eluent and is among the first to leave the column."
+    "D": "A charged species is strongly solvated by the polar eluent and is among the first to leave the column.",
+    "B": "Molar mass by itself does not set retention in reverse phase; a small nonpolar molecule can be held longer than a large polar one."
    },
    "category": "5C",
    "skill": "skill-1",
@@ -1203,17 +1203,17 @@
    "passageId": null,
    "stem": "Two proteins of similar mass have isoelectric points two pH units apart. Which technique separates them most directly?",
    "choices": {
-    "A": "Size-exclusion chromatography in a neutral buffer",
+    "A": "Ion-exchange chromatography at a pH between the two values",
     "B": "Dialysis against a large volume of buffer",
-    "C": "Ion-exchange chromatography at a pH between the two values",
+    "C": "Size-exclusion chromatography in a neutral buffer",
     "D": "Reverse-phase chromatography in acidified methanol"
    },
-   "correct": "C",
+   "correct": "A",
    "explanation": "At a pH between the two isoelectric points, the protein with the lower value is above its own and carries net negative charge, while the other is below its own and carries net positive charge. An ion-exchange column then binds one and lets the other pass, which turns a difference in isoelectric point directly into a separation.",
    "wrong": {
-    "A": "Size exclusion sorts by hydrodynamic size, and the two proteins have similar mass, so they would elute together.",
     "B": "Dialysis separates small molecules from large ones across a membrane; both proteins are retained on the same side.",
-    "D": "Acidified methanol would denature both proteins and sorts by surface hydrophobicity, which has no fixed relation to isoelectric point."
+    "D": "Acidified methanol would denature both proteins and sorts by surface hydrophobicity, which has no fixed relation to isoelectric point.",
+    "C": "Size exclusion sorts by hydrodynamic size, and the two proteins have similar mass, so they would elute together."
    },
    "category": "5C",
    "skill": "skill-1",
@@ -1379,17 +1379,17 @@
    "passageId": null,
    "stem": "Each of the following changes would speed the hydroxide-catalysed hydrolysis of a methyl ester EXCEPT",
    "choices": {
-    "A": "replacing the methyl group on the acyl carbon with a tert-butyl group.",
+    "A": "warming the reaction from 25 to 45 \u00b0C.",
     "B": "raising the hydroxide concentration at constant temperature.",
     "C": "replacing a methyl substituent on the acyl group with a trifluoromethyl group.",
-    "D": "warming the reaction from 25 to 45 \u00b0C."
+    "D": "replacing the methyl group on the acyl carbon with a tert-butyl group."
    },
-   "correct": "A",
+   "correct": "D",
    "explanation": "Base-catalysed ester hydrolysis begins with hydroxide adding to the carbonyl carbon, so anything that crowds that carbon slows the reaction. A tert-butyl group beside the carbonyl is the bulkiest substituent offered and shields the carbon from attack, which is why hindered esters hydrolyse sluggishly. The other three changes all speed the reaction.",
    "wrong": {
     "B": "Hydroxide appears in the rate law of this reaction, so a higher concentration of it gives a faster rate.",
     "C": "A trifluoromethyl group withdraws electron density inductively, making the carbonyl carbon more electrophilic and more readily attacked.",
-    "D": "A rise of 20 \u00b0C typically multiplies a rate of this kind several times over, since the rate constant rises steeply with temperature."
+    "A": "A rise of 20 \u00b0C typically multiplies a rate of this kind several times over, since the rate constant rises steeply with temperature."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1423,17 +1423,17 @@
    "passageId": null,
    "stem": "Which amino acid side chain carries a positive charge at pH 7.4?",
    "choices": {
-    "A": "Aspartate",
-    "B": "Lysine",
+    "A": "Lysine",
+    "B": "Aspartate",
     "C": "Serine",
     "D": "Tyrosine"
    },
-   "correct": "B",
+   "correct": "A",
    "explanation": "The side chain amine of lysine has a pKa near 10.5, so at pH 7.4 it is some three units below its pKa and is almost entirely protonated, carrying a positive charge. That charge is what lets lysine residues bind the phosphate backbone of DNA.",
    "wrong": {
-    "A": "The aspartate side chain is a carboxylic acid with a pKa near 3.9, so at pH 7.4 it is deprotonated and negatively charged.",
     "C": "Serine carries a neutral hydroxyl group, which does not ionise appreciably until the pH is far above 7.4.",
-    "D": "The phenol of tyrosine has a pKa near 10, so it is still protonated at pH 7.4 and therefore neutral, not positive."
+    "D": "The phenol of tyrosine has a pKa near 10, so it is still protonated at pH 7.4 and therefore neutral, not positive.",
+    "B": "The aspartate side chain is a carboxylic acid with a pKa near 3.9, so at pH 7.4 it is deprotonated and negatively charged."
    },
    "category": "5D",
    "skill": "skill-1",
@@ -1445,17 +1445,17 @@
    "passageId": null,
    "stem": "For which process is the entropy change of the system negative?",
    "choices": {
-    "A": "Condensation of steam to liquid water at 100 \u00b0C",
-    "B": "Sublimation of solid carbon dioxide at room temperature",
+    "A": "Sublimation of solid carbon dioxide at room temperature",
+    "B": "Condensation of steam to liquid water at 100 \u00b0C",
     "C": "Dissolution of solid sodium chloride in water",
     "D": "Thermal denaturation of a folded globular protein"
    },
-   "correct": "A",
+   "correct": "B",
    "explanation": "Entropy falls when a system's molecules lose access to arrangements. Condensation takes molecules from a gas, where they are free to move independently, into a liquid, where they are held among neighbours; far fewer arrangements remain, so the entropy change of the system is negative.",
    "wrong": {
-    "B": "Sublimation takes a solid straight to a gas, the largest rise in available arrangements of any change listed.",
     "C": "Dissolution breaks an ordered lattice and disperses ions through the solvent, which raises the entropy of the system.",
-    "D": "An unfolded chain samples an enormous number of conformations compared with a single folded structure, so denaturation raises the entropy."
+    "D": "An unfolded chain samples an enormous number of conformations compared with a single folded structure, so denaturation raises the entropy.",
+    "A": "Sublimation takes a solid straight to a gas, the largest rise in available arrangements of any change listed."
    },
    "category": "5E",
    "skill": "skill-1",

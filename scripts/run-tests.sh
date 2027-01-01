@@ -55,7 +55,9 @@ for base, _, files in os.walk(work):
         #    a missing source file.
         def extend(match):
             opener, spec, closer = match.group(1), match.group(2), match.group(3)
-            if spec.endswith((".ts", ".json")):
+            # An explicit extension is already resolvable; appending .ts to
+            # a .mjs import is how a shared plain-JS module went missing.
+            if spec.endswith((".ts", ".json", ".mjs", ".js")):
                 return opener + spec + closer
             # A sibling file wins over a directory of the same name, which is
             # how the bundler resolves it: lib/lesson-updates.ts and
