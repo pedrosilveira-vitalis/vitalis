@@ -50,7 +50,7 @@ export interface Plan {
   windows: PlanWindow[];
 }
 
-export const QUESTION_COUNT = 1250;
+export const QUESTION_COUNT = 2500;
 export const LESSON_COUNT = 250;
 
 export const PLANS: Plan[] = [
