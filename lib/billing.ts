@@ -31,7 +31,7 @@ export interface Capabilities {
   questions: boolean;
   lessons: boolean;
   liveReviews: boolean;
-  /** The Quickfire game. Premium only. */
+  /** The arcade and its games. Premium only. */
   quickfire: boolean;
   /**
    * How many full-length forms this plan opens, counted from Full-Length 1.
@@ -70,7 +70,7 @@ export const PLANS: Plan[] = [
       "Ask Nori, your AI tutor, without limits",
     ],
     missing: [
-      "Quickfire, the question game",
+      "The arcade and its question games, Quickfire included",
       `The ${LESSON_COUNT} written lessons`,
       "The 28 unit cheat sheets",
       "Full-Lengths 3, 4 and 5",
@@ -92,7 +92,7 @@ export const PLANS: Plan[] = [
       "All 28 unit cheat sheets, printable as PDFs",
       `All ${QUESTION_COUNT.toLocaleString()} practice questions with full explanations`,
       "All five full-length practice exams, timed and scored like the real thing",
-      "Quickfire, the question game, for studying in a queue",
+      "The arcade \u2014 Crossing, Nori\u2019s Day and Quickfire",
       "Any study guides we publish during your window, free",
       "Flashcards, flagged questions and the score calculator",
       "Ask Nori, your AI tutor, without limits",

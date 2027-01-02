@@ -16,6 +16,7 @@ type Access = { signedIn: boolean; standing?: boolean; entitlement: { plan: Plan
 
 export default function PlansPage() {
   const [days, setDays] = useState<WindowDays>(90);
+  const [tutorsOpen, setTutorsOpen] = useState(false);
   const [referral, setReferral] = useState("");
   /**
    * A code only changes the prices once it has been checked by the server.
@@ -261,6 +262,25 @@ export default function PlansPage() {
                 details never touch our servers.
               </p>
             </div>
+            <div>
+              <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Live tutoring</div>
+              <button
+                type="button"
+                onClick={() => setTutorsOpen(open => !open)}
+                aria-expanded={tutorsOpen}
+                className="font-sans text-[13px] text-[#245574] underline underline-offset-4 decoration-[#24557455] hover:decoration-[#245574]"
+              >
+                Live tutor sessions
+              </button>
+              {tutorsOpen && (
+                <p className="text-[13px] opacity-70 leading-relaxed mt-2">
+                  <strong className="opacity-100">Coming soon.</strong> Not included in any plan yet, and
+                  nothing here is sold on the strength of it. When sessions start running we will say so
+                  here first.
+                </p>
+              )}
+            </div>
+
             <div>
               <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Renewing</div>
               <p className="text-[13px] opacity-70 leading-relaxed">

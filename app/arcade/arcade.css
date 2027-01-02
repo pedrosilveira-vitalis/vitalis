@@ -1,0 +1,96 @@
+/* The arcade: full-screen, dark, thumb-first. Shared by every game so they
+   feel like one place rather than three pages that happen to be dark. */
+.ar-stage { position: fixed; inset: 0; z-index: 60; overflow-y: auto; color: #f5f1ea;
+  background: radial-gradient(120% 70% at 50% 0%, #16304f 0%, #0c1a2e 62%); }
+.ar-shell { max-width: 620px; margin: 0 auto; min-height: 100%;
+  padding: max(20px, env(safe-area-inset-top)) 18px calc(28px + env(safe-area-inset-bottom));
+  display: flex; flex-direction: column; justify-content: center; }
+.ar-exit { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; display: grid;
+  place-items: center; border-radius: 50%; background: rgba(245,241,234,.08); color: #9fb3c8;
+  text-decoration: none; border: 0; font-size: 1.1rem; cursor: pointer; }
+.ar-exit:hover { background: rgba(245,241,234,.16); color: #f5f1ea; }
+.ar-eyebrow { letter-spacing: .18em; font-size: .74rem; font-weight: 700; color: #7ab7cd; margin: 0 0 6px; }
+.ar-title { font-size: clamp(2.3rem, 10vw, 3.2rem); margin: 0 0 10px; letter-spacing: -.03em; font-weight: 800; }
+.ar-sub { color: #9fb3c8; margin: 0 auto 16px; max-width: 36ch; line-height: 1.5; }
+.ar-center { text-align: center; }
+
+.ar-games { display: grid; gap: 12px; margin: 10px 0 18px; }
+.ar-games a { display: block; text-align: left; text-decoration: none; color: #f5f1ea;
+  background: rgba(245,241,234,.05); border: 2px solid rgba(245,241,234,.12);
+  border-radius: 18px; padding: 16px 18px; }
+.ar-games a:hover { border-color: #7ab7cd; background: rgba(122,183,205,.12); }
+.ar-games strong { display: block; font-size: 1.12rem; }
+.ar-games span { display: block; color: #8ea4ba; font-size: .88rem; margin-top: 4px; line-height: 1.4; }
+.ar-games em { font-style: normal; color: #7ab7cd; font-size: .74rem; letter-spacing: .1em;
+  text-transform: uppercase; font-weight: 700; }
+
+.ar-hud { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.ar-hud .ar-exit { position: static; width: 38px; height: 38px; flex: 0 0 38px; }
+.ar-score { margin-left: auto; font-weight: 800; font-variant-numeric: tabular-nums; font-size: 1.1rem; }
+.ar-lives { letter-spacing: .1em; color: #e8744f; font-size: 1.05rem; }
+.ar-board { width: 100%; display: block; border-radius: 16px; background: #0a1626;
+  border: 1px solid rgba(245,241,234,.1); touch-action: none; }
+
+.ar-pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.ar-pad button { min-height: 62px; border-radius: 14px; font: inherit; font-size: 1.3rem; font-weight: 700;
+  background: rgba(245,241,234,.06); border: 2px solid rgba(245,241,234,.14); color: #f5f1ea; cursor: pointer; }
+.ar-pad button:active { background: rgba(122,183,205,.22); }
+.ar-pad .wide { grid-column: 2; }
+
+.ar-quiz { margin-top: 14px; }
+.ar-stem { font-size: clamp(1.04rem, 3.6vw, 1.18rem); line-height: 1.45; margin: 0 0 14px; }
+.ar-passage { background: rgba(245,241,234,.05); border-left: 3px solid #7ab7cd; padding: 10px 14px;
+  border-radius: 0 12px 12px 0; color: #cfdbe6; margin: 0 0 12px; font-size: .92rem; line-height: 1.5; }
+.ar-choices { display: grid; gap: 9px; }
+.ar-choices button { display: flex; gap: 12px; align-items: center; width: 100%; min-height: 58px;
+  text-align: left; background: rgba(245,241,234,.05); border: 2px solid rgba(245,241,234,.12);
+  border-radius: 14px; padding: 11px 14px; font: inherit; font-size: .99rem; color: #f5f1ea;
+  cursor: pointer; line-height: 1.35; }
+.ar-choices button b { flex: 0 0 34px; height: 34px; display: grid; place-items: center;
+  border-radius: 10px; background: rgba(245,241,234,.1); font-size: .9rem; }
+.ar-choices button.right { border-color: #4ac48c; background: rgba(74,196,140,.16); }
+.ar-choices button.right b { background: #4ac48c; color: #0c1a2e; }
+.ar-choices button.wrong { border-color: #e8744f; background: rgba(232,116,79,.14); }
+.ar-choices button.wrong b { background: #e8744f; color: #fff; }
+.ar-why { margin-top: 12px; padding: 13px 15px; border-radius: 13px; background: rgba(245,241,234,.05);
+  border: 1px solid rgba(245,241,234,.12); color: #cfdbe6; line-height: 1.5; font-size: .95rem; }
+.ar-why strong { color: #f5f1ea; }
+
+.ar-play { width: 100%; min-height: 60px; border: 0; border-radius: 16px; background: #e8744f; color: #fff;
+  font: inherit; font-weight: 800; font-size: 1.1rem; cursor: pointer; display: grid; place-items: center;
+  text-decoration: none; }
+.ar-play:disabled { opacity: .6; cursor: progress; }
+.ar-ghost { display: grid; place-items: center; min-height: 52px; border-radius: 14px; text-decoration: none;
+  background: transparent; border: 2px solid rgba(245,241,234,.16); color: #cfdbe6; font: inherit;
+  font-weight: 600; cursor: pointer; }
+.ar-actions { display: grid; gap: 10px; margin-top: 14px; }
+.ar-big { font-size: clamp(3rem, 16vw, 4.8rem); font-weight: 800; letter-spacing: -.04em; line-height: 1;
+  margin: 4px 0 8px; color: #7ab7cd; font-variant-numeric: tabular-nums; }
+.ar-note { color: #8ea4ba; font-size: .88rem; line-height: 1.5; margin-top: 14px; }
+.ar-note a { color: #7ab7cd; }
+
+/* Nori's Day */
+.ar-needs { display: grid; gap: 12px; margin: 16px 0; }
+.ar-need { background: rgba(245,241,234,.05); border: 1px solid rgba(245,241,234,.12);
+  border-radius: 14px; padding: 12px 14px; }
+.ar-need-top { display: flex; justify-content: space-between; font-size: .82rem; letter-spacing: .08em;
+  text-transform: uppercase; font-weight: 700; color: #9fb3c8; margin-bottom: 8px; }
+.ar-meter { height: 10px; background: rgba(245,241,234,.1); border-radius: 999px; overflow: hidden; }
+.ar-meter i { display: block; height: 100%; background: #4ac48c; transition: width .2s linear; }
+.ar-meter.warn i { background: #e8b44f; }
+.ar-meter.low i { background: #e8744f; }
+.ar-shop { display: grid; gap: 9px; margin-top: 4px; }
+.ar-shop button { display: flex; align-items: center; gap: 12px; text-align: left; min-height: 62px;
+  background: rgba(245,241,234,.05); border: 2px solid rgba(245,241,234,.12); border-radius: 14px;
+  padding: 10px 14px; font: inherit; color: #f5f1ea; cursor: pointer; }
+.ar-shop button:disabled { opacity: .42; cursor: default; }
+.ar-shop strong { display: block; font-size: 1rem; }
+.ar-shop span { display: block; color: #8ea4ba; font-size: .82rem; margin-top: 2px; }
+.ar-cost { margin-left: auto; flex: 0 0 auto; font-weight: 800; color: #7ab7cd; font-variant-numeric: tabular-nums; }
+.ar-tokens { display: flex; align-items: baseline; gap: 8px; justify-content: center; margin-bottom: 4px; }
+.ar-tokens b { font-size: 2rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ar-tokens span { color: #8ea4ba; font-size: .9rem; }
+@media (prefers-reduced-motion: reduce) { .ar-meter i { transition: none; } }
+.ar-nori { width: 76px; height: 76px; margin: 0 auto 6px; display: block; }
+.ar-nori.big { width: 116px; height: 116px; }
+.ar-nori.sad { opacity: .55; }
