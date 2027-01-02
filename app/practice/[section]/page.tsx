@@ -1,5 +1,9 @@
 "use client";
 
+// The figure styles are the exam's, so a table or a plot looks the same in
+// practice as it does under test conditions.
+import "@/app/exam.css";
+
 import { useEffect, useState, useRef, useCallback, Suspense } from "react";
 import Link from "next/link";
 import { useParams, useSearchParams, useRouter } from "next/navigation";
@@ -328,7 +332,7 @@ Can you explain this more deeply and help me build the right intuition so I get 
         </div>
 
         <div className="mb-5 flex items-center gap-4"><button className="border rounded-full px-4 py-2 text-sm" aria-pressed={isFlagged} onClick={()=>{try{setIsFlagged(toggleFlag(currentQ));}catch{setFlagMessage("Could not save. Check browser storage permissions or space.");}}}>{isFlagged ? "Flagged ✓" : "Flag for later"}</button><Link href="/flagged" className="text-sm underline">View flagged questions</Link><span role="status">{flagMessage}</span></div>
-        {currentQ.passage && <article className="mb-8 rounded-2xl border border-[#0c1a2e20] bg-white/60 p-6" aria-label="Passage"><p className="text-xs uppercase tracking-widest text-[#245574] mb-3">Read the passage</p><h2 className="font-sans text-2xl mb-4">{currentQ.passage.title}</h2><div className="whitespace-pre-wrap text-base leading-8">{currentQ.passage.content}</div></article>}
+        {currentQ.passage && <article className="mb-8 rounded-2xl border border-[#0c1a2e20] bg-white/60 p-6" aria-label="Passage"><p className="text-xs uppercase tracking-widest text-[#245574] mb-3">Read the passage</p><h2 className="font-sans text-2xl mb-4">{currentQ.passage.title}</h2><div className="whitespace-pre-wrap text-base leading-8">{currentQ.passage.content}</div>{currentQ.passage.figure && (<figure className="exam-figure"><div dangerouslySetInnerHTML={{ __html: currentQ.passage.figure.markup }} /><figcaption>{currentQ.passage.figure.caption}</figcaption></figure>)}</article>}
         <h1 className="font-sans text-[clamp(22px,2.6vw,30px)] font-medium leading-snug mb-7">
           {currentQ.question_text}
         </h1>

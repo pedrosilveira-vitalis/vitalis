@@ -25,6 +25,10 @@ export const QUICKFIRE_SECTIONS = ["bio-biochem", "chem-phys", "psych-soc"] as c
 export type QuickfireSection = (typeof QUICKFIRE_SECTIONS)[number];
 
 export function fitsInAQueue(q: Question): boolean {
+  // A table or a plot cannot be read one-handed on a phone between two people
+  // in a queue, whatever its word count, so figure questions stay in practice
+  // and in the exams where there is room for them.
+  if ((q as { passage?: { figure?: unknown } }).passage?.figure) return false;
   const passage = (q as { passage?: { content?: string } }).passage?.content ?? "";
   if (passage.trim() && passage.trim().split(/\s+/).length > QUICKFIRE_LIMITS.passageWords) return false;
   if (q.question_text.length > QUICKFIRE_LIMITS.stemChars) return false;

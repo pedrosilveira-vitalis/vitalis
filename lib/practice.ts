@@ -10,7 +10,17 @@ export type Question = {
    * question generated on the fly has no unit until someone files it.
    */
   unit?: string; unitId?: number | null;
-  passage?: { title: string; content: string };
+  passage?: {
+    title: string;
+    content: string;
+    /**
+     * A data table or diagram, in the same shape the full-length exams use so
+     * the two render identically. Markup is authored in this repository and
+     * checked by tests/practice-figures.test.ts, which rejects scripts, event
+     * handlers and anything loaded from outside.
+     */
+    figure?: { kind: "svg" | "table"; caption: string; markup: string };
+  };
   /**
    * Why each wrong choice is wrong, keyed by letter.
    *
