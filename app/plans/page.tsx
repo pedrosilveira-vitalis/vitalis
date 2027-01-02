@@ -5,10 +5,21 @@ import Link from "next/link";
 import MainNav from "@/components/MainNav";
 import { LESSON_COUNT, PLANS, QUESTION_COUNT, formatPrice, type PlanId } from "@/lib/billing";
 
+type Promo = { code: string; percent: number; prices: Record<string, { display: string; wasDisplay: string }> };
+
 type Access = { signedIn: boolean; standing?: boolean; entitlement: { plan: PlanId; daysLeft: number | null } | null };
 
 export default function PlansPage() {
   const [referral, setReferral] = useState("");
+  /**
+   * A code only changes the prices once it has been checked by the server.
+   * The percentages are not in this bundle — see lib/promo.ts — so the figures
+   * shown here are the ones /api/promo returned, which is the same function
+   * checkout prices from.
+   */
+  const [promo, setPromo] = useState<Promo | null>(null);
+  const [checking, setChecking] = useState(false);
+  const [promoError, setPromoError] = useState("");
   const [busy, setBusy] = useState<PlanId | null>(null);
   const [error, setError] = useState("");
   const [access, setAccess] = useState<Access | null>(null);
@@ -21,6 +32,24 @@ export default function PlansPage() {
       .catch(() => { if (live) setAccess({ signedIn: false, entitlement: null }); });
     return () => { live = false; };
   }, []);
+
+  async function applyCode() {
+    const code = referral.trim();
+    if (!code) { setPromo(null); setPromoError(""); return; }
+    setChecking(true); setPromoError("");
+    try {
+      const response = await fetch("/api/promo", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code }),
+      });
+      const data = await response.json();
+      if (!data.valid) { setPromo(null); setPromoError(data.error || "That code is not recognised."); return; }
+      setPromo({ code: data.code, percent: data.percent, prices: data.prices });
+    } catch {
+      setPromo(null); setPromoError("Could not check that code. Try again.");
+    } finally { setChecking(false); }
+  }
 
   async function checkout(plan: PlanId, days: number) {
     setBusy(plan);
@@ -80,7 +109,7 @@ export default function PlansPage() {
             // One window per plan now, so there is nothing to look up and
             // nothing that can come back undefined.
             const window = plan.windows[0];
-            const discounted = window.listCents > window.priceCents;
+            const applied = promo?.prices[plan.id] ?? null;
             const featured = plan.id === "complete";
             return (
               <div
@@ -94,17 +123,19 @@ export default function PlansPage() {
                 <p className="text-[14px] opacity-70 mt-3 leading-relaxed min-h-[44px]">{plan.tagline}</p>
 
                 <div className="mt-6 flex items-baseline gap-3">
-                  <span className="font-sans text-6xl font-medium tracking-tight leading-none">{formatPrice(window.priceCents)}</span>
-                  {discounted && (
-                    <span className="font-sans text-xl opacity-45 line-through">{formatPrice(window.listCents)}</span>
+                  <span className="font-sans text-6xl font-medium tracking-tight leading-none">
+                    {applied ? applied.display : formatPrice(window.priceCents)}
+                  </span>
+                  {applied && (
+                    <span className="font-sans text-xl opacity-45 line-through">{applied.wasDisplay}</span>
                   )}
                 </div>
                 <div className="font-sans text-[11px] tracking-[0.14em] uppercase opacity-55 mt-2">
                   {`${window.days} days of access · paid once`}
                 </div>
-                {discounted && (
+                {applied && (
                   <div className="font-sans text-[12px] text-[#245574] mt-2">
-                    Launch price.
+                    {`Code ${promo!.code} applied — ${promo!.percent}% off`}
                   </div>
                 )}
 
@@ -150,15 +181,37 @@ export default function PlansPage() {
         </section>
 
         <section className="px-10 pb-12 max-w-5xl mx-auto">
-          <label className="block max-w-sm">
-            <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Discount or referral code (optional)</div>
-            <input
-              value={referral}
-              onChange={event => setReferral(event.target.value)}
-              placeholder="e.g. FIRSTTIME"
-              className="w-full px-4 py-3 border-2 border-[#0c1a2e25] rounded-xl bg-transparent outline-none focus:border-[#245574] transition-colors font-sans"
-            />
-          </label>
+          <div className="max-w-sm">
+            <label className="block">
+              <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-2">Discount or referral code</div>
+              <div className="flex gap-2">
+                <input
+                  value={referral}
+                  onChange={event => { setReferral(event.target.value); setPromo(null); setPromoError(""); }}
+                  onKeyDown={event => { if (event.key === "Enter") { event.preventDefault(); applyCode(); } }}
+                  placeholder="Enter your code"
+                  autoCapitalize="characters"
+                  spellCheck={false}
+                  aria-label="Discount or referral code"
+                  className="flex-1 min-w-0 px-4 py-3 border-2 border-[#0c1a2e25] rounded-xl bg-transparent outline-none focus:border-[#245574] transition-colors font-sans"
+                />
+                <button
+                  type="button"
+                  onClick={applyCode}
+                  disabled={checking || !referral.trim()}
+                  className="shrink-0 rounded-xl border-2 border-[#0c1a2e] px-5 py-3 font-sans text-sm font-medium tracking-wide transition-colors hover:bg-[#0c1a2e] hover:text-[#f5f1ea] disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-inherit"
+                >
+                  {checking ? "Checking…" : "Apply"}
+                </button>
+              </div>
+            </label>
+            <p aria-live="polite" className="font-sans text-[13px] mt-2 min-h-[20px]">
+              {promoError && <span className="text-[#a8324a]">{promoError}</span>}
+              {promo && !promoError && (
+                <span className="text-[#245574]">{`${promo.percent}% off applied to both plans.`}</span>
+              )}
+            </p>
+          </div>
 
           {error && (
             <div className="mt-5 rounded-xl border-2 border-[#a8324a] bg-[#a8324a10] px-5 py-4 text-[14px] max-w-xl">

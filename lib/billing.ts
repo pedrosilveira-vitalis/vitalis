@@ -31,6 +31,8 @@ export interface Capabilities {
   questions: boolean;
   lessons: boolean;
   liveReviews: boolean;
+  /** The Quickfire game. Premium only. */
+  quickfire: boolean;
   /**
    * How many full-length forms this plan opens, counted from Full-Length 1.
    * Zero signed out, one with any account, two on Core, five on Complete.
@@ -59,7 +61,7 @@ export const PLANS: Plan[] = [
     name: "Basic",
     tagline: "The whole question bank, with a written explanation on every answer.",
     rank: 1,
-    capabilities: { questions: true, lessons: false, liveReviews: false, fullLengths: 2 },
+    capabilities: { questions: true, lessons: false, liveReviews: false, quickfire: false, fullLengths: 2 },
     features: [
       `All ${QUESTION_COUNT.toLocaleString()} practice questions, every section`,
       "A full written explanation on every answer",
@@ -68,6 +70,7 @@ export const PLANS: Plan[] = [
       "Ask Nori, your AI tutor, without limits",
     ],
     missing: [
+      "Quickfire, the question game",
       `The ${LESSON_COUNT} written lessons`,
       "The 28 unit cheat sheets",
       "Full-Lengths 3, 4 and 5",
@@ -82,12 +85,13 @@ export const PLANS: Plan[] = [
     name: "Premium",
     tagline: "Everything in Basic, plus all 250 lessons, all five full-lengths and the cheat sheets.",
     rank: 2,
-    capabilities: { questions: true, lessons: true, liveReviews: false, fullLengths: 5 },
+    capabilities: { questions: true, lessons: true, liveReviews: false, quickfire: true, fullLengths: 5 },
     features: [
       `All ${LESSON_COUNT} lessons, reviewed line by line against published sources`,
       "All 28 unit cheat sheets, printable as PDFs",
       `All ${QUESTION_COUNT.toLocaleString()} practice questions with full explanations`,
       "All five full-length practice exams, timed and scored like the real thing",
+      "Quickfire, the question game, for studying in a queue",
       "Any study guides we publish during your window, free",
       "Flashcards, flagged questions and the score calculator",
       "Ask Nori, your AI tutor, without limits",
@@ -125,29 +129,30 @@ export function normalizeReferral(code: unknown): string | null {
 }
 
 /**
- * Promotional codes, as a percentage off the asking price.
+ * What a plan actually charges.
  *
- * Separate from tutor referrals, which are a flat sum a tutor is paid on the
- * back of, and which only apply where a list price is genuinely higher than
- * what is charged. At the current prices list and price are equal everywhere,
- * so a tutor code would do nothing; a promotional code has to cut the real
- * price or it is not a discount.
- */
-export const PROMO_PERCENT: Record<string, number> = { FIRSTTIME: 10 };
-
-/**
- * What this code actually charges.
+ * The percentage comes from the caller, never from a table in this file.
+ * lib/billing is imported by the plans page, which is a client component, so
+ * anything exported here is readable in the browser — a list of promotional
+ * codes living in this module would be a list of promotional codes anybody
+ * could open devtools and read. The codes now sit in lib/promo.ts, which is
+ * server-only, and reach this function as a number.
  *
- * A referral only ever reduces a price that is genuinely listed higher: where
- * list and price are equal, it changes nothing rather than cutting into a
- * margin that is not there. A promotional code is applied to the price itself
- * and rounded to whole pence, so the number shown and the number charged are
- * the same.
+ * A tutor referral only ever reduces a price that is genuinely listed higher:
+ * where list and price are equal it changes nothing rather than cutting into a
+ * margin that is not there. A promotional percentage applies to the price
+ * itself, rounded to whole pence, so the number shown is the number charged.
  */
-export function priceFor(plan: Plan, window: PlanWindow, referral: string | null): number {
+export function priceFor(
+  plan: Plan,
+  window: PlanWindow,
+  referral: string | null,
+  promoPercent = 0,
+): number {
+  if (promoPercent > 0) {
+    return Math.max(Math.round(window.priceCents * (1 - promoPercent / 100)), 0);
+  }
   if (!referral) return window.priceCents;
-  const percent = PROMO_PERCENT[referral];
-  if (percent) return Math.max(Math.round(window.priceCents * (1 - percent / 100)), 0);
   if (window.listCents <= window.priceCents) return window.priceCents;
   return Math.max(window.priceCents - REFERRAL_DISCOUNT_CENTS, 0) || window.priceCents;
 }
@@ -159,13 +164,13 @@ export interface Entitlement {
   daysLeft: number;
 }
 
-const LOCKED: Capabilities = { questions: false, lessons: false, liveReviews: false, fullLengths: 0 };
+const LOCKED: Capabilities = { questions: false, lessons: false, liveReviews: false, quickfire: false, fullLengths: 0 };
 /**
  * Someone signed in without a plan. Full-Length 1 is free with any account:
  * sitting a full-length and reading the report is the only honest way to find
  * out whether the course is worth buying.
  */
-const FREE_TIER: Capabilities = { questions: false, lessons: false, liveReviews: false, fullLengths: 1 };
+const FREE_TIER: Capabilities = { questions: false, lessons: false, liveReviews: false, quickfire: false, fullLengths: 1 };
 
 export function capabilitiesOf(entitlement: Entitlement | null): Capabilities {
   return entitlement ? entitlement.capabilities : FREE_TIER;
@@ -214,7 +219,7 @@ export function hasStandingAccess(email: string): boolean {
   return list.split(",").some(entry => entry.trim().toLowerCase() === target && entry.trim().length > 0);
 }
 
-const EVERYTHING: Capabilities = { questions: true, lessons: true, liveReviews: true, fullLengths: 5 };
+const EVERYTHING: Capabilities = { questions: true, lessons: true, liveReviews: true, quickfire: true, fullLengths: 5 };
 
 /**
  * The gate every protected route calls. Returns the student's capabilities, and

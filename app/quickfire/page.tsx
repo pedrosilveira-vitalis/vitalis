@@ -47,7 +47,8 @@ export default function QuickfirePage() {
   // answer handler stable and stops the key listener resubscribing constantly.
   const record = useRef(activity.record);
   record.current = activity.record;
-  const [screen, setScreen] = useState<"home" | "play" | "done">("home");
+  const [screen, setScreen] = useState<"home" | "play" | "done" | "locked">("home");
+  const [lock, setLock] = useState<"sign_in" | "premium">("premium");
   const [mode, setMode] = useState("");
   const [length, setLength] = useState(ROUND_SIZE);
   const [questions, setQuestions] = useState<Dealt[]>([]);
@@ -73,6 +74,11 @@ export default function QuickfirePage() {
       const seen = readStore("qf-seen", "");
       const url = `/api/quickfire?n=${n}${section ? `&section=${section}` : ""}${seen ? `&seen=${encodeURIComponent(seen)}` : ""}`;
       const response = await fetch(url, { cache: "no-store" });
+      if (response.status === 401 || response.status === 402) {
+        setLock(response.status === 401 ? "sign_in" : "premium");
+        setScreen("locked");
+        return;
+      }
       if (!response.ok) throw new Error("round");
       const data = await response.json();
       if (!data.questions?.length) throw new Error("empty");
@@ -163,8 +169,8 @@ export default function QuickfirePage() {
           {loading ? "Dealing…" : "Play"}
         </button>
         {error && <p className="qf-error" role="alert">{error}</p>}
-        <p className="qf-note">Questions and answer options are shuffled every round.
-          {activity.guest ? <> <Link href="/sign-in">Sign in</Link> to count this towards your streak.</> : " Every round counts towards your streak."}</p>
+        <p className="qf-note">Questions and answer options are shuffled every round,
+          and every round counts towards your streak.</p>
       </section>}
 
       {screen === "play" && current && <section className="qf-play-area">
@@ -199,6 +205,29 @@ export default function QuickfirePage() {
         </>}
       </section>}
 
+      {screen === "locked" && <section className="qf-home">
+        <Link href="/" className="qf-exit" aria-label="Leave game mode">&#10005;</Link>
+        <Nori className="qf-nori" />
+        <p className="qf-eyebrow">VITALIS ARCADE</p>
+        <h1>Quickfire</h1>
+        {lock === "sign_in" ? <>
+          <p className="qf-sub">Sign in to play. Quickfire comes with Premium.</p>
+          <div className="qf-actions">
+            <Link className="qf-play" href="/sign-in?next=%2Fquickfire" style={{ display: "grid", placeItems: "center" }}>Sign in</Link>
+            <Link className="qf-ghost" href="/plans">See the plans</Link>
+          </div>
+        </> : <>
+          <p className="qf-sub">Quickfire is part of Premium &mdash; real MCAT questions,
+            {" "}{SECONDS_PER_QUESTION} seconds each, short enough for a queue.</p>
+          <div className="qf-actions">
+            <Link className="qf-play" href="/plans" style={{ display: "grid", placeItems: "center" }}>Get Premium</Link>
+            <Link className="qf-ghost" href="/practice">Practice questions instead</Link>
+          </div>
+          <p className="qf-note">Premium also includes all 250 lessons, all five full-length exams
+            and the 28 printable cheat sheets.</p>
+        </>}
+      </section>}
+
       {screen === "done" && <section className="qf-end">
         <p className="qf-eyebrow">ROUND COMPLETE</p>
         <p className="qf-big">{score.toLocaleString()}</p>
@@ -220,7 +249,7 @@ export default function QuickfirePage() {
           <button className="qf-ghost" type="button" onClick={() => setScreen("home")}>Change section</button>
           <Link className="qf-ghost" href="/">Leave game mode</Link>
         </div>
-        {activity.guest && <p className="qf-note"><Link href="/sign-in">Sign in</Link> to keep your streak and your score history.</p>}
+
       </section>}
     </div>
   </main>;

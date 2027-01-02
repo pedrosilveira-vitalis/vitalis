@@ -1,5 +1,6 @@
 import { auth } from "@/auth";
 import { findPlan, findWindow, formatPrice, normalizeReferral, priceFor } from "@/lib/billing";
+import { promoPercent } from "@/lib/promo";
 import { StripeError, stripeConfigured, stripePost } from "@/lib/stripe";
 
 function origin(request: Request): string {
@@ -30,7 +31,9 @@ export async function POST(request: Request) {
   const referral = normalizeReferral(input?.referral);
   // The price is recomputed here from the catalogue. Nothing the browser sends
   // can set an amount, so a tampered request buys nothing cheaper.
-  const amount = priceFor(plan, window, referral);
+  // The same code, through the same function the plans page was quoted from,
+  // so the price shown and the price charged cannot drift apart.
+  const amount = priceFor(plan, window, referral, promoPercent(referral));
   const email = session.user.email.toLowerCase();
 
   try {
