@@ -3,13 +3,19 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import MainNav from "@/components/MainNav";
-import { LESSON_COUNT, PLANS, QUESTION_COUNT, formatPrice, type PlanId } from "@/lib/billing";
+import { LESSON_COUNT, PLANS, QUESTION_COUNT, formatPrice, type PlanId, type WindowDays } from "@/lib/billing";
+
+const WINDOWS: { days: WindowDays; label: string; note: string }[] = [
+  { days: 90, label: "90 days", note: "One focused test cycle" },
+  { days: 180, label: "180 days", note: "Room for a retake" },
+];
 
 type Promo = { code: string; percent: number; prices: Record<string, { display: string; wasDisplay: string }> };
 
 type Access = { signedIn: boolean; standing?: boolean; entitlement: { plan: PlanId; daysLeft: number | null } | null };
 
 export default function PlansPage() {
+  const [days, setDays] = useState<WindowDays>(90);
   const [referral, setReferral] = useState("");
   /**
    * A code only changes the prices once it has been checked by the server.
@@ -104,12 +110,30 @@ export default function PlansPage() {
           )}
         </section>
 
+        <section className="px-10 py-10 max-w-5xl mx-auto">
+          <div className="font-sans text-[10px] tracking-[0.14em] uppercase opacity-55 mb-3">Access window</div>
+          <div className="inline-flex rounded-2xl border-2 border-[#0c1a2e25] overflow-hidden">
+            {WINDOWS.map(option => (
+              <button
+                key={option.days}
+                type="button"
+                onClick={() => setDays(option.days)}
+                aria-pressed={days === option.days}
+                className={`px-6 py-3 text-left transition-colors ${
+                  days === option.days ? "bg-[#0c1a2e] text-[#f5f1ea]" : "hover:bg-[#0c1a2e0a]"
+                }`}
+              >
+                <div className="font-sans text-lg font-medium leading-none">{option.label}</div>
+                <div className={`font-sans text-[11px] mt-1 ${days === option.days ? "opacity-70" : "opacity-55"}`}>{option.note}</div>
+              </button>
+            ))}
+          </div>
+        </section>
+
         <section className="px-10 pb-10 grid md:grid-cols-2 gap-6 max-w-5xl mx-auto items-start">
           {PLANS.map(plan => {
-            // One window per plan now, so there is nothing to look up and
-            // nothing that can come back undefined.
-            const window = plan.windows[0];
-            const applied = promo?.prices[plan.id] ?? null;
+            const window = plan.windows.find(option => option.days === days) ?? plan.windows[0];
+            const applied = promo?.prices[`${plan.id}:${window.days}`] ?? null;
             const featured = plan.id === "complete";
             return (
               <div
@@ -126,18 +150,22 @@ export default function PlansPage() {
                   <span className="font-sans text-6xl font-medium tracking-tight leading-none">
                     {applied ? applied.display : formatPrice(window.priceCents)}
                   </span>
-                  {applied && (
+                  {applied ? (
                     <span className="font-sans text-xl opacity-45 line-through">{applied.wasDisplay}</span>
-                  )}
+                  ) : window.listCents > window.priceCents ? (
+                    <span className="font-sans text-xl opacity-45 line-through">{formatPrice(window.listCents)}</span>
+                  ) : null}
                 </div>
                 <div className="font-sans text-[11px] tracking-[0.14em] uppercase opacity-55 mt-2">
                   {`${window.days} days of access · paid once`}
                 </div>
-                {applied && (
+                {applied ? (
                   <div className="font-sans text-[12px] text-[#245574] mt-2">
                     {`Code ${promo!.code} applied — ${promo!.percent}% off`}
                   </div>
-                )}
+                ) : window.listCents > window.priceCents ? (
+                  <div className="font-sans text-[12px] text-[#245574] mt-2">Launch price.</div>
+                ) : null}
 
                 <ul className="mt-6 space-y-2.5 flex-1">
                   {plan.features.map(feature => (

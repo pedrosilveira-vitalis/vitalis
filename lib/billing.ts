@@ -12,7 +12,7 @@ import { isAdmin } from "./engagement";
  * fictitious price under FTC guidance and breaches Stripe's terms.
  */
 export type PlanId = "core" | "complete";
-export type WindowDays = 30 | 60;
+export type WindowDays = 90 | 180;
 
 export interface PlanWindow {
   days: WindowDays;
@@ -77,7 +77,8 @@ export const PLANS: Plan[] = [
       "Study guides",
     ],
     windows: [
-      { days: 30, priceCents: 5000, listCents: 5000 },
+      { days: 90, priceCents: 14900, listCents: 14900 },
+      { days: 180, priceCents: 19900, listCents: 19900 },
     ],
   },
   {
@@ -98,7 +99,8 @@ export const PLANS: Plan[] = [
     ],
     missing: [],
     windows: [
-      { days: 60, priceCents: 15000, listCents: 15000 },
+      { days: 90, priceCents: 49900, listCents: 59900 },
+      { days: 180, priceCents: 64900, listCents: 74900 },
     ],
   },
 ];

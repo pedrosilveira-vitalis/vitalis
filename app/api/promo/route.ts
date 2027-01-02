@@ -34,11 +34,16 @@ export async function POST(request: Request) {
     );
   }
 
-  const prices = Object.fromEntries(PLANS.map(plan => {
-    const window = plan.windows[0];
+  // Keyed by plan and window, because a plan sells more than one window and
+  // the card has to quote the one the visitor has selected.
+  const prices = Object.fromEntries(PLANS.flatMap(plan => plan.windows.map(window => {
     const cents = priceFor(plan, window, null, percent);
-    return [plan.id, { cents, display: formatPrice(cents), wasDisplay: formatPrice(window.priceCents) }];
-  }));
+    return [`${plan.id}:${window.days}`, {
+      cents,
+      display: formatPrice(cents),
+      wasDisplay: formatPrice(window.priceCents),
+    }];
+  })));
 
   return Response.json(
     { valid: true, code: code.toUpperCase(), percent, prices },

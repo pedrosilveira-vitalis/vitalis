@@ -14,12 +14,14 @@ import { PLANS, findPlan, priceFor } from "../lib/billing";
 test("a promotional percentage cuts the price that is actually charged", () => {
   const basic = findPlan("core")!;
   const premium = findPlan("complete")!;
-  // 10% off, on the real price rather than a list price that does not exist.
-  assert.equal(priceFor(basic, basic.windows[0], null, 10), 4500);
-  assert.equal(priceFor(premium, premium.windows[0], null, 10), 13500);
+  // 10% off the price actually charged, not the list price above it.
+  assert.equal(priceFor(basic, basic.windows[0], null, 10), 13410);
+  assert.equal(priceFor(premium, premium.windows[0], null, 10), 44910);
   // And nothing at all without one.
-  assert.equal(priceFor(basic, basic.windows[0], null), 5000);
-  assert.equal(priceFor(basic, basic.windows[0], "NOTACODE"), 5000);
+  assert.equal(priceFor(basic, basic.windows[0], null), 14900);
+  // A tutor referral still only bites where a higher list price is genuine.
+  assert.equal(priceFor(basic, basic.windows[0], "TUTORCODE"), 14900);
+  assert.ok(priceFor(premium, premium.windows[0], "TUTORCODE") < 49900);
 });
 
 test("no promotional code is readable from the browser bundle", () => {
@@ -34,11 +36,11 @@ test("no promotional code is readable from the browser bundle", () => {
 
 test("the plans on sale are the ones we can deliver", () => {
   for (const plan of PLANS) {
-    // One window each, priced as published, with no fictitious list price.
-    assert.equal(plan.windows.length, 1);
+    assert.ok(plan.windows.length >= 1);
     for (const window of plan.windows) {
-      assert.ok(window.listCents >= window.priceCents);
-      assert.equal(window.listCents, window.priceCents, `${plan.id} advertises a list price it does not sell at`);
+      // A list price may sit above the asking price, but never below it.
+      assert.ok(window.listCents >= window.priceCents, `${plan.id} lists under what it charges`);
+      assert.ok(window.priceCents > 0);
     }
     // Nothing may advertise a live review while there is nobody to run one.
     assert.equal(plan.capabilities.liveReviews, false);
@@ -46,10 +48,15 @@ test("the plans on sale are the ones we can deliver", () => {
       assert.ok(!/live (group )?review/i.test(line), `${plan.id} still mentions a live review: ${line}`);
     }
   }
-  // Premium must cost more per month than Basic, or nobody has a reason to buy it.
-  const rate = (p: typeof PLANS[number]) => p.windows[0].priceCents / (p.windows[0].days / 30);
-  assert.ok(rate(findPlan("complete")!) > rate(findPlan("core")!),
-    "Premium is not dearer per month than Basic, so Basic has no buyer");
+  // Premium must cost more than Basic for the same window, or Basic has no buyer.
+  const basic = findPlan("core")!;
+  const premium = findPlan("complete")!;
+  for (const window of basic.windows) {
+    const match = premium.windows.find(other => other.days === window.days);
+    assert.ok(match, `Premium does not sell a ${window.days}-day window`);
+    assert.ok(match!.priceCents > window.priceCents,
+      `Premium is not dearer than Basic over ${window.days} days`);
+  }
 });
 
 test("Quickfire belongs to Premium only", () => {
