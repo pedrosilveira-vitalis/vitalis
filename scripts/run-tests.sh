@@ -20,6 +20,9 @@ mkdir -p "$work/tests"
 # failure — indistinguishable from a real one, and four files' worth of
 # coverage sat unexercised behind it.
 cp -r "$root/app" "$work/app"
+# components/ too: a test that reads a component to check a copy of its artwork
+# has not drifted needs the original to be there.
+cp -r "$root/components/." "$work/components/"   # contents: the dir already exists
 cp -r "$root/tests/fixtures" "$work/tests/fixtures"
 # A test that checks a referenced asset really exists resolves it against
 # process.cwd(), which is this scratch directory. Symlinked rather than copied:
