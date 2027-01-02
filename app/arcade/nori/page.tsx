@@ -41,7 +41,10 @@ export default function NoriPage() {
   const [best, setBest] = useState(0);
   const [flash, setFlash] = useState("");
 
-  useEffect(() => { setBest(readBest()); void pool.refill(); }, [pool]);
+  // Mount only. `refill` is stable; depending on the whole pool object here is
+  // what made this refetch on every render.
+  const refill = pool.refill;
+  useEffect(() => { setBest(readBest()); void refill(); }, [refill]);
 
   const finish = useCallback((state: Care) => {
     const final = careScore(state);
@@ -57,6 +60,8 @@ export default function NoriPage() {
       const state = care.current;
       if (!state) return;
       tick(state, 0.25);
+      // Four times a second is slow enough to render directly; the meters are
+      // meant to creep, and a CSS transition carries them between updates.
       setView({ ...state, needs: { ...state.needs } });
       if (state.over) finish(state);
     }, 250);
@@ -123,10 +128,7 @@ export default function NoriPage() {
             </p>
             {best > 0 && <p className="ar-note" style={{ marginTop: 0 }}>Best <b>{best.toLocaleString()}</b></p>}
             <div className="ar-actions">
-              <button className="ar-play" type="button" onClick={start}
-                disabled={pool.state === "loading" && !pool.ready()}>
-                {pool.state === "loading" && !pool.ready() ? "Loading questions…" : "Play"}
-              </button>
+              <button className="ar-play" type="button" onClick={start}>Play</button>
               <Link className="ar-ghost" href="/arcade">Other games</Link>
             </div>
             <p className="ar-note">There is no pause. The clock runs while you read.</p>

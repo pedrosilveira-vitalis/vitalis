@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 
 export type Choice = { letter: "A" | "B" | "C" | "D"; text: string; note: string | null };
 export type Dealt = {
@@ -59,7 +59,19 @@ export function useQuestionPool() {
     return next;
   }, [refill]);
 
-  return { state, setState, refill, take, ready: () => pool.current.length > 0 };
+  const ready = useCallback(() => pool.current.length > 0, []);
+
+  /**
+   * Memoised, and this is load-bearing.
+   *
+   * The first version returned a fresh object every render, and both games
+   * hold it in a `useEffect` dependency list. During play the HUD updates
+   * around sixty times a second, so the effect re-fired sixty times a second
+   * and refetched questions forever; the Play button stayed disabled on
+   * "Loading questions…" and neither game would start. A hook that returns a
+   * new object each render is a hook nobody can put in a dependency list.
+   */
+  return useMemo(() => ({ state, setState, refill, take, ready }), [state, refill, take, ready]);
 }
 
 /**

@@ -17,6 +17,31 @@ const CELL = 64;                 // logical pixels; the canvas is scaled to fit
 const WIDTH = COLUMNS * CELL;
 const HEIGHT = VISIBLE_ROWS * CELL;
 
+/**
+ * A rounded rectangle, drawn by hand.
+ *
+ * CanvasRenderingContext2D.roundRect is missing on older mobile Safari, where
+ * calling it throws and leaves the board blank — and a blank board is exactly
+ * what "the game isn't working" looks like.
+ */
+function roundedRect(
+  context: CanvasRenderingContext2D,
+  x: number, y: number, width: number, height: number, radius: number,
+) {
+  const r = Math.min(radius, width / 2, height / 2);
+  context.beginPath();
+  context.moveTo(x + r, y);
+  context.lineTo(x + width - r, y);
+  context.quadraticCurveTo(x + width, y, x + width, y + r);
+  context.lineTo(x + width, y + height - r);
+  context.quadraticCurveTo(x + width, y + height, x + width - r, y + height);
+  context.lineTo(x + r, y + height);
+  context.quadraticCurveTo(x, y + height, x, y + height - r);
+  context.lineTo(x, y + r);
+  context.quadraticCurveTo(x, y, x + r, y);
+  context.closePath();
+}
+
 const BAND: Record<string, string> = {
   safe: "#1d3a28", road: "#101d2e", rail: "#2a2235",
 };
@@ -44,11 +69,23 @@ export default function CrossingPage() {
 
   const [screen, setScreen] = useState<"intro" | "play" | "gate" | "over">("intro");
   const [hud, setHud] = useState({ score: 0, lives: 3, row: 0, right: 0 });
+  /**
+   * The last HUD values pushed into React.
+   *
+   * The draw loop runs every frame; calling setHud every frame re-rendered the
+   * whole page sixty times a second, which is what made the screen flicker.
+   * The canvas is redrawn every frame, as it must be, but React only hears
+   * about a number when it changes — a few times a run rather than 3,600.
+   */
+  const shown = useRef({ score: -1, lives: -1, row: -1, right: -1 });
   const [question, setQuestion] = useState<Dealt | null>(null);
   const [picked, setPicked] = useState<Choice["letter"] | null>(null);
   const [best, setBest] = useState(0);
 
-  useEffect(() => { setBest(readBest()); void pool.refill(); }, [pool]);
+  // Mount only. `refill` is stable; depending on the whole pool object here is
+  // what made this refetch on every render.
+  const refill = pool.refill;
+  useEffect(() => { setBest(readBest()); void refill(); }, [refill]);
 
   /* ----------------------------------------------------------- rendering */
   const draw = useCallback(() => {
@@ -82,8 +119,7 @@ export default function CrossingPage() {
           context.fillStyle = vehicle.speed > 0 ? "#e8744f" : "#7ab7cd";
           for (const offset of [0, COLUMNS]) {
             const x = (left - (offset === 0 ? 0 : COLUMNS)) * CELL;
-            context.beginPath();
-            context.roundRect(x + 4, y + 10, vehicle.width * CELL - 8, CELL - 20, 10);
+            roundedRect(context, x + 4, y + 10, vehicle.width * CELL - 8, CELL - 20, 10);
             context.fill();
           }
         }
@@ -142,7 +178,13 @@ export default function CrossingPage() {
         setScreen("over");
         return;
       }
-      setHud({ score: score(state), lives: state.lives, row: state.furthest, right: state.questionsRight });
+      const next = { score: score(state), lives: state.lives, row: state.furthest, right: state.questionsRight };
+      const prev = shown.current;
+      if (next.score !== prev.score || next.lives !== prev.lives
+        || next.row !== prev.row || next.right !== prev.right) {
+        shown.current = next;
+        setHud(next);
+      }
       frame.current = requestAnimationFrame(loop);
     };
     frame.current = requestAnimationFrame(loop);
@@ -248,10 +290,7 @@ export default function CrossingPage() {
             </p>
             {best > 0 && <p className="ar-note" style={{ marginTop: 0 }}>Best <b>{best.toLocaleString()}</b></p>}
             <div className="ar-actions">
-              <button className="ar-play" type="button" onClick={start}
-                disabled={pool.state === "loading" && !pool.ready()}>
-                {pool.state === "loading" && !pool.ready() ? "Loading questions…" : "Play"}
-              </button>
+              <button className="ar-play" type="button" onClick={start}>Play</button>
               <Link className="ar-ghost" href="/arcade">Other games</Link>
             </div>
             <p className="ar-note">Three mistakes ends the run — a lorry and a wrong answer cost the same.</p>

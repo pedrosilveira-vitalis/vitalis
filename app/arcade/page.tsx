@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { auth } from "@/auth";
 import Nori from "@/components/Nori";
+import { capabilitiesFor } from "@/lib/billing";
+import { portalDb } from "@/lib/portal-db";
 import "./arcade.css";
 
 export const metadata: Metadata = {
@@ -14,7 +17,36 @@ export const metadata: Metadata = {
  * Deliberately a plain server page: it is the one screen here with no game
  * loop, so it should render instantly and cost nothing.
  */
-export default function ArcadePage() {
+export default async function ArcadePage() {
+  // Checked on the server, so the hub never renders for an account that cannot
+  // play. The games and the question endpoint check again for themselves: a
+  // page that merely hides its links is not private.
+  const session = await auth();
+  const email = session?.user?.email ?? null;
+  const capabilities = await capabilitiesFor(await portalDb(), email);
+  if (!capabilities.quickfire) {
+    return (
+      <main className="ar-stage">
+        <div className="ar-shell ar-center">
+          <Link href="/" className="ar-exit" aria-label="Leave the arcade">&#10005;</Link>
+          <Nori className="ar-nori" />
+          <p className="ar-eyebrow">VITALIS ARCADE</p>
+          <h1 className="ar-title">Premium only</h1>
+          <p className="ar-sub">
+            Crossing, Nori&rsquo;s Day and Quickfire come with Premium &mdash; real MCAT questions,
+            played rather than revised.
+          </p>
+          <div className="ar-actions">
+            {email
+              ? <Link className="ar-play" href="/plans">Get Premium</Link>
+              : <Link className="ar-play" href="/sign-in?next=%2Farcade">Sign in</Link>}
+            <Link className="ar-ghost" href="/practice">Practice questions instead</Link>
+          </div>
+        </div>
+      </main>
+    );
+  }
+
   return (
     <main className="ar-stage">
       <div className="ar-shell ar-center">
